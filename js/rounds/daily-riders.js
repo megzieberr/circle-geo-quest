@@ -139,7 +139,7 @@ export const round = {
       prompt: { en: "STU is a tangent at T. The tangent-chord angle ∠UTA = 65°. Find ∠ABT.", af: "STU is 'n raaklyn by T. Die raaklyn-koord-hoek ∠UTA = 65°. Bereken ∠ABT." },
       diagram: { pts: { T: 270, A: 40, B: 170 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "65°", o: { v: 65, r: 37 } }, { at: "B", legs: ["T", "A"], t: "?", o: { v: 65, r: 37 } } ] },
-      answer: { en: "∠ABT = ∠UTA = 65° (tan-chord, alternate segment).", af: "∠ABT = ∠UTA = 65° (raaklyn-koord, oorstaande segment)." },
+      answer: { en: "∠ABT = ∠UTA = 65° (tan-chord, alternate segment).", af: "∠ABT = ∠UTA = 65° (rkl-koord stelling, oorstaande segment)." },
       explainReason: "tanChord",
       reasonOptions: [ { code: "tanChord", correct: true }, { code: "tanRadius" }, { code: "sameSeg" }, { code: "isosBase" } ] },
 
@@ -147,7 +147,7 @@ export const round = {
       prompt: { en: "STU is a tangent at T and ∠UTA = 58°. Find ∠ABT.", af: "STU is 'n raaklyn by T en ∠UTA = 58°. Bereken ∠ABT." },
       diagram: { pts: { T: 270, A: 26, B: 165 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "58°", o: { v: 58, r: 40 } }, { at: "B", legs: ["T", "A"], t: "?", o: { v: 58, r: 40 } } ] },
-      answer: { en: "∠ABT = ∠UTA = 58° (tan-chord, alternate segment).", af: "∠ABT = ∠UTA = 58° (raaklyn-koord, oorstaande segment)." },
+      answer: { en: "∠ABT = ∠UTA = 58° (tan-chord, alternate segment).", af: "∠ABT = ∠UTA = 58° (rkl-koord stelling, oorstaande segment)." },
       explainReason: "tanChord",
       reasonOptions: [ { code: "tanChord", correct: true }, { code: "tanRadius" }, { code: "cyclicExt" }, { code: "sameSeg" } ] },
 

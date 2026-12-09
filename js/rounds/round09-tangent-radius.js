@@ -106,6 +106,6 @@ export const round = {
       diagram: { O: true, pts: { T: 270, A: 90, P: 170 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["P", "T"], ["P", "A"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "", o: { v: 90, mark: 1 } }, { at: "P", legs: ["T", "A"], t: "3x", o: { v: 90 } } ] },
       options: [ { text: "x = 30°", correct: true }, { text: "x = 90°" }, { text: "x = 45°" }, { text: "x = 60°" } ],
-      answer: { en: "∠UTA = 90° (tan ⊥ diameter); the angle in the alternate segment 3x = 90° (tan-chord), so x = 30°.", af: "∠UTA = 90° (raaklyn ⊥ middellyn); die hoek in die oorstaande segment 3x = 90° (raaklyn-koord), dus x = 30°." }, explainReason: "tanDiameter" },
+      answer: { en: "∠UTA = 90° (tan ⊥ diameter); the angle in the alternate segment 3x = 90° (tan-chord), so x = 30°.", af: "∠UTA = 90° (raaklyn ⊥ middellyn); die hoek in die oorstaande segment 3x = 90° (rkl-koord stelling), dus x = 30°." }, explainReason: "tanDiameter" },
   ],
 };

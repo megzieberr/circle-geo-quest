@@ -119,7 +119,7 @@ export const round = {
       reason: "cyclicExtConv",
       note: {
         en: "Here is the counterexample. Take a parallelogram that is not a rectangle. Its co-interior angles add to 180°, so the exterior angle at B equals the interior angle at A — an interior angle, sitting right next door instead of opposite. The shortened converse says that makes it cyclic. It does not: a slanted parallelogram has no circle through all four corners. The real converse, with \"opposite\" left in, is true and is on the reason list as <i>converse ext ∠ of cyclic quad</i>. One word was carrying the whole theorem.",
-        af: "Hier is die teenvoorbeeld. Neem 'n parallelogram wat nie 'n reghoek is nie. Sy ko-binnehoeke tel op tot 180°, dus is die buitehoek by B gelyk aan die binnehoek by A — 'n binnehoek, wat reg langsaan sit in plaas van teenoor. Die verkorte omgekeerde sê dit maak dit koordies. Dit doen nie: 'n skuins parallelogram het geen sirkel deur al vier hoekpunte nie. Die werklike omgekeerde, met \"teenoorstaande\" nog in, is waar en staan op die redelys as <i>omgekeerde buite∠ van kvh</i>. Een woord het die hele stelling gedra.",
+        af: "Hier is die teenvoorbeeld. Neem 'n parallelogram wat nie 'n reghoek is nie. Sy ko-binnehoeke tel op tot 180°, dus is die buitehoek by B gelyk aan die binnehoek by A — 'n binnehoek, wat reg langsaan sit in plaas van teenoor. Die verkorte omgekeerde sê dit maak dit koordies. Dit doen nie: 'n skuins parallelogram het geen sirkel deur al vier hoekpunte nie. Die werklike omgekeerde, met \"teenoorstaande\" nog in, is waar en staan op die redelys as <i>omgek. buite ∠ van kvh</i>. Een woord het die hele stelling gedra.",
       },
     },
 
@@ -183,7 +183,7 @@ export const round = {
       reason: "tanRadiusConv",
       note: {
         en: "True and useful — that makes three kinds of converse now met: false (drop one word and the exterior-angle converse breaks), true but useless (the four-vertices one, which is just the definition), and now true and useful. tan ⊥ radius joins converse opp ∠s of cyclic quad as one of the small set of converses a rider actually uses — and it needs only ONE right angle at the point of contact to work, nothing else.",
-        af: "Waar en nuttig — dit maak nou drie soorte omgekeerdes wat jy teëgekom het: onwaar (laat een woord val en die buitehoek-omgekeerde breek), waar maar nutteloos (die vier-hoekpunte-een, wat net die definisie is), en nou waar en nuttig. raaklyn ⊥ radius sluit aan by omgekeerde teenoorst. ∠e van kvh as een van die klein groepie omgekeerdes wat 'n vraagstuk werklik gebruik — en dit het net EEN regte hoek by die raakpunt nodig om te werk, niks anders nie.",
+        af: "Waar en nuttig — dit maak nou drie soorte omgekeerdes wat jy teëgekom het: onwaar (laat een woord val en die buitehoek-omgekeerde breek), waar maar nutteloos (die vier-hoekpunte-een, wat net die definisie is), en nou waar en nuttig. raaklyn ⊥ radius sluit aan by omgek. teenoorst. ∠e van kvh as een van die klein groepie omgekeerdes wat 'n vraagstuk werklik gebruik — en dit het net EEN regte hoek by die raakpunt nodig om te werk, niks anders nie.",
       },
     },
 
@@ -214,7 +214,7 @@ export const round = {
       reason: "tanRadiusConv",
       note: {
         en: "SU is a tangent — converse tan ⊥ radius. This is one of the shortest converses in the whole toolkit: one right angle, at the exact point of contact, is the complete proof. Compare that with the cyclic-quad converse coming up next, which needs an entire pair of opposite angles adding to 180° before it can conclude anything at all.",
-        af: "SU is 'n raaklyn — omgekeerde raaklyn ⊥ radius. Dit is een van die kortste omgekeerdes in die hele gereedskapkis: een regte hoek, by die presiese raakpunt, is die volledige bewys. Vergelyk dit met die koordevierhoek-omgekeerde wat volgende kom, wat 'n hele paar teenoorstaande hoeke wat tot 180° optel nodig het voordat dit enigiets kan aflei.",
+        af: "SU is 'n raaklyn — omgek. raaklyn ⊥ radius. Dit is een van die kortste omgekeerdes in die hele gereedskapkis: een regte hoek, by die presiese raakpunt, is die volledige bewys. Vergelyk dit met die koordevierhoek-omgekeerde wat volgende kom, wat 'n hele paar teenoorstaande hoeke wat tot 180° optel nodig het voordat dit enigiets kan aflei.",
       },
     },
 
@@ -312,10 +312,10 @@ export const round = {
       },
       diagram: FIG_OPP,
       options: [
-        { text: { en: "converse opp ∠s of cyclic quad", af: "omgekeerde teenoorst. ∠e van kvh" }, correct: true },
-        { text: { en: "converse ext ∠ of cyclic quad", af: "omgekeerde buite∠ van kvh" } },
-        { text: { en: "converse ∠s in the same seg", af: "omgekeerde ∠e in dieselfde segment" } },
-        { text: { en: "converse ∠s in semi-circle", af: "omgekeerde ∠ in halwe sirkel" } },
+        { text: { en: "converse opp ∠s of cyclic quad", af: "omgek. teenoorst. ∠e van kvh" }, correct: true },
+        { text: { en: "converse ext ∠ of cyclic quad", af: "omgek. buite ∠ van kvh" } },
+        { text: { en: "converse ∠s in the same seg", af: "omgek. ∠e in dieselfde segment" } },
+        { text: { en: "converse ∠s in semi-circle", af: "omgek. ∠e in semi ⊙" } },
       ],
       hints: [
         { en: "Add the two angles you were given, and check where they sit in the quadrilateral. Then pick the converse whose IF half is exactly that.",

@@ -213,7 +213,7 @@ insert into public.panel_memos (panel_id, memo, must_have) values
   'IEB Appendix G accepts ANY of these English forms:' || chr(10) ||
   '  angle s in semi-circle  /  diameter subtends right angle  /  angle in half circle (written with the half symbol)' || chr(10) ||
   'and ANY of these Afrikaans forms:' || chr(10) ||
-  '  hoek in halwe sirkel  /  middellyn onderspan regte hoek' || chr(10) ||
+  '  ∠e in semi ⊙  /  hoek in halwe sirkel  /  middellyn onderspan regte hoek' || chr(10) ||
   'Accept any of them, in either language, however misspelled. Do NOT accept a different theorem (angle at centre = 2 x angle at circumference, angles in the same segment, tan chord theorem) even though those are real theorems about this figure.',
   'names the semi-circle / diameter-subtends-90 reason in one of the accepted forms, in either language' || chr(10) ||
   'does NOT name a different theorem instead'

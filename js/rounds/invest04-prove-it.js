@@ -116,7 +116,7 @@ const FIG_FULL = FIG([
 
 /* the three statements the whole station works with, written once */
 const L_GIVEN  = { st: "∠ABC = 50°",                   rs: { en: "given", af: "gegee" } };
-const L_SEMI   = { st: "∠ACB = 90°",                   rs: { en: "∠s in semi-circle", af: "∠ in halwe sirkel" } };
+const L_SEMI   = { st: "∠ACB = 90°",                   rs: { en: "∠s in semi-circle", af: "∠e in semi ⊙" } };
 const L_WORK   = { st: "∠BAC = 180° − 90° − 50°",      rs: { en: "Int ∠s Δ", af: "binne ∠e Δ" } };
 const L_ANS    = { st: "∴ x = ∠BAC = 40°" };
 const SOL_CAP  = { en: "A learner's solution", af: "'n Leerder se oplossing" };
@@ -153,7 +153,7 @@ export const round = {
         // 100° is TRUE for this figure (2 × ∠ABC, arc AC = 100°) — a true-but-
         // unused line, same status as OA = OC. It was 80° until 2026-07-31,
         // which is ∠BOC's value, so the distractor was false twice over.
-        { text: { en: "∠AOC = 100°   (∠ at centre = 2 × ∠ at circumference)", af: "∠AOC = 100°   (Midpt∠ = 2 × Omtreks∠)" } },
+        { text: { en: "∠AOC = 100°   (∠ at centre = 2 × ∠ at circumference)", af: "∠AOC = 100°   (Mdpt∠ = 2 × Omtreks∠)" } },
       ],
       hints: [
         { en: "Read the solution as a chain: 50° and 90° are there, and 40° comes out at the end. What has to happen in between to get from those two numbers to 40°?",
@@ -226,7 +226,7 @@ export const round = {
       },
       options: [
         { text: { en: "Step 1:  OA = OC   (radii)", af: "Stap 1:  OA = OC   (radii)" }, correct: true },
-        { text: { en: "Step 2:  ∠ACB = 90°   (∠s in semi-circle)", af: "Stap 2:  ∠ACB = 90°   (∠ in halwe sirkel)" } },
+        { text: { en: "Step 2:  ∠ACB = 90°   (∠s in semi-circle)", af: "Stap 2:  ∠ACB = 90°   (∠e in semi ⊙)" } },
         { text: { en: "Step 3:  ∠BAC = 180° − 90° − 50° = 40°   (Int ∠s Δ)", af: "Stap 3:  ∠BAC = 180° − 90° − 50° = 40°   (binne ∠e Δ)" } },
         { text: { en: "None of them — all three are needed.", af: "Nie een nie — al drie word benodig." } },
       ],
@@ -356,7 +356,7 @@ export const round = {
       ],
       memoDisplay: {
         en: "∠s in semi-circle. The accepted wordings also include “diameter subtends right angle” and “∠ in ½⊙”. In Afrikaans: “∠ in halwe sirkel” or “middellyn onderspan regte hoek”.",
-        af: "∠ in halwe sirkel. Die aanvaarde bewoordings sluit ook in: “middellyn onderspan regte hoek”. In Engels: “∠s in semi-circle” of “diameter subtends right angle”.",
+        af: "∠e in semi ⊙. Die aanvaarde bewoordings sluit ook in: “∠e in semi ⊙” en “middellyn onderspan regte hoek”. In Engels: “∠s in semi-circle” of “diameter subtends right angle”.",
       },
       reason: "semiCircle",
       note: {
@@ -381,7 +381,7 @@ export const round = {
       },
       options: [
         { text: { en: "There is no tangent anywhere in this figure — TP and PD are chords, so tan ⊥ radius cannot apply here; the real reason is ∠s in semi-circle.",
-                  af: "Daar is nêrens 'n raaklyn in hierdie figuur nie — TP en PD is koorde, dus kan raaklyn ⊥ radius hier nie geld nie; die werklike rede is ∠ in halwe sirkel." }, correct: true },
+                  af: "Daar is nêrens 'n raaklyn in hierdie figuur nie — TP en PD is koorde, dus kan raaklyn ⊥ radius hier nie geld nie; die werklike rede is ∠e in semi ⊙." }, correct: true },
         { text: { en: "There is no problem with it — a radius is involved and the angle really is 90°, so tan ⊥ radius fits well enough.",
                   af: "Daar is geen probleem mee nie — 'n radius is betrokke en die hoek is werklik 90°, dus pas raaklyn ⊥ radius goed genoeg." } },
         { text: { en: "The value itself is wrong here — ∠TPD does not actually work out to 90° in this particular figure.",
@@ -413,7 +413,7 @@ export const round = {
       solution: {
         caption: SOL_CAP,
         lines: [
-          { st: "∠TQA = 64°", rs: { en: "tan-chord theorem", af: "raaklyn-koord-stelling" } },
+          { st: "∠TQA = 64°", rs: { en: "tan-chord theorem", af: "rkl-koord stelling" } },
         ],
       },
       options: [
@@ -424,7 +424,7 @@ export const round = {
         { text: { en: "The reason is right, but the value is wrong — the tangent-chord angle at T does not actually work out to 64° in this figure.",
                   af: "Die rede is reg, maar die waarde is verkeerd — die raaklyn-koord-hoek by T kom nie werklik op 64° uit in hierdie figuur nie." } },
         { text: { en: "The reason should say converse tan-chord theorem instead, since the angle is being read off backwards from Q rather than from the tangent.",
-                  af: "Die rede moet eerder omgekeerde raaklyn-koord-stelling sê, aangesien die hoek agteruit vanaf Q afgelees word in plaas van vanaf die raaklyn." } },
+                  af: "Die rede moet eerder omgek. rkl-koord stelling sê, aangesien die hoek agteruit vanaf Q afgelees word in plaas van vanaf die raaklyn." } },
       ],
       hints: [
         // "the tangent ray" was ambiguous — the tangent at T has TWO rays, one

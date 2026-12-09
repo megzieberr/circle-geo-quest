@@ -121,7 +121,7 @@ export const round = {
       },
       diagram: FIG_CONSTRUCT,
       options: [
-        { text: { en: "RHS (right angle, hypotenuse, side)", af: "RHS (regte hoek, skuinssy, sy)" }, correct: true },
+        { text: { en: "RHS (right angle, hypotenuse, side)", af: "RSS (regte hoek, skuinssy, sy)" }, correct: true },
         { text: { en: "SAS (side, angle, side)", af: "SHS (sy, hoek, sy)" } },
         { text: { en: "SSS (side, side, side)", af: "SSS (sy, sy, sy)" } },
         { text: { en: "AAS (angle, angle, side)", af: "HHS (hoek, hoek, sy)" } },
@@ -130,12 +130,12 @@ export const round = {
         { en: "Count what is actually marked on the diagram: one right angle in each triangle, and one pair of sides you know are equal because they're both radii.",
           af: "Tel wat werklik op die diagram gemerk is: een regte hoek in elke driehoek, en een paar sye wat jy weet gelyk is omdat hulle albei radiusse is." },
         { en: "OA and OB sit opposite the right angles — they are the hypotenuses, and they're marked equal. Right angle, Hypotenuse, Side: RHS.",
-          af: "OA en OB sit teenoor die regte hoeke — hulle is die skuinssye, en hulle is gemerk as gelyk. Regte hoek, Skuinssy, Sy: RHS." },
+          af: "OA en OB sit teenoor die regte hoeke — hulle is die skuinssye, en hulle is gemerk as gelyk. Regte hoek, Skuinssy, Sy: RSS." },
       ],
       reason: "rhs",
       note: {
         en: "The right angle at M is marked in both triangles, and OA = OB because both are radii — that is the hypotenuse, matched. Two pieces of RHS down, with one more still to spot.",
-        af: "Die regte hoek by M is in albei driehoeke gemerk, en OA = OB omdat albei radiusse is — dit is die skuinssy, opgestel. Twee stukke van RHS klaar, met nog een om raak te sien.",
+        af: "Die regte hoek by M is in albei driehoeke gemerk, en OA = OB omdat albei radiusse is — dit is die skuinssy, opgestel. Twee stukke van RSS klaar, met nog een om raak te sien.",
       },
     },
 
@@ -162,7 +162,7 @@ export const round = {
       reason: "commonSide",
       note: {
         en: "OM belongs to both triangles — the same segment, walked twice, once from each side. Right angle, hypotenuse, and now a shared side: RHS is complete.",
-        af: "OM behoort aan albei driehoeke — dieselfde segment, twee keer geloop, een keer van elke kant af. Regte hoek, skuinssy, en nou 'n gedeelde sy: RHS is volledig.",
+        af: "OM behoort aan albei driehoeke — dieselfde segment, twee keer geloop, een keer van elke kant af. Regte hoek, skuinssy, en nou 'n gedeelde sy: RSS is volledig.",
       },
     },
 
@@ -203,7 +203,7 @@ export const round = {
       diagram: FIG_CONSTRUCT,
       note: {
         en: "<b>Construct two radii, then prove the triangles congruent.</b><br><br>That one sentence is what you carry into the next picture — not the write-up, not the letters, just the move. Every time you see a line from a circle's centre meeting a chord, this is the first thing to reach for: join the centre to both ends of the chord, and let RHS do the rest.<br><br>Next: the exact same move, a rotated picture, and new letters — because the construction never cared what the points were called.",
-        af: "<b>Konstrueer twee radiusse, bewys dan die driehoeke kongruent.</b><br><br>Daardie een sin is wat jy na die volgende prentjie toe saamdra — nie die uitskryfwerk nie, nie die letters nie, net die stap. Elke keer wanneer jy 'n lyn van 'n sirkel se middelpunt sien wat 'n koord ontmoet, is dit die eerste ding om na te gryp: verbind die middelpunt aan albei ente van die koord, en laat RHS die res doen.<br><br>Volgende: presies dieselfde stap, 'n gedraaide prentjie, en nuwe letters — want die konstruksie het nooit omgegee wat die punte genoem word nie.",
+        af: "<b>Konstrueer twee radiusse, bewys dan die driehoeke kongruent.</b><br><br>Daardie een sin is wat jy na die volgende prentjie toe saamdra — nie die uitskryfwerk nie, nie die letters nie, net die stap. Elke keer wanneer jy 'n lyn van 'n sirkel se middelpunt sien wat 'n koord ontmoet, is dit die eerste ding om na te gryp: verbind die middelpunt aan albei ente van die koord, en laat RSS die res doen.<br><br>Volgende: presies dieselfde stap, 'n gedraaide prentjie, en nuwe letters — want die konstruksie het nooit omgegee wat die punte genoem word nie.",
       },
     },
 

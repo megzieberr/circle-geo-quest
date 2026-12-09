@@ -385,33 +385,38 @@ export const PARTS = {
    "27. WISKUNDE SAGs 2026" pp.29-32. Where the appendix lists several
    accepted forms we store the most common one and let the checker accept
    the variants.
+   Afrikaans column: Megan's rulings of 9 Dec 2026 sit on top of the appendix
+   (her own notes' forms): "omgek." + the ordinary reason, "rkl-koord stelling",
+   "∠e in semi ⊙", "mdpt" (never "midpt"), RSS (not RHS), "Konstruksie".
+   The long official forms stay correct answers: pickers mark by code, and the
+   server-side checker marks by meaning.
    Audit + rationale for every change: docs/ieb-acceptable-reasons.md */
 export const REASONS = {
-  tanChord:      { en: "tan chord theorem",        af: "raaklyn koord stelling" },
+  tanChord:      { en: "tan chord theorem",        af: "rkl-koord stelling" },
   straightLine:  { en: "∠s on a str line",         af: "∠e op reguit lyn" },
   triSum:        { en: "Int ∠s Δ",                 af: "binne ∠e Δ" },
   tanRadius:     { en: "tan ⊥ radius",             af: "raaklyn ⊥ radius" },
   tanDiameter:   { en: "tan ⊥ diameter",           af: "raaklyn ⊥ middellyn" },
   // converses — used to PROVE a line is a tangent
-  tanRadiusConv: { en: "converse tan ⊥ radius",    af: "omgekeerde raaklyn ⊥ radius" },
-  tanChordConv:  { en: "converse tan chord theorem", af: "omgekeerde raaklyn koord stelling" },
-  // NB the appendix keeps ∠ SINGULAR in the Afrikaans semi-circle reasons
-  semiCircle:    { en: "∠s in semi-circle",        af: "∠ in halwe sirkel" },
+  tanRadiusConv: { en: "converse tan ⊥ radius",    af: "omgek. raaklyn ⊥ radius" },
+  tanChordConv:  { en: "converse tan chord theorem", af: "omgek. rkl-koord stelling" },
+  // Afrikaans: Megan's ruling 9 Dec 2026 ("semi" stays, ∠e plural, as in her notes)
+  semiCircle:    { en: "∠s in semi-circle",        af: "∠e in semi ⊙" },
   // converse — used to PROVE a chord is a diameter
-  semiCircleConv:{ en: "converse ∠s in semi-circle", af: "omgekeerde ∠ in halwe sirkel" },
+  semiCircleConv:{ en: "converse ∠s in semi-circle", af: "omgek. ∠e in semi ⊙" },
   tansCommonPt:  { en: "tans from same pt",        af: "raaklyne vanaf dieselfde punt" },
   sameSeg:       { en: "∠s in the same seg",       af: "∠e in dieselfde segment" },
   isosBase:      { en: "∠s opp equal sides",       af: "∠e teenoor gelyke sye" },
   sidesOppAngles:{ en: "sides opp equal ∠s",       af: "sye teenoor gelyke ∠e" },
-  centreDouble:  { en: "∠ at centre = 2 × ∠ at circumference", af: "Midpt∠ = 2 × Omtreks∠" },
-  centrePerpChord:{ en: "line from centre ⊥ to chord", af: "lyn vanuit midpt ⊥ op koord" },
-  centreMidChord:{ en: "line from centre to midpt of chord", af: "lyn vanuit midpt na midpt van koord" },
+  centreDouble:  { en: "∠ at centre = 2 × ∠ at circumference", af: "Mdpt∠ = 2 × Omtreks∠" },
+  centrePerpChord:{ en: "line from centre ⊥ to chord", af: "lyn vanuit mdpt ⊥ op koord" },
+  centreMidChord:{ en: "line from centre to midpt of chord", af: "lyn vanuit mdpt na mdpt van koord" },
   cyclicOpp:     { en: "opp ∠s of cyclic quad",    af: "teenoorst. ∠e van kvh" },
   cyclicExt:     { en: "ext ∠ of cyclic quad",     af: "buite ∠ van kvh" },
   // converses — used to PROVE a quadrilateral is cyclic ("converse" is essential)
-  cyclicOppConv: { en: "converse opp ∠s of cyclic quad", af: "omgekeerde teenoorst. ∠e van kvh" },
-  cyclicExtConv: { en: "converse ext ∠ of cyclic quad",  af: "omgekeerde buite∠ van kvh" },
-  sameSegConv:   { en: "converse ∠s in the same seg",    af: "omgekeerde ∠e in dieselfde segment" },
+  cyclicOppConv: { en: "converse opp ∠s of cyclic quad", af: "omgek. teenoorst. ∠e van kvh" },
+  cyclicExtConv: { en: "converse ext ∠ of cyclic quad",  af: "omgek. buite ∠ van kvh" },
+  sameSegConv:   { en: "converse ∠s in the same seg",    af: "omgek. ∠e in dieselfde segment" },
   equalChords:   { en: "equal chords; equal ∠s",   af: "gelyke koorde; gelyke ∠e" },
   equalCirclesChords: { en: "equal circles; equal chords; equal ∠s",
                         af: "gelyke sirkels; gelyke koorde; gelyke ∠e" },
@@ -424,11 +429,11 @@ export const REASONS = {
   // (removed) diamMidChord — welded two theorems together, was not an IEB reason,
   // and had zero usages. Resolved via LEGACY below. See docs/ieb-acceptable-reasons.md.
   // proof-building reasons
-  construction:  { en: "construction",        af: "konstruksie" },
+  construction:  { en: "construction",        af: "Konstruksie" },
   given:         { en: "given",               af: "gegee" },
   radii:         { en: "radii",               af: "radii" },
   commonSide:    { en: "common",              af: "gemeen" },
-  rhs:           { en: "RHS",                 af: "RHS" },
+  rhs:           { en: "RHS",                 af: "RSS" },
   congTri:       { en: "≡ Δs",                af: "≡ Δe" },
   triExt:        { en: "ext ∠ of Δ",          af: "buite ∠ van Δ" },
   roundPt:       { en: "∠s round a pt",       af: "∠e om 'n punt" },
@@ -541,7 +546,7 @@ LEGACY["base ∠s of isos △ (TA = TB)"] = {
 };
 LEGACY["tan-chord theorem (chord TS at T)"] = {
   en: "tan chord theorem (chord TS at T)",
-  af: "raaklyn koord stelling (koord TS by T)",
+  af: "rkl-koord stelling (koord TS by T)",
 };
 LEGACY["alt ∠s, AB ∥ SU"] = { en: "alt ∠s, AB ∥ SU", af: "verw. ∠e, AB ∥ SU" };
 
@@ -566,11 +571,11 @@ LEGACY["radii equal"]                    = REASONS.radii;
    rendering the pre-Appendix-G English in BOTH languages. Map them whole. */
 LEGACY["tan-chord theorem · ∠s on a str line · ∠ sum of △"] = {
   en: "tan chord theorem · ∠s on a str line · Int ∠s Δ",
-  af: "raaklyn koord stelling · ∠e op reguit lyn · binne ∠e Δ",
+  af: "rkl-koord stelling · ∠e op reguit lyn · binne ∠e Δ",
 };
 LEGACY["tan ⊥ diameter · ∠ in semi-circle · tans from common pt"] = {
   en: "tan ⊥ diameter · ∠s in semi-circle · tans from same pt",
-  af: "raaklyn ⊥ middellyn · ∠ in halwe sirkel · raaklyne vanaf dieselfde punt",
+  af: "raaklyn ⊥ middellyn · ∠e in semi ⊙ · raaklyne vanaf dieselfde punt",
 };
 
 export function reasonAuto(phrase) {

@@ -48,11 +48,11 @@ export const round = {
     { type: "note",
       prompt: { en: "Three ways to prove a cyclic quad", af: "Drie maniere om 'n koordevierhoek te bewys" },
       diagrams: [
-        { diagram: WAY_OPP, caption: { en: "<b>1.</b> Opposite ∠s add to 180°<br><i>converse opp ∠s of cyclic quad</i>", af: "<b>1.</b> Teenoorst. ∠e tel tot 180°<br><i>omgekeerde teenoorst. ∠e van kvh</i>" } },
-        { diagram: WAY_EXT, caption: { en: "<b>2.</b> Ext ∠ = int opposite ∠<br><i>converse ext ∠ of cyclic quad</i>", af: "<b>2.</b> Buite∠ = binne-teenoorst. ∠<br><i>omgekeerde buite∠ van kvh</i>" } },
-        { diagram: WAY_SEG, caption: { en: "<b>3.</b> Two equal ∠s, same side of a line<br><i>converse ∠s in same seg</i>", af: "<b>3.</b> Twee gelyke ∠e, selfde kant<br><i>omgekeerde ∠e in selfde segm.</i>" } },
+        { diagram: WAY_OPP, caption: { en: "<b>1.</b> Opposite ∠s add to 180°<br><i>converse opp ∠s of cyclic quad</i>", af: "<b>1.</b> Teenoorst. ∠e tel tot 180°<br><i>omgek. teenoorst. ∠e van kvh</i>" } },
+        { diagram: WAY_EXT, caption: { en: "<b>2.</b> Ext ∠ = int opposite ∠<br><i>converse ext ∠ of cyclic quad</i>", af: "<b>2.</b> Buite∠ = binne-teenoorst. ∠<br><i>omgek. buite ∠ van kvh</i>" } },
+        { diagram: WAY_SEG, caption: { en: "<b>3.</b> Two equal ∠s, same side of a line<br><i>converse ∠s in same seg</i>", af: "<b>3.</b> Twee gelyke ∠e, selfde kant<br><i>omgek. ∠e in dieselfde segment</i>" } },
       ],
-      note: { en: "Any ONE of these three proves a quad (or four points) is cyclic. Each reason starts with the word <b>converse</b> — that word is essential. Watch out: the plain reasons (no “converse”) are the forward theorems, only used once you ALREADY know it's cyclic.", af: "Enige EEN van hierdie drie bewys 'n vierhoek (of vier punte) is 'n koordevierhoek. Elke rede begin met die woord <b>omgekeerde</b> — daardie woord is noodsaaklik. Pasop: die gewone redes (geen “omgekeerde”) is die vorentoe stellings, net gebruik wanneer jy AL weet dis 'n koordevierhoek." } },
+      note: { en: "Any ONE of these three proves a quad (or four points) is cyclic. Each reason starts with the word <b>converse</b> — that word is essential. Watch out: the plain reasons (no “converse”) are the forward theorems, only used once you ALREADY know it's cyclic.", af: "Enige EEN van hierdie drie bewys 'n vierhoek (of vier punte) is 'n koordevierhoek. Elke rede begin met <b>omgek.</b> (omgekeerde) — daardie woord is noodsaaklik. Pasop: die gewone redes (geen “omgek.”) is die vorentoe stellings, net gebruik wanneer jy AL weet dis 'n koordevierhoek." } },
 
     { type: "blank",
       prompt: { en: "Now you try — opposite angles", af: "Nou jy — teenoorstaande hoeke" },
@@ -65,8 +65,8 @@ export const round = {
         { en: "", af: "" },
       ],
       hints: [
-        { en: "Two angles that add to 180° are 'supplementary'. And the reason MUST start with 'converse'.", af: "Twee hoeke wat tot 180° optel is 'supplementêr'. En die rede MOET met 'omgekeerde' begin." },
-        { en: "Supplementary opposite angles → converse opp ∠s of cyclic quad.", af: "Supplementêre teenoorstaande hoeke → omgekeerde teenoorst. ∠e van kvh." },
+        { en: "Two angles that add to 180° are 'supplementary'. And the reason MUST start with 'converse'.", af: "Twee hoeke wat tot 180° optel is 'supplementêr'. En die rede MOET met 'omgek.' begin." },
+        { en: "Supplementary opposite angles → converse opp ∠s of cyclic quad.", af: "Supplementêre teenoorstaande hoeke → omgek. teenoorst. ∠e van kvh." },
       ],
       note: { en: "Supplementary opposite angles prove a cyclic quad — by the converse.", af: "Supplementêre teenoorstaande hoeke bewys 'n koordevierhoek — deur die omgekeerde." } },
 
@@ -82,7 +82,7 @@ export const round = {
       ],
       hints: [
         { en: "The exterior angle copies the angle diagonally across the quad — and pick the 'converse' reason.", af: "Die buitehoek kopieer die hoek dwarsoor die vierhoek — en kies die 'omgekeerde' rede." },
-        { en: "Exterior = interior OPPOSITE angle → converse ext ∠ of cyclic quad.", af: "Buite = binne-TEENOORSTAANDE hoek → omgekeerde buite∠ van kvh." },
+        { en: "Exterior = interior OPPOSITE angle → converse ext ∠ of cyclic quad.", af: "Buite = binne-TEENOORSTAANDE hoek → omgek. buite ∠ van kvh." },
       ],
       note: { en: "Exterior angle = interior opposite angle proves a cyclic quad — by the converse.", af: "Buitehoek = binne-teenoorstaande hoek bewys 'n koordevierhoek — deur die omgekeerde." } },
 
@@ -98,7 +98,7 @@ export const round = {
       ],
       hints: [
         { en: "Two angles on the same chord, on the same side — what must they be to force the points onto one circle?", af: "Twee hoeke op dieselfde koord, aan dieselfde kant — wat moet hulle wees om die punte op een sirkel te dwing?" },
-        { en: "If they're EQUAL → converse ∠s in same seg.", af: "As hulle GELYK is → omgekeerde ∠e in selfde segm." },
+        { en: "If they're EQUAL → converse ∠s in same seg.", af: "As hulle GELYK is → omgek. ∠e in dieselfde segment" },
       ],
       note: { en: "Equal angles on the same chord (same side) prove the points are concyclic — by the converse.", af: "Gelyke hoeke op dieselfde koord (selfde kant) bewys die punte is konsiklies — deur die omgekeerde." } },
   ],

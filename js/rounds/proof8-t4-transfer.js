@@ -644,12 +644,12 @@ export const round = {
         { en: "This proof uses TWO different 90°s, from TWO different theorems. Check each one is credited to the theorem that actually produces it — one of them has borrowed the OTHER one's reason.",
           af: "Hierdie bewys gebruik TWEE verskillende 90°'e, van TWEE verskillende stellings. Kyk of elkeen aan die stelling gekrediteer word wat dit werklik lewer — een van hulle het die ANDER een se rede geleen." },
         { en: "∠STD = 90° really is \"tan ⊥ diameter\" (T is where the tangent touches). But ∠TPD = 90° is at P, nowhere near the tangent — that one is \"∠s in semi-circle\", not \"tan ⊥ diameter\".",
-          af: "∠STD = 90° is werklik \"raaklyn ⊥ middellyn\" (T is waar die raaklyn raak). Maar ∠TPD = 90° is by P, nêrens naby die raaklyn nie — daardie een is \"∠ in halwe sirkel\", nie \"raaklyn ⊥ middellyn\" nie." },
+          af: "∠STD = 90° is werklik \"raaklyn ⊥ middellyn\" (T is waar die raaklyn raak). Maar ∠TPD = 90° is by P, nêrens naby die raaklyn nie — daardie een is \"∠e in semi ⊙\", nie \"raaklyn ⊥ middellyn\" nie." },
       ],
       reason: "semiCircle",
       note: {
         en: "∠TPD = 90° is correct, but \"tan ⊥ diameter\" is the wrong reason for it — that theorem only ever produces a right angle AT the point of tangency, T. ∠TPD sits at P, a point on the circle seeing the diameter TD from the outside — that is \"∠s in semi-circle\", a different theorem that happens to also give 90° here.",
-        af: "∠TPD = 90° is korrek, maar \"raaklyn ⊥ middellyn\" is die verkeerde rede daarvoor — daardie stelling lewer net ooit 'n regte hoek BY die raakpunt, T. ∠TPD sit by P, 'n punt op die sirkel wat die middellyn TD van buite af sien — dit is \"∠ in halwe sirkel\", 'n ander stelling wat toevallig ook hier 90° gee.",
+        af: "∠TPD = 90° is korrek, maar \"raaklyn ⊥ middellyn\" is die verkeerde rede daarvoor — daardie stelling lewer net ooit 'n regte hoek BY die raakpunt, T. ∠TPD sit by P, 'n punt op die sirkel wat die middellyn TD van buite af sien — dit is \"∠e in semi ⊙\", 'n ander stelling wat toevallig ook hier 90° gee.",
       },
     },
 

@@ -97,6 +97,6 @@ export const round = {
         { en: "Centre = 2 × circumference. Work out 2 × 40.", af: "Middelpunt = 2 × omtrek. Bereken 2 × 40." },
       ],
       reason: "centreDouble",
-      note: { en: "Centre = 2 × 40° = 80°. Reason: ∠ at centre = 2 × ∠ at circumference.", af: "Middelpunt = 2 × 40° = 80°. Rede: Midpt∠ = 2 × Omtreks∠." } },
+      note: { en: "Centre = 2 × 40° = 80°. Reason: ∠ at centre = 2 × ∠ at circumference.", af: "Middelpunt = 2 × 40° = 80°. Rede: Mdpt∠ = 2 × Omtreks∠." } },
   ],
 };

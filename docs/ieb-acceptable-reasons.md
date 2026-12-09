@@ -4,10 +4,11 @@
 (`27. MATHEMATICS SAGs 2026`, pp. 29–32). The SAGs say the shortened forms below are the
 encouraged ones, and markers work from this list.
 
-**Scope note — English only.** Appendix G is published in English. IEB does not publish an
-Afrikaans reasons list, so **for `af` the DBE "Aanvaarbare Redes (Euclidean Geometry)" list
-remains the authority.** The `js/i18n.js` header comment is therefore right about Afrikaans
-and wrong only about English; it should say so explicitly rather than being replaced.
+**Scope note (corrected 9 Dec 2026).** This audit (29 Jul 2026) first said the IEB publishes
+the appendix in English only. That was wrong: the next day (commit `aff0ad3`, 30 Jul 2026) the
+Afrikaans column was aligned with the IEB's own Afrikaans appendix, `27. WISKUNDE SAGs 2026`
+pp. 29-32, as the `js/i18n.js` header says. Since 9 Dec 2026 Megan's own rulings sit on top of
+that for the Afrikaans column: see **Afrikaans: Megan's rulings (9 Dec 2026)** at the end.
 
 Status key: ✅ already exact · ✏️ wording changed · ➕ added · ⚠️ needs a decision
 
@@ -123,21 +124,11 @@ does not force an unverified Afrikaans change.
 
 ---
 
-## Afrikaans — needs a second pass
+## Afrikaans: the July second pass (done)
 
-Every `af` string was left alone except where the English change forced a pluralisation.
-The following need checking against the DBE *Aanvaarbare Redes* list before the Afrikaans
-build ships. They are marked `TODO(af)` in `js/i18n.js`:
-
-- `sss` / `sas` / `aas` — the DBE Afrikaans abbreviations are likely `SSS` / `SHS` / `HHS`
-  (sy-hoek-sy, hoek-hoek-sy). Currently set to the English forms so nothing is silently
-  wrong. **Do not ship the `af` build until confirmed.**
-- `semiCircle` — `"∠e in semi sirkel"`. `halfsirkel` (one word) is the standard term;
-  `semi sirkel` looks like an anglicism that predates this audit. Vocabulary left
-  untouched, only the `∠ → ∠e` pluralisation applied.
-- `tanChordConv` — `"omgekeerde raaklyn-koord"` is missing the noun (`-stelling`).
-- `vertOpp`, `adjSupp`, `perpBisChord`, `semiCircleConv`, `equalCirclesChords` — new
-  entries, translations are best-effort.
+The July list of Afrikaans to-dos (SHS/HHS, "semi sirkel", the missing "stelling" in the
+tan-chord converse, the new entries) was settled on 30 Jul 2026 in `aff0ad3` against the IEB
+Afrikaans appendix. The 9 Dec 2026 rulings below then changed some of those forms again.
 
 ---
 
@@ -155,3 +146,65 @@ sides — rather than in circle theorems. Worth separating the two issues:
 If the gap persists, the cheapest fix is a short foundations round in front of Investigation
 Station — the reason-picker questions in `js/questions.js` (`type: "reason"`) already do
 exactly this job and would need content, not code.
+
+---
+
+## Afrikaans: Megan's rulings (9 Dec 2026)
+
+**Why.** The Afrikaans column now follows the forms in Megan's own Afrikaans geometry notes
+(her Graad 11 *Meetkunde* booklet), so the app, her booklet and her class say the same thing.
+Her rulings, in her words, are kept in
+`Tutoring Workshop\Boekies 2027\_kaart\G11-07-REDES-VERSKILLE.md`, sections E and G; the DBE list
+they were checked against is `RIGLYNE-REDES-AF.md` in the same folder.
+The English column did not change.
+
+The rulings:
+- an omgekeerde reason is **"omgek." + the ordinary reason**, not "omgekeerde ..."
+- **"rkl-koord stelling"** and **"omgek. rkl-koord stelling"**, with "stelling" kept
+- **"∠e in semi ⊙"** stays ("semi" is also in the DBE guideline's own text: "Hoeke in half- of semi-sirkels")
+- **"mdpt"**, never "midpt"
+- **RSS**, not RHS (Regte hoek, Skuinssy, Sy)
+- proof words: **Konstruksie**, radii, gegee, uit ≡, gemeen
+
+| code | was | now |
+|---|---|---|
+| `tanChord` | raaklyn koord stelling | rkl-koord stelling |
+| `tanChordConv` | omgekeerde raaklyn koord stelling | omgek. rkl-koord stelling |
+| `semiCircle` | ∠ in halwe sirkel | ∠e in semi ⊙ |
+| `semiCircleConv` | omgekeerde ∠ in halwe sirkel | omgek. ∠e in semi ⊙ |
+| `tanRadiusConv` | omgekeerde raaklyn ⊥ radius | omgek. raaklyn ⊥ radius |
+| `cyclicOppConv` | omgekeerde teenoorst. ∠e van kvh | omgek. teenoorst. ∠e van kvh |
+| `cyclicExtConv` | omgekeerde buite∠ van kvh | omgek. buite ∠ van kvh (spaced like `cyclicExt`) |
+| `sameSegConv` | omgekeerde ∠e in dieselfde segment | omgek. ∠e in dieselfde segment |
+| `centreDouble` | Midpt∠ = 2 × Omtreks∠ | Mdpt∠ = 2 × Omtreks∠ |
+| `centrePerpChord` | lyn vanuit midpt ⊥ op koord | lyn vanuit mdpt ⊥ op koord |
+| `centreMidChord` | lyn vanuit midpt na midpt van koord | lyn vanuit mdpt na mdpt van koord |
+| `rhs` | RHS | RSS |
+| `construction` | konstruksie | Konstruksie |
+
+`given` (gegee), `radii` (radii) and `commonSide` (gemeen) already matched. The three
+LEGACY compound entries in `js/i18n.js` follow the same changes.
+
+**Hand-typed copies.** 66 Afrikaans strings in 19 files (18 round/adventure files plus
+`js/why.js`) typed these reasons out by hand instead of calling `reason()`; all were changed the same way, plus one bracket in
+`proof8b-t4-join-pairs.js`. Only reasons were changed: where a sentence names a theorem in
+ordinary words ("die raaklyn-koord-hoek", "die omgekeerde van ...") it was left as written.
+In `converse-intro.js` the two lines that teach "the reason must start with *omgekeerde*"
+now say "omgek." (with "(omgekeerde)" once, so the full word is still taught), and
+"omgekeerde ∠e in selfde segm." became the table's "omgek. ∠e in dieselfde segment". In
+`invest04-prove-it.js` the accepted-wordings note now lists "∠ in halwe sirkel" as still accepted.
+
+**Long forms are still right answers.** Reason pickers and chips mark by code or by a
+`correct: true` flag, never by the words on the button, so no right answer changed. Typed
+answers go to the server-side checker (`check-answer`), which marks by meaning. Its only memo
+that lists Afrikaans forms is `s4p5` in `supabase/phase16.sql`. On 9 Dec 2026 "∠e in semi ⊙"
+was added in front of "hoek in halwe sirkel / middellyn onderspan regte hoek" (file and live
+database both); a learner typing the long official form is still accepted.
+
+**Left as they were, on purpose:**
+- the English column, including the English text in `invest04-prove-it.js` that quotes the
+  Afrikaans "∠ in halwe sirkel";
+- forms where her notes are shorter than the list but no ruling covers them, asked on
+  9 Dec 2026; she said they are good as they are, so they stay: `congTri` (≡ Δe, or "uit ≡"?), `tanRadius` / `tanDiameter`
+  (rkl ⟂ rad?), `tansCommonPt` (rkl vanuit dieselfde pt?), `sameSeg` (∠e in dies seg?),
+  `cyclicOpp` (t.o. ∠e van kvh?), and the rest of the mdpt reasons (lyn van mdpt ...?).

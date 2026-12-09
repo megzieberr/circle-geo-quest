@@ -116,7 +116,7 @@ export const round = {
       diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "x", o: { v: 49 } }, { at: "A", legs: ["T", "B"], t: "57°", o: { v: 57 } }, { at: "T", legs: ["A", "B"], t: "74°", o: { v: 74 } } ] },
       options: [ { text: "49°", correct: true }, { text: "57°" }, { text: "74°" }, { text: "62°" } ],
-      answer: { en: "∠ABT = 180° − 57° − 74° = 49°; x = ∠ABT = 49° (tan-chord: ∠UTA = ∠ABT in the alternate segment).", af: "∠ABT = 180° − 57° − 74° = 49°; x = ∠ABT = 49° (raaklyn-koord: ∠UTA = ∠ABT in die oorstaande segment)." },
+      answer: { en: "∠ABT = 180° − 57° − 74° = 49°; x = ∠ABT = 49° (tan-chord: ∠UTA = ∠ABT in the alternate segment).", af: "∠ABT = 180° − 57° − 74° = 49°; x = ∠ABT = 49° (rkl-koord stelling: ∠UTA = ∠ABT in die oorstaande segment)." },
       explainReason: "tanChord",
       hints: [
         { en: "First find ∠ABT using the angle sum of △TAB (the three angles add to 180°).",
@@ -221,7 +221,7 @@ export const round = {
       diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "49°", o: { v: 49 } }, { at: "A", legs: ["T", "B"], t: "57°", o: { v: 57 } }, { at: "T", legs: ["A", "B"], t: "x", o: { v: 74 } } ] },
       options: [ { text: "74°", correct: true }, { text: "49°" }, { text: "57°" }, { text: "82°" } ],
-      answer: { en: "∠ABT = ∠UTA = 49° (tan-chord, alternate segment); x = 180° − 49° − 57° = 74°.", af: "∠ABT = ∠UTA = 49° (raaklyn-koord, oorstaande segment); x = 180° − 49° − 57° = 74°." },
+      answer: { en: "∠ABT = ∠UTA = 49° (tan-chord, alternate segment); x = 180° − 49° − 57° = 74°.", af: "∠ABT = ∠UTA = 49° (rkl-koord stelling, oorstaande segment); x = 180° − 49° − 57° = 74°." },
       explainReason: "tanChord",
       hints: [
         { en: "The tangent-chord angle equals the angle in the alternate segment: ∠ABT = ∠UTA = 49°.", af: "Die raaklyn-koord-hoek is gelyk aan die hoek in die oorstaande segment: ∠ABT = ∠UTA = 49°." },
@@ -234,7 +234,7 @@ export const round = {
       diagram: { pts: { T: 270, A: 38, P: 150, Q: 330 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["P", "T"], ["P", "A"], ["Q", "T"], ["Q", "A"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "64°", o: { v: 64 } }, { at: "Q", legs: ["T", "A"], t: "x", o: { v: 116 } } ] },
       options: [ { text: "116°", correct: true }, { text: "64°" }, { text: "124°" }, { text: "52°" } ],
-      answer: { en: "∠TPA = ∠UTA = 64° (tan-chord); ∠TQA is on the opposite side of TA, so x = 180° − 64° = 116°.", af: "∠TPA = ∠UTA = 64° (raaklyn-koord); ∠TQA is aan die ander kant van TA, dus x = 180° − 64° = 116°." },
+      answer: { en: "∠TPA = ∠UTA = 64° (tan-chord); ∠TQA is on the opposite side of TA, so x = 180° − 64° = 116°.", af: "∠TPA = ∠UTA = 64° (rkl-koord stelling); ∠TQA is aan die ander kant van TA, dus x = 180° − 64° = 116°." },
       explainReason: "tanChord",
       hints: [
         { en: "The tangent-chord angle equals ∠TPA in the alternate segment: ∠TPA = 64°.", af: "Die raaklyn-koord-hoek is gelyk aan ∠TPA in die oorstaande segment: ∠TPA = 64°." },
@@ -286,7 +286,7 @@ export const round = {
       diagram: { pts: { T: 270, A: 36, B: 172 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg-", "B"], t: "49°", o: { v: 49 } }, { at: "B", legs: ["T", "A"], t: "63°", o: { v: 63 } }, { at: "T", legs: ["A", "B"], t: "x", o: { v: 68 } } ] },
       options: [ { text: "68°", correct: true }, { text: "49°" }, { text: "63°" }, { text: "75°" } ],
-      answer: { en: "∠TAB = ∠STB = 49° (tan-chord, alternate segment); x = 180° − 49° − 63° = 68°.", af: "∠TAB = ∠STB = 49° (raaklyn-koord, oorstaande segment); x = 180° − 49° − 63° = 68°." },
+      answer: { en: "∠TAB = ∠STB = 49° (tan-chord, alternate segment); x = 180° − 49° − 63° = 68°.", af: "∠TAB = ∠STB = 49° (rkl-koord stelling, oorstaande segment); x = 180° − 49° − 63° = 68°." },
       explainReason: "tanChord",
       hints: [
         { en: "The tangent-chord angle equals the angle in the alternate segment: ∠TAB = ∠STB = 49°.", af: "Die raaklyn-koord-hoek is gelyk aan die hoek in die oorstaande segment: ∠TAB = ∠STB = 49°." },
@@ -325,7 +325,7 @@ export const round = {
       diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "49°", o: { v: 49 } }, { at: "T", legs: ["A", "B"], t: "74°", o: { v: 74 } }, { at: "A", legs: ["T", "B"], t: "x", o: { v: 57 } } ] },
       options: [ { text: "57°", correct: true }, { text: "49°" }, { text: "74°" }, { text: "64°" } ],
-      answer: { en: "∠ABT = ∠UTA = 49° (tan-chord); x = 180° − 74° − 49° = 57°.", af: "∠ABT = ∠UTA = 49° (raaklyn-koord); x = 180° − 74° − 49° = 57°." },
+      answer: { en: "∠ABT = ∠UTA = 49° (tan-chord); x = 180° − 74° − 49° = 57°.", af: "∠ABT = ∠UTA = 49° (rkl-koord stelling); x = 180° − 74° − 49° = 57°." },
       explainReason: "tanChord",
       hints: [
         { en: "The tangent-chord angle equals ∠ABT in the alternate segment: ∠ABT = 49°.", af: "Die raaklyn-koord-hoek is gelyk aan ∠ABT in die oorstaande segment: ∠ABT = 49°." },

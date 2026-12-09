@@ -81,7 +81,7 @@ export const round = {
       ],
       hints: [
         { en: "∠APB is the angle at the CIRCUMFERENCE, and ∠AOB is the angle at the CENTRE, both standing on the same arc AB. What connects those two?", af: "∠APB is die hoek by die OMTREK, en ∠AOB is die hoek by die MIDDELPUNT, en albei staan op dieselfde boog AB. Wat verbind daardie twee?" },
-        { en: "∠ at centre = 2 × ∠ at circumference. ∠APB = 67.5°, so ∠AOB = 2 × 67.5°.", af: "Midpt∠ = 2 × Omtreks∠. ∠APB = 67.5°, dus ∠AOB = 2 × 67.5°." },
+        { en: "∠ at centre = 2 × ∠ at circumference. ∠APB = 67.5°, so ∠AOB = 2 × 67.5°.", af: "Mdpt∠ = 2 × Omtreks∠. ∠APB = 67.5°, dus ∠AOB = 2 × 67.5°." },
       ],
       reason: "centreDouble",
       note: {

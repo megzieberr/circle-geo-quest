@@ -480,13 +480,13 @@ export const ADVENTURES = [
     rows: [
       { s: "∠OMA = 90°",
         parts: [{ en: "given", af: "gegee" }],
-        decoys: [{ en: "construction", af: "konstruksie" }, { en: "tan ⊥ radius", af: "raaklyn ⊥ radius" }] },
+        decoys: [{ en: "construction", af: "Konstruksie" }, { en: "tan ⊥ radius", af: "raaklyn ⊥ radius" }] },
       { s: "AM = MB",
-        parts: [{ en: "line from centre", af: "lyn vanuit midpt" }, { en: "⊥", af: "⊥" }, { en: "to chord", af: "op koord" }],
+        parts: [{ en: "line from centre", af: "lyn vanuit mdpt" }, { en: "⊥", af: "⊥" }, { en: "to chord", af: "op koord" }],
         decoys: [{ en: "line from midpt", af: "lyn vanuit koord" }, { en: "∥", af: "∥" }] },
       { s: "OA² = OM² + AM²",
         parts: [{ en: "Pythagoras", af: "Pythagoras" }],
-        decoys: [{ en: "line from centre ⊥ to chord", af: "lyn vanuit midpt ⊥ op koord" }, { en: "radii", af: "radii" }] },
+        decoys: [{ en: "line from centre ⊥ to chord", af: "lyn vanuit mdpt ⊥ op koord" }, { en: "radii", af: "radii" }] },
     ],
   },
   {

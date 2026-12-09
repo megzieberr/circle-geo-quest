@@ -133,7 +133,7 @@ export const round = {
         { en: "Look back at the last round — what did we construct there to make two triangles appear out of nothing?",
           af: "Kyk terug na die vorige rondte — wat het ons daar gekonstrueer om twee driehoeke uit die niet te laat verskyn?" },
         { en: "OP and OQ. It does not matter that the chord is now called PQ instead of AB — same tool, same two triangles, same RHS.",
-          af: "OP en OQ. Dit maak nie saak dat die koord nou PQ genoem word in plaas van AB nie — dieselfde hulpmiddel, dieselfde twee driehoeke, dieselfde RHS." },
+          af: "OP en OQ. Dit maak nie saak dat die koord nou PQ genoem word in plaas van AB nie — dieselfde hulpmiddel, dieselfde twee driehoeke, dieselfde RSS." },
       ],
       note: {
         en: "Same tool, new letters: join the two radii, and the two right triangles are back — OPN and OQN this time. The picture rotated; the proof did not notice.",
@@ -223,12 +223,12 @@ export const round = {
         { en: "Count what SSS actually needs: three pairs of equal SIDES. Look at the three lines above it — how many are about sides, and how many are about an angle?",
           af: "Tel wat SSS werklik nodig het: drie pare gelyke SYE. Kyk na die drie reëls daarbo — hoeveel gaan oor sye, en hoeveel oor 'n hoek?" },
         { en: "Two sides (OP = OQ, ON = ON) and one angle (the right angle) is RHS, not SSS. Naming SSS here would need PN = NQ to already be known — but that is exactly the thing this solution is trying to prove.",
-          af: "Twee sye (OP = OQ, ON = ON) en een hoek (die regte hoek) is RHS, nie SSS nie. Om SSS hier te noem, sou PN = NQ reeds bekend moes wees — maar dit is presies die ding wat hierdie oplossing probeer bewys." },
+          af: "Twee sye (OP = OQ, ON = ON) en een hoek (die regte hoek) is RSS, nie SSS nie. Om SSS hier te noem, sou PN = NQ reeds bekend moes wees — maar dit is presies die ding wat hierdie oplossing probeer bewys." },
       ],
       reason: "rhs",
       note: {
         en: "△OPN ≡ △OQN is the right claim, but SSS is the wrong reason for it — this solution has two equal sides and a right angle, not three equal sides. Naming SSS here would need PN = NQ to already be true, and that is exactly the fact the solution is trying to reach. The real reason is RHS.",
-        af: "△OPN ≡ △OQN is die regte bewering, maar SSS is die verkeerde rede daarvoor — hierdie oplossing het twee gelyke sye en 'n regte hoek, nie drie gelyke sye nie. Om SSS hier te noem, sou PN = NQ reeds waar moes wees, en dit is presies die feit wat die oplossing probeer bereik. Die regte rede is RHS.",
+        af: "△OPN ≡ △OQN is die regte bewering, maar SSS is die verkeerde rede daarvoor — hierdie oplossing het twee gelyke sye en 'n regte hoek, nie drie gelyke sye nie. Om SSS hier te noem, sou PN = NQ reeds waar moes wees, en dit is presies die feit wat die oplossing probeer bereik. Die regte rede is RSS.",
       },
     },
 
@@ -269,7 +269,7 @@ export const round = {
       diagram: FIG_PQ_CONSTRUCT,
       note: {
         en: "The picture rotated. The letters changed from A, B, M to P, Q, N. The construction did not: join the two radii, then let RHS or SSS carry the rest — a right angle hands you equal pieces, equal pieces hand you a right angle, and either way the perpendicular bisector of the chord runs straight through the centre.<br><br>That is the whole trick of a proof round: the tool travels. The picture never has to.",
-        af: "Die prentjie het gedraai. Die letters het verander van A, B, M na P, Q, N. Die konstruksie het nie verander nie: verbind die twee radiusse, laat RHS of SSS dan die res doen — 'n regte hoek gee jou gelyke stukke, gelyke stukke gee jou 'n regte hoek, en in albei gevalle loop die middelloodlyn van die koord reguit deur die middelpunt.<br><br>Dit is die hele kuns van 'n bewysrondte: die stelling reis. Die prentjie hoef nooit nie.",
+        af: "Die prentjie het gedraai. Die letters het verander van A, B, M na P, Q, N. Die konstruksie het nie verander nie: verbind die twee radiusse, laat RSS of SSS dan die res doen — 'n regte hoek gee jou gelyke stukke, gelyke stukke gee jou 'n regte hoek, en in albei gevalle loop die middelloodlyn van die koord reguit deur die middelpunt.<br><br>Dit is die hele kuns van 'n bewysrondte: die stelling reis. Die prentjie hoef nooit nie.",
       },
     },
 
