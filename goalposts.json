@@ -1,0 +1,177 @@
+{
+ "version": 1,
+ "cohorts": [
+  "gr11"
+ ],
+ "skip_sundays": [
+  "2027-03-28"
+ ],
+ "text": {
+  "en": {
+   "one": "🥅 1 round to tomorrow's goal post",
+   "many": "🥅 {n} rounds to tomorrow's goal post"
+  },
+  "af": {
+   "one": "🥅 Nog 1 rondte tot môre se goal post",
+   "many": "🥅 Nog {n} rondtes tot môre se goal post"
+  }
+ },
+ "posts": [
+  {
+   "n": 1,
+   "date": "2027-01-18",
+   "kind": "main",
+   "ids": [
+    "intro",
+    "r1",
+    "linecentreintro",
+    "dline",
+    "rline",
+    "dpyth",
+    "r2"
+   ]
+  },
+  {
+   "n": 2,
+   "date": "2027-01-25",
+   "kind": "main",
+   "ids": [
+    "dcentre",
+    "subtend",
+    "r2b",
+    "r3",
+    "dsemi",
+    "r4"
+   ]
+  },
+  {
+   "n": 3,
+   "date": "2027-02-01",
+   "kind": "main",
+   "ids": [
+    "dsameseg",
+    "bowtie",
+    "r5",
+    "deqchord",
+    "r6"
+   ]
+  },
+  {
+   "n": 4,
+   "date": "2027-02-08",
+   "kind": "main",
+   "ids": [
+    "qcyclic",
+    "dcycopp",
+    "r7",
+    "dcycext",
+    "r8",
+    "convintro",
+    "eprovecyc"
+   ]
+  },
+  {
+   "n": 5,
+   "date": "2027-02-15",
+   "kind": "main",
+   "ids": [
+    "tanintro",
+    "tanchordintro",
+    "dtanchord",
+    "r10b",
+    "r10"
+   ]
+  },
+  {
+   "n": 6,
+   "date": "2027-02-22",
+   "kind": "main",
+   "ids": [
+    "dtanrad",
+    "r9",
+    "dtanpoint",
+    "r11",
+    "eprovetan"
+   ]
+  },
+  {
+   "n": 7,
+   "date": "2027-03-01",
+   "kind": "main",
+   "ids": [
+    "r12",
+    "r14",
+    "r15"
+   ]
+  },
+  {
+   "n": 8,
+   "date": "2027-03-08",
+   "kind": "main",
+   "ids": [
+    "r16",
+    "r18",
+    "r19"
+   ]
+  },
+  {
+   "n": 9,
+   "date": "2027-03-15",
+   "kind": "main",
+   "ids": [
+    "r20",
+    "r21"
+   ]
+  },
+  {
+   "n": 10,
+   "date": "2027-03-29",
+   "kind": "adventures",
+   "ids": [
+    "adv-centre-values",
+    "adv-cyclic-reasons",
+    "adv-tanchord-values",
+    "adv-centre-reasons",
+    "adv-tangentpoint-reasons",
+    "adv-linecentre-values",
+    "adv-equalchords-values",
+    "adv-exterior-reasons",
+    "adv-tanradius-values",
+    "adv-semicircle-mixed",
+    "adv-centre-mixed",
+    "adv-tanchord-mixed",
+    "adv-cyclic-mixed",
+    "adv-algebra-centre",
+    "adv-algebra-cyclic",
+    "adv-cyclic-spot",
+    "adv-tangentpoint-spot",
+    "adv-algebra-semicircle",
+    "adv-algebra-tanchord",
+    "adv-spot-centre",
+    "adv-spot-semicircle",
+    "adv-say-chord",
+    "adv-say-centre",
+    "adv-say-tangent",
+    "adv-say-cyclic"
+   ]
+  },
+  {
+   "n": 11,
+   "date": "2027-04-05",
+   "kind": "proofs",
+   "ids": [
+    "pr0",
+    "pr1",
+    "pr2",
+    "pr3",
+    "pr4",
+    "pr5",
+    "pr6",
+    "pr7",
+    "pr8",
+    "pr8b",
+    "pr9"
+   ]
+  }
+ ]
+}

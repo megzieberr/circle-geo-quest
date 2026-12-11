@@ -177,9 +177,19 @@ export const CONFIG = {
    order: each one runs from the round after the previous post's
    `last` up to and including its own `last`. Post 10 is every
    adventure, post 11 every proof round.
+
+   THE SUNDAY NOTE: on the Sunday before each post (15:00 SA) the
+   phone note goes to Gr11 learners not yet at that post. A Sunday in
+   `skipSundayNote` gets NO note (her ruling 11 Dec 2026: Easter Sunday
+   2027). Each entry must be the Sunday before a post; the check script
+   fails if not. AFTER ANY CHANGE IN THIS BLOCK run
+     node tools/gen-goalposts-json.mjs
+   (the server reads goalposts.json, made from this block).
    ============================================================ */
 export const GOAL_POSTS = {
   cohorts: ["gr11"],
+  skipSundayNote: ["2027-03-28"],   // Easter Sunday: no goal post note
+
   posts: [
     { n: 1,  date: "2027-01-18", last: "r2" },
     { n: 2,  date: "2027-01-25", last: "r4" },

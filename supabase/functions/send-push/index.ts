@@ -20,10 +20,23 @@
 // the browser can never hold the cron secret. This is the only mode the admin
 // dashboard is allowed to call.
 //
+// And a GOAL POST mode (2026-12, PUSH-GOALPOST-PLAN.md), called by its own
+// Sunday 15:00 SA cron job: send
+//   { "type": "goalpost" }
+// to note Gr11 learners who are not yet at the goal post dated tomorrow.
+// Add "dry_run": true to get back who WOULD get it, with the words, and send
+// nothing; only a dry run may also pass "as_of": "YYYY-MM-DD" to pretend
+// today is that SA date. The decisions live in goalpost-logic.js (pure,
+// tested by tools/check-goalpost-push.mjs). DEPLOY BOTH FILES.
+//
 // It runs on Deno, so libraries are imported with npm: specifiers.
 
 import { createClient } from "npm:@supabase/supabase-js@2";
 import webpush from "npm:web-push@3.6.7";
+import {
+  goalPostsProblem, goalpostPlan, needsProgress, sundayPost, notePayload,
+  goalpostEventAction, isYmd,
+} from "./goalpost-logic.js";
 
 // --- Configuration from environment ---------------------------------------
 // SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided automatically by
@@ -48,6 +61,25 @@ function saToday() {
     month: "2-digit",
     day: "2-digit",
   }).format(new Date());
+}
+
+// The goal posts as published with the site (tools/gen-goalposts-json.mjs
+// makes goalposts.json from js/config.js). Fetched fresh on every goal post
+// run, so a moved date needs no Supabase step. Override with a GOALPOSTS_URL
+// secret if the site ever moves.
+const GOALPOSTS_URL = Deno.env.get("GOALPOSTS_URL")
+  ?? "https://megzieberr.github.io/circle-geo-quest/goalposts.json";
+
+// deno-lint-ignore no-explicit-any
+async function loadGoalPosts(): Promise<{ gp: any; problem: string | null }> {
+  try {
+    const r = await fetch(`${GOALPOSTS_URL}?t=${Date.now()}`, { cache: "no-store" });
+    if (!r.ok) return { gp: null, problem: `goalposts.json answered ${r.status}` };
+    const gp = await r.json();
+    return { gp, problem: goalPostsProblem(gp) };
+  } catch (_) {
+    return { gp: null, problem: "goalposts.json not readable" };
+  }
 }
 
 // Send one payload to every subscription in `subs`. Drops any the push service
@@ -83,6 +115,9 @@ Deno.serve(async (req) => {
     admin_password?: string;
     broadcast?: boolean;
     exclude_student_ids?: string[];
+    type?: string;
+    dry_run?: boolean;
+    as_of?: string;
   } = {};
   try {
     body = await req.json();
@@ -147,6 +182,87 @@ Deno.serve(async (req) => {
     return Response.json({ ok: true, mode: "targeted", student_id: body.student_id, found: (subs ?? []).length, ...res });
   }
 
+  // --- Goal post mode: the Sunday note for learners not yet at tomorrow's post
+  // Only when type is exactly "goalpost". as_of is honoured ONLY in a dry run,
+  // so a real call always uses the real SA date: on any day that is not the
+  // Sunday before a post (or is a skipped Sunday) it finds nothing and sends
+  // nothing.
+  if (body.type === "goalpost") {
+    const dry = body.dry_run === true;
+    const today = dry && isYmd(body.as_of) ? body.as_of! : saToday();
+
+    const { gp, problem } = await loadGoalPosts();
+    if (problem) {
+      return Response.json({ ok: false, mode: "goalpost", dry_run: dry, today, reason: problem });
+    }
+
+    // Nothing to do today? Answer before touching any learner data.
+    const sp = sundayPost(gp, today);
+    if (!sp.post || sp.skipped) {
+      return Response.json({
+        ok: true, mode: "goalpost", dry_run: dry, today, tomorrow: sp.tomorrow,
+        post: sp.post ? sp.post.n : null, skipped: sp.skipped, targets: 0,
+      });
+    }
+
+    // Every device, and the class of every learner who has one or is in a
+    // goal post class (so the dry run can count who is left out and why).
+    const { data: allSubs } = await admin.from("push_subscriptions").select("id, student_id, subscription");
+    const subs = allSubs ?? [];
+    const devices = new Map<string, number>();
+    for (const s of subs) devices.set(s.student_id as string, (devices.get(s.student_id as string) ?? 0) + 1);
+    const { data: inClass } = await admin.from("students").select("id, cohort").in("cohort", gp.cohorts);
+    const { data: withDevice } = devices.size
+      ? await admin.from("students").select("id, cohort").in("id", [...devices.keys()])
+      : { data: [] };
+    const cohortOf = new Map<string, string | null>();
+    for (const s of [...(inClass ?? []), ...(withDevice ?? [])]) cohortOf.set(s.id as string, (s.cohort as string) ?? null);
+
+    // Passed rounds, one small query per learner who needs it: a single query
+    // over the whole class can pass PostgREST's 1000-row cap and silently cut off.
+    // deno-lint-ignore no-explicit-any
+    const learners: any[] = [];
+    for (const [sid, cohort] of cohortOf) {
+      const l = { student_id: sid, cohort, devices: devices.get(sid) ?? 0, passed: [] as string[] };
+      if (needsProgress(gp, l)) {
+        const { data, error } = await admin.from("progress").select("round_id")
+          .eq("student_id", sid).eq("passed", true).in("round_id", sp.allIds);
+        if (error) {
+          return Response.json({ ok: false, mode: "goalpost", dry_run: dry, today, reason: "progress not readable" });
+        }
+        l.passed = (data ?? []).map((r) => r.round_id as string);
+      }
+      learners.push(l);
+    }
+
+    const out = goalpostPlan(gp, today, learners);
+
+    if (dry) {
+      return Response.json({
+        ok: true, mode: "goalpost", dry_run: true, ...out,
+        targets: out.plan.length,
+        devices: out.plan.reduce((a, p) => a + p.devices, 0),
+      });
+    }
+
+    let sent = 0, removed = 0, logged = 0;
+    for (const p of out.plan) {
+      const res = await sendTo(subs.filter((s) => s.student_id === p.student_id), notePayload(p));
+      sent += res.sent; removed += res.removed;
+      // The log the 18:00 daily run reads, so nobody gets two notes today.
+      // Only when a device took it: a learner whose note failed still gets
+      // the daily reminder.
+      if (res.sent > 0) {
+        await admin.from("events").insert({ student_id: p.student_id, action: goalpostEventAction(today) });
+        logged++;
+      }
+    }
+    return Response.json({
+      ok: true, mode: "goalpost", today, post: out.post, post_date: out.post_date,
+      targets: out.plan.length, left_out: out.left_out, sent, removed, logged,
+    });
+  }
+
   const date = saToday();
 
   // Which learners already did today's Daily Challenge? (Skip them — unless
@@ -158,6 +274,14 @@ Deno.serve(async (req) => {
       .select("id")
       .eq("last_daily_day", date);
     for (const r of doneRows ?? []) done.add(r.id as string);
+
+    // Anyone who got the Sunday goal post note today gets no second note
+    // (her ruling 11 Dec 2026: at most one note per learner that Sunday).
+    const { data: gpRows } = await admin
+      .from("events")
+      .select("student_id")
+      .eq("action", goalpostEventAction(date));
+    for (const r of gpRows ?? []) done.add(r.student_id as string);
   }
 
   const { data: subs } = await admin

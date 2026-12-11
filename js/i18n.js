@@ -22,7 +22,31 @@ export function setLang(l) {
   lang = (l === "af") ? "af" : "en";
   localStorage.setItem(KEY, lang);
   document.documentElement.lang = lang;
+  saveLangForPush(lang);
   listeners.forEach(fn => fn(lang));
+}
+
+/* The service worker cannot read localStorage, so the language is also
+   kept in Cache Storage, where sw.js reads it when a push arrives and
+   shows the Afrikaans copy of the Sunday goal post note
+   (PUSH-GOALPOST-PLAN.md). Every app open calls setLang, so this stays
+   fresh. Never blocks the toggle; node tools have no `caches`. */
+export const PUSH_LANG_CACHE = "cgg-prefs";
+export const PUSH_LANG_URL = "https://circle-quest.invalid/lang";
+function saveLangForPush(l) {
+  try {
+    if (typeof caches === "undefined") return;
+    caches.open(PUSH_LANG_CACHE)
+      .then(c => c.put(PUSH_LANG_URL, new Response(l)))
+      .catch(() => {});
+  } catch { /* never block the toggle */ }
+}
+
+/* Both languages of one UI string, for tools/gen-goalposts-json.mjs
+   (the Sunday note's wording travels to the server in goalposts.json). */
+export function uiPair(key) {
+  const o = UI[key];
+  return o ? { en: o.en, af: o.af } : null;
 }
 export function onLangChange(fn) { listeners.add(fn); return () => listeners.delete(fn); }
 
@@ -374,6 +398,11 @@ const UI = {
   gpRallyToGo1:   { en: "1 round to Monday's goal post", af: "Nog 1 rondte tot Maandag se goal post" },
   gpRallyAlready: { en: "You are already at Monday's goal post ✓", af: "Jy is klaar by Maandag se goal post ✓" },
   gpRallyNext:    { en: "Next goal post: Goal post {k} · {date}", af: "Volgende goal post: Goal post {k} · {date}" },
+  // the Sunday phone note (unit 5, PUSH-GOALPOST-PLAN.md). Not shown in the
+  // app: tools/gen-goalposts-json.mjs copies them into goalposts.json for
+  // the server. After a wording change, run that tool.
+  gpPushToGo:     { en: "🥅 {n} rounds to tomorrow's goal post", af: "🥅 Nog {n} rondtes tot môre se goal post" },
+  gpPushToGo1:    { en: "🥅 1 round to tomorrow's goal post", af: "🥅 Nog 1 rondte tot môre se goal post" },
   gpCrownReached: { en: "Goal post {k} reached ✓", af: "Goal post {k} bereik ✓" },
   gpCrownOpen:    { en: "Goal post {k} is still open: {n} rounds to go", af: "Goal post {k} is nog oop: nog {n} rondtes" },
   gpCrownOpen1:   { en: "Goal post {k} is still open: 1 round to go", af: "Goal post {k} is nog oop: nog 1 rondte" },

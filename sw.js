@@ -19,26 +19,49 @@ self.addEventListener('activate', (event) => {
 // A no-op fetch handler so the browser counts this as an installable app.
 self.addEventListener('fetch', () => {});
 
-// A push arrived from our server (the daily reminder). Show it.
-self.addEventListener('push', (event) => {
-  let data = {};
+// The learner's language, written by js/i18n.js setLang (Cache Storage is
+// the one store both the page and this worker can read). Keep these two
+// names the same as PUSH_LANG_CACHE / PUSH_LANG_URL in js/i18n.js.
+const LANG_CACHE = 'cgg-prefs';
+const LANG_URL = 'https://circle-quest.invalid/lang';
+
+async function pushLang() {
   try {
-    if (event.data) data = event.data.json();
-  } catch (e) {
-    data = {};
-  }
+    const c = await caches.open(LANG_CACHE);
+    const r = await c.match(LANG_URL);
+    if (r && (await r.text()) === 'af') return 'af';
+  } catch (e) { /* English */ }
+  return 'en';
+}
 
-  const title = data.title || 'Circle Quest';
-  const options = {
-    body: data.body || 'Your daily quest is waiting!',
-    icon: 'icon-192.png',
-    badge: 'icon-192.png',
-    tag: data.tag || 'circle-quest-daily',
-    renotify: true,
-    data: { url: data.url || './' },
-  };
+// A push arrived from our server. Show it. A push that carries an `af` copy
+// (the Sunday goal post note) shows that copy when the game is in Afrikaans;
+// every other push (the daily reminder, teacher notes) shows as it always did.
+self.addEventListener('push', (event) => {
+  event.waitUntil((async () => {
+    let data = {};
+    try {
+      if (event.data) data = event.data.json() || {};
+    } catch (e) {
+      data = {};
+    }
 
-  event.waitUntil(self.registration.showNotification(title, options));
+    if (data.af && typeof data.af === 'object' && (await pushLang()) === 'af') {
+      data = Object.assign({}, data, data.af);
+    }
+
+    const title = data.title || 'Circle Quest';
+    const options = {
+      body: data.body || 'Your daily quest is waiting!',
+      icon: 'icon-192.png',
+      badge: 'icon-192.png',
+      tag: data.tag || 'circle-quest-daily',
+      renotify: true,
+      data: { url: data.url || './' },
+    };
+
+    await self.registration.showNotification(title, options);
+  })());
 });
 
 // Tapping the notification focuses the open app, or opens it fresh.

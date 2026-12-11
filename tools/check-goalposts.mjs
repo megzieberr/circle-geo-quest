@@ -9,7 +9,11 @@
        everything done;
      · the proofs gate (Gr11 closed until all adventures or post 10's date).
 
+     · the Sunday note: every skipped Sunday is a Sunday before a post, and
+       goalposts.json (the server's copy) is up to date.
+
    Run: node tools/check-goalposts.mjs        (exit 1 on any failure) */
+import { readFileSync } from "node:fs";
 import { MAIN_ROUNDS, PROOFS } from "../js/rounds/index.js";
 import { ADVENTURES } from "../js/adventures/index.js";
 import { GOAL_POSTS } from "../js/config.js";
@@ -273,6 +277,30 @@ check(goalPostsFor("gr12", true) === true, "the preview flag shows them to anyon
   check(s0.post.n === 1 && s0.x === 3 && s0.y === 4, `admin: class line before the first date: post 1, 3 of 4 (got post ${s0.post.n}, ${s0.x} of ${s0.y})`);
   const sNone = goalPostSummary([{ cohort: "gr12", rounds: {} }], at("2027-02-01T09:00:00"));
   check(sNone.x === 0 && sNone.y === 0, "admin: a gr12-only list counts nobody");
+}
+
+/* ---- the Sunday note (unit 5): the skip list and the server's copy ---- */
+{
+  const skips = GOAL_POSTS.skipSundayNote;
+  check(Array.isArray(skips), "GOAL_POSTS.skipSundayNote is a list");
+  (skips || []).forEach(s => {
+    const ok = /^\d{4}-\d{2}-\d{2}$/.test(s);
+    check(ok, `skipped Sunday "${s}" is YYYY-MM-DD`);
+    if (!ok) return;
+    const [y, m, dd] = s.split("-").map(Number);
+    const d = new Date(y, m - 1, dd);
+    check(d.getFullYear() === y && d.getMonth() === m - 1 && d.getDate() === dd, `skipped Sunday ${s} is a real date`);
+    check(d.getDay() === 0, `skipped Sunday ${s} is a Sunday`);
+    const next = new Date(y, m - 1, dd + 1);
+    check(!!postDatedOn(next), `skipped Sunday ${s} is the day before a goal post (else it skips nothing: a typo?)`);
+  });
+  check((skips || []).includes("2027-03-28"), "Easter Sunday 28 Mar 2027 is skipped (her ruling 11 Dec 2026)");
+
+  const { goalpostsJson, GOALPOSTS_JSON } = await import("./gen-goalposts-json.mjs");
+  let onDisk = "";
+  try { onDisk = readFileSync(GOALPOSTS_JSON, "utf8").replace(/\r\n/g, "\n"); } catch { /* missing */ }
+  check(onDisk === goalpostsJson(),
+    "goalposts.json matches GOAL_POSTS, the rounds and the note's wording (if not: node tools/gen-goalposts-json.mjs)");
 }
 
 if (fails.length) {

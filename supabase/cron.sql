@@ -42,5 +42,8 @@ select cron.schedule(
   $job$
 );
 
+-- The Sunday goal post note is a SECOND job, in its own file:
+-- supabase/cron-goalpost.sql (it copies this job's command, so no secret is typed twice).
+
 -- To check the job was created, run:   select jobname, schedule from cron.job;
 -- To change the time later, just edit the time above and run this file again.
