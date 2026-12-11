@@ -33,15 +33,15 @@ begin
   end if;
 
   -- exactly one  'type', 'daily'  in the daily command, plus the URL and the secret header
-  hits := (length(daily) - length(replace(daily, '''type'', ''daily''', '')))
-          / length('''type'', ''daily''');
+  -- Spaces around the comma are allowed: the live job is written 'type','daily'.
+  hits := (select count(*) from regexp_matches(daily, '''type''\s*,\s*''daily''', 'g'));
   if hits <> 1
      or position('functions/v1/send-push' in daily) = 0
      or position('x-cron-secret' in daily) = 0 then
     raise exception 'daily job is not the expected shape: nothing scheduled';
   end if;
 
-  cmd := replace(daily, '''type'', ''daily''', '''type'', ''goalpost''');
+  cmd := regexp_replace(daily, '''type''\s*,\s*''daily''', '''type'', ''goalpost''');
 
   perform cron.unschedule(jobid) from cron.job where jobname = 'circle-quest-goalpost-sunday';
   perform cron.schedule('circle-quest-goalpost-sunday', '0 13 * * 0', cmd);
