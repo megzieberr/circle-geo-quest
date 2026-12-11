@@ -182,6 +182,17 @@ Deno.serve(async (req) => {
     return Response.json({ ok: true, mode: "targeted", student_id: body.student_id, found: (subs ?? []).length, ...res });
   }
 
+  // Safety (foreman review, 11 Dec 2026): a dry run only exists in goal post
+  // mode, and a mistyped type must never fall through to the daily reminder.
+  // The daily cron sends type "daily"; a call with no type is still the daily
+  // reminder, as it always was.
+  if (body.dry_run !== undefined && body.type !== "goalpost") {
+    return Response.json({ ok: false, error: "dry_run only works with type goalpost: nothing sent" }, { status: 400 });
+  }
+  if (typeof body.type === "string" && body.type !== "daily" && body.type !== "goalpost") {
+    return Response.json({ ok: false, error: "unknown type: nothing sent" }, { status: 400 });
+  }
+
   // --- Goal post mode: the Sunday note for learners not yet at tomorrow's post
   // Only when type is exactly "goalpost". as_of is honoured ONLY in a dry run,
   // so a real call always uses the real SA date: on any day that is not the
