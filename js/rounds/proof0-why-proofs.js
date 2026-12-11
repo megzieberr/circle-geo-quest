@@ -93,7 +93,7 @@ export const round = {
       prompt: { en: "Before the first proof", af: "Voor die eerste bewys" },
       note: {
         en: "Whether or not you played the Investigation Station, you have spent this whole chapter doing the same three things: drag a point, measure an angle, notice a pattern. That is genuinely useful work — it is how every one of these theorems was FOUND in the first place. But none of it PROVED anything.<br><br>A <b>conjecture</b> is a claim that looks true everywhere you happened to check it. A <b>theorem</b> is a claim that MUST be true — because there is a chain of reasons, starting from things you already know, that forces it to be true every single time.<br><br>The rest of this chapter builds that chain, one theorem at a time.",
-        af: "Of jy die Ondersoekstasie gespeel het of nie, jy het hierdie hele hoofstuk dieselfde drie dinge gedoen: sleep 'n punt, meet 'n hoek, merk 'n patroon op. Dit is werklik nuttige werk — dis hoe elkeen van hierdie stellings in die eerste plek GEVIND is. Maar niks daarvan het iets BEWYS nie.<br><br>'n <b>vermoede</b> is 'n bewering wat waar lyk oral waar jy dit toevallig nagegaan het. 'n <b>stelling</b> is 'n bewering wat WAAR MOET wees — omdat daar 'n ketting van redes is, wat begin by dinge wat jy reeds weet, wat dit dwing om elke enkele keer waar te wees.<br><br>Die res van hierdie hoofstuk bou daardie ketting, een stelling op 'n slag.",
+        af: "Of jy die Ondersoekstasie gespeel het of nie, jy het hierdie hele hoofstuk dieselfde drie dinge gedoen: drag 'n punt, meet 'n hoek, merk 'n patroon op. Dit is werklik nuttige werk — dis hoe elkeen van hierdie stellings oorspronklik GEVIND is. Maar niks daarvan het iets BEWYS nie.<br><br>'n <b>Vermoede</b> is 'n bewering wat waar lyk oral waar jy dit toevallig nagegaan het. 'n <b>Stelling</b> is 'n bewering wat WAAR MOET wees — omdat daar 'n ketting van redes is, wat begin by dinge wat jy reeds weet, wat dit dwing om elke enkele keer waar te wees.<br><br>Die res van hierdie hoofstuk bou daardie ketting, een stelling op 'n slag.",
       },
     },
 
@@ -110,13 +110,13 @@ export const round = {
             af: "Omdat daar oneindig baie sirkels is, en honderd nagegane gevalle steeds elke ander een heeltemal ongetoets laat." }, correct: true },
         { text: {
             en: "Because your protractor readings might be a degree or two off, so none of the hundred numbers can really be trusted.",
-            af: "Omdat jou gradeboog-lesings dalk 'n graad of twee verkeerd kan wees, so nie een van die honderd syfers kan eintlik vertrou word nie." } },
+            af: "Omdat jou gradeboog-lesings dalk 'n graad of twee verkeerd kan wees, dus kan nie een van die honderd syfers eintlik vertrou word nie." } },
         { text: {
             en: "Because a hundred circles is not actually a large sample — a thousand circles would have settled the matter for good.",
             af: "Omdat honderd sirkels nie eintlik 'n groot steekproef is nie — duisend sirkels sou die saak vir goed afgehandel het." } },
         { text: {
             en: "Because the centre and the circumference are two different places, so the two angles were never truly comparable at all.",
-            af: "Omdat die middelpunt en die omtrek twee verskillende plekke is, so die twee hoeke was nooit werklik vergelykbaar nie." } },
+            af: "Omdat die middelpunt en die omtrek twee verskillende plekke is, dus was die twee hoeke nooit werklik vergelykbaar nie." } },
       ],
       hints: [
         { en: "A protractor being slightly off is a real problem, but it is not the deepest one — imagine a perfectly accurate protractor and ask the question again.",
@@ -126,7 +126,7 @@ export const round = {
       ],
       note: {
         en: "A protractor being slightly off is real, but it is not the deep reason — even a perfect protractor could only ever check the circles you actually drew. The gap is between \"every case I tried\" and \"every case that exists\", and no amount of trying closes it.",
-        af: "'n Gradeboog wat effens verkeerd is, is werklik so, maar dit is nie die diep rede nie — selfs 'n perfekte gradeboog kon net ooit die sirkels wat jy werklik geteken het, nagaan. Die gaping is tussen \"elke geval wat ek probeer het\" en \"elke geval wat bestaan\", en geen hoeveelheid probeer maak dit toe nie.",
+        af: "'n Gradeboog wat effens verkeerd is, is werklik so, maar dit is nie die diep rede nie — selfs 'n perfekte gradeboog kan net die sirkels nagaan wat jy werklik geteken het. Die gaping is tussen \"elke geval wat ek probeer het\" en \"elke geval wat bestaan\", en geen hoeveelheid probeer maak dit toe nie.",
       },
     },
 
@@ -143,23 +143,23 @@ export const round = {
             af: "'n Logiese argument wat vir elke moontlike sirkel en hoek gelyktydig geld, nie net vir die tien wat jy toevallig geteken het nie." }, correct: true },
         { text: {
             en: "Twenty more circles, drawn and measured just as carefully as the first ten already were.",
-            af: "Twintig meer sirkels, geteken en gemeet net so noukeurig soos die eerste tien alreeds was." } },
+            af: "Nog twintig sirkels, geteken en gemeet net so noukeurig soos die eerste tien alreeds was." } },
         { text: {
             en: "A teacher or a textbook confirming out loud that the pattern you found is correct.",
             af: "'n Onderwyser of 'n handboek wat hardop bevestig dat die patroon wat jy gevind het, korrek is." } },
         { text: {
             en: "Redrawing the same ten circles again, this time with a sharper pencil and a steadier hand.",
-            af: "Om dieselfde tien sirkels weer te teken, hierdie keer met 'n skerper potlood en 'n stywer hand." } },
+            af: "Om dieselfde tien sirkels weer te teken, hierdie keer met 'n skerper potlood en 'n vaster hand." } },
       ],
       hints: [
         { en: "Ask what a hundred more measurements would actually add. Would they cover the circles nobody has drawn yet?",
-          af: "Vra wat honderd meer metings eintlik sou bysit. Sou dit die sirkels dek wat niemand nog geteken het nie?" },
+          af: "Vra wat nog honderd metings eintlik sou byvoeg. Sou dit die sirkels dek wat niemand nog geteken het nie?" },
         { en: "No amount of measuring reaches every case — only an argument built from reasons that apply to every circle at once can do that.",
           af: "Geen hoeveelheid meting bereik elke geval nie — net 'n argument wat uit redes gebou is wat vir elke sirkel gelyktydig geld, kan dit doen." },
       ],
       note: {
         en: "That is the whole difference. Measuring can only ever visit cases one at a time. A proof names what every case has in common and reasons from there — which is why, from here on, every theorem gets an argument instead of a table of readings.",
-        af: "Dit is die hele verskil. Meting kan net ooit een geval op 'n slag besoek. 'n Bewys benoem wat elke geval in gemeen het en redeneer daarvandaan — en dit is hoekom, van hier af, elke stelling 'n argument kry in plaas van 'n tabel lesings.",
+        af: "Dit is die hele verskil. Meting kan net een geval op 'n slag besoek. 'n Bewys benoem wat elke geval gemeen het en redeneer daarvandaan — en dit is hoekom, van hier af, elke stelling 'n argument kry in plaas van 'n tabel lesings.",
       },
     },
 
@@ -179,7 +179,7 @@ export const round = {
         { text: { en: "None — three separate dots can never all sit on one circle.",
                   af: "Geen een nie — drie los kolletjies kan nooit almal op een sirkel lê nie." } },
         { text: { en: "Exactly one — and it turns out you cannot avoid it.",
-                  af: "Presies een — en dit blyk jy kan dit nie vermy nie." }, correct: true },
+                  af: "Presies een — en dit blyk dat jy dit nie kan vermy nie." }, correct: true },
         { text: { en: "Lots of them — you could fit endlessly many circles through the same three dots.",
                   af: "Baie van hulle — jy sou oneindig baie sirkels deur dieselfde drie kolletjies kon pas." } },
       ],
@@ -214,7 +214,7 @@ export const round = {
       ],
       note: {
         en: "Exactly one, every time — and you cannot avoid it. Take any two of your dots, say A and B: every point the same distance from both of them lies on ONE line, the perpendicular bisector of AB. The centre of any circle through A and B has to sit somewhere on that line. The same is true for B and C — their perpendicular bisector is a second line the centre has to sit on. Two lines that are not parallel meet at exactly one point, and that point is forced to be the centre.<br><br>Nobody chose that circle. The moment you put down three dots that are not in a straight line, the circle was already decided.<br><br>(That is the flip side of Investigation Station 3, if you played it: four dots can easily FAIL to land on one circle. Three dots never can.)<br><br>This is why proofs matter. Dragging and measuring can only ever make you FEEL that something is true. A chain of reasons like the one above makes it MUST be true — for every triangle anyone will ever draw, not just the ones you happened to check. That gap is this whole chapter. Every rule you have used all term earned its place the same way, and now you get to see the machinery behind it.",
-        af: "Presies een, elke keer — en jy kan dit nie vermy nie. Vat enige twee van jou kolletjies, sê A en B: elke punt wat ewe ver van albei af is, lê op EEN lyn, die middelloodlyn van AB. Die middelpunt van enige sirkel deur A en B moet iewers op daardie lyn sit. Dieselfde geld vir B en C — hulle middelloodlyn is 'n tweede lyn waarop die middelpunt moet sit. Twee lyne wat nie ewewydig is nie, ontmoet by presies een punt, en daardie punt word gedwing om die middelpunt te wees.<br><br>Niemand het daardie sirkel gekies nie. Die oomblik toe jy drie kolletjies neersit wat nie in 'n reguit lyn lê nie, was die sirkel reeds beslis.<br><br>(Dit is die keersy van Ondersoekstasie 3, as jy dit gespeel het: vier kolletjies kan maklik FAAL om op een sirkel te land. Drie kolletjies kan nooit nie.)<br><br>Dit is hoekom bewyse saak maak. Om te sleep en te meet kan jou net ooit laat VOEL iets is waar. 'n Ketting van redes soos hierbo maak dit WAAR MOET wees — vir elke driehoek wat enigiemand ooit sal teken, nie net dié wat jy toevallig nagegaan het nie. Daardie gaping is hierdie hele hoofstuk. Elke reël wat jy die hele kwartaal gebruik het, het sy plek op dieselfde manier verdien, en nou kry jy die kans om die masjinerie daaragter te sien.",
+        af: "Presies een, elke keer — en jy kan dit nie vermy nie. Vat enige twee van jou kolletjies, sê A en B: elke punt wat ewe ver van albei af is, lê op EEN lyn, die middelloodlyn van AB. Die middelpunt van enige sirkel deur A en B moet iewers op daardie lyn sit. Dieselfde geld vir B en C — hulle middelloodlyn is 'n tweede lyn waarop die middelpunt moet sit. Twee lyne wat nie ewewydig is nie, sny mekaar in presies een punt, en daardie punt word gedwing om die middelpunt te wees.<br><br>Niemand het daardie sirkel gekies nie. Die oomblik toe jy drie kolletjies neersit wat nie in 'n reguit lyn lê nie, was die sirkel reeds bepaal.<br><br>(Dit is die keersy van Ondersoekstasie 3, as jy dit gespeel het: vier kolletjies kan maklik NIE op een sirkel land nie. By drie kolletjies gebeur dit nooit nie.)<br><br>Dit is hoekom bewyse saak maak. Om te drag en te meet kan jou net laat VOEL dat iets waar is. 'n Ketting van redes soos hierbo toon dat dit WAAR MOET wees — vir elke driehoek wat enigiemand ooit sal teken, nie net dié wat jy toevallig nagegaan het nie. Daardie gaping is hierdie hele hoofstuk. Elke reël wat jy die hele kwartaal gebruik het, het sy plek op dieselfde manier verdien, en nou kry jy die kans om die masjinerie daaragter te sien.",
       },
     },
 

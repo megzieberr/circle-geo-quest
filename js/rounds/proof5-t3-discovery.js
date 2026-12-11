@@ -336,11 +336,11 @@ export const round = {
       },
       reactWrong: {
         en: "Good guess — here's a hint: watch what happens the moment we join O to B and O to D.",
-        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons O aan B en O aan D verbind.",
+        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons OB en OD verbind.",
       },
       after: {
         en: "Two new radii are about to appear — from the centre to the two vertices NOT in the angle pair we care about. Nothing else changes yet.",
-        af: "Twee nuwe radiusse gaan nou-nou verskyn — vanaf die middelpunt na die twee hoekpunte wat NIE in die hoekpaar is waaroor ons omgee nie. Niks anders verander nog nie.",
+        af: "Twee nuwe radii gaan nou-nou verskyn — vanaf die middelpunt na die twee hoekpunte wat NIE in die hoekpaar is waaroor ons omgee nie. Niks anders verander nog nie.",
       },
     },
 
@@ -349,14 +349,14 @@ export const round = {
       type: "choice",
       prompt: {
         en: "The construction: OB and OD have been joined — two new radii of this circle. B and D are the two vertices NOT in the angle pair (A and C) whose sum we're chasing. Why is joining exactly these two the useful move — not OA and OC?",
-        af: "Die konstruksie: OB en OD is verbind — twee nuwe radiusse van hierdie sirkel. B en D is die twee hoekpunte wat NIE in die hoekpaar (A en C) is waarvan ons die som soek nie. Hoekom is dit nuttig om presies hierdie twee te verbind — nie OA en OC nie?",
+        af: "Die konstruksie: OB en OD is verbind — twee nuwe radii van hierdie sirkel. B en D is die twee hoekpunte wat NIE in die hoekpaar (A en C) is waarvan ons die som soek nie. Hoekom is dit nuttig om presies hierdie twee te verbind — nie OA en OC nie?",
       },
       diagram: FIG_CONSTRUCT_BARE,
       options: [
         { text: { en: "BD is the chord both ∠A and ∠C look at — OB/OD build the central angle standing on it",
                   af: "BD is die koord waarna albei ∠A en ∠C kyk — OB/OD bou die middelpuntshoek wat daarop staan" }, correct: true },
         { text: { en: "It creates two isosceles triangles, OAB and OCD, from the two new radii",
-                  af: "Dit skep twee gelykbenige driehoeke, OAB en OCD, uit die twee nuwe radiusse" } },
+                  af: "Dit skep twee gelykbenige driehoeke, OAB en OCD, uit die twee nuwe radii" } },
         { text: { en: "It makes AB parallel to CD, setting up alternate angles instead",
                   af: "Dit maak AB ewewydig aan CD, wat verwisselende hoeke opstel" } },
         { text: { en: "It automatically cuts ∠BOD exactly in half without any theorem",
@@ -366,7 +366,7 @@ export const round = {
         { en: "Look at ∠A's legs (AD, AB) and ∠C's legs (CB, CD) — which two points do BOTH angles reach out to?",
           af: "Kyk na ∠A se bene (AD, AB) en ∠C se bene (CB, CD) — na watter twee punte reik BEIDE hoeke uit?" },
         { en: "Both ∠A and ∠C reach to B and to D — chord BD is the one thing they have in common. Joining OB and OD gives the centre a central angle standing on that exact chord.",
-          af: "Beide ∠A en ∠C reik na B en na D — koord BD is die een ding wat hulle in gemeen het. Om OB en OD te verbind, gee die middelpunt 'n middelpuntshoek wat op daardie presiese koord staan." },
+          af: "Beide ∠A en ∠C reik na B en na D — koord BD is die een ding wat hulle gemeen het. Om OB en OD te verbind, gee die middelpunt 'n middelpuntshoek wat op daardie presiese koord staan." },
       ],
       reason: "construction",
       note: {
@@ -380,7 +380,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Label ∠C = x (green, marked) — the only letter this proof will ever need. The angle-at-centre theorem says a central angle is double the circumference angle standing on the SAME arc. O₁ — the non-reflex ∠BOD (marked, same green) — stands on that same arc as x. What does the theorem give you for O₁?",
-        af: "Merk ∠C = x (groen, gemerk) — die enigste letter wat hierdie bewys ooit gaan nodig hê. Die hoek-by-middelpunt-stelling sê 'n middelpuntshoek is dubbel die omtrekhoek wat op DIESELFDE boog staan. O₁ — die nie-inspringende ∠BOD (gemerk, dieselfde groen) — staan op dieselfde boog as x. Wat gee die stelling jou vir O₁?",
+        af: "Merk ∠C = x (groen, gemerk) — die enigste letter wat hierdie bewys ooit gaan nodig hê. Die hoek-by-middelpunt-stelling sê 'n middelpuntshoek is dubbel die omtrekshoek wat op DIESELFDE boog staan. O₁ — die nie-inspringende ∠BOD (gemerk, dieselfde groen) — staan op dieselfde boog as x. Wat gee die stelling jou vir O₁?",
       },
       diagram: FIG_MARK_X,
       options: [
@@ -391,7 +391,7 @@ export const round = {
       ],
       hints: [
         { en: "This is the same theorem from the last two rounds — a central angle standing on the same arc as a circumference angle is not equal to it, and not a fraction of it.",
-          af: "Dit is dieselfde stelling van die vorige twee rondtes — 'n middelpuntshoek wat op dieselfde boog as 'n omtrekhoek staan, is nie gelyk daaraan nie, en ook nie 'n breukdeel daarvan nie." },
+          af: "Dit is dieselfde stelling van die vorige twee rondtes — 'n middelpuntshoek wat op dieselfde boog as 'n omtrekshoek staan, is nie gelyk daaraan nie, en ook nie 'n breukdeel daarvan nie." },
         { en: "The angle at the centre is DOUBLE the angle at the circumference, on the same arc: O₁ = 2 × x = 2x.",
           af: "Die hoek by die middelpunt is DUBBEL die hoek by die omtrek, op dieselfde boog: O₁ = 2 × x = 2x." },
       ],
@@ -425,7 +425,7 @@ export const round = {
       reason: "roundPt",
       note: {
         en: "O₁ + O₂ = 360° — two rays out of O always split a full turn into exactly two pieces, no matter where B and D actually sit. Rearranged: O₂ = 360° − 2x. Still just one letter, x — ∠A hasn't been named yet, and it doesn't need to be.",
-        af: "O₁ + O₂ = 360° — twee strale uit O verdeel altyd 'n volledige draai in presies twee stukke, ongeag waar B en D werklik sit. Herrangskik: O₂ = 360° − 2x. Steeds net een letter, x — ∠A het nog nie 'n naam gekry nie, en dit hoef ook nie.",
+        af: "O₁ + O₂ = 360° — twee strale uit O verdeel altyd 'n volledige draai in presies twee stukke, ongeag waar B en D werklik sit. Herrangskik: O₂ = 360° − 2x. Steeds net een letter, x — ∠A het nog nie 'n naam gekry nie, en dit is ook nie nodig nie.",
       },
     },
 
@@ -434,7 +434,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Run the SAME theorem again — but this time on O₂. O₂ (orange) stands on the same arc as ∠A, the angle we still haven't named. What does the theorem hand you for ∠A, and what do x and ∠A add up to?",
-        af: "Laat dieselfde stelling weer loop — maar hierdie keer op O₂. O₂ (oranje) staan op dieselfde boog as ∠A, die hoek wat ons nog nie benoem het nie. Wat gee die stelling jou vir ∠A, en wat tel x en ∠A op tot?",
+        af: "Pas dieselfde stelling weer toe — maar hierdie keer op O₂. O₂ (oranje) staan op dieselfde boog as ∠A, die hoek wat ons nog nie benoem het nie. Wat gee die stelling jou vir ∠A, en waartoe tel x en ∠A op?",
       },
       diagram: FIG_COMBINE,
       options: [
@@ -449,14 +449,14 @@ export const round = {
       ],
       hints: [
         { en: "The angle-at-centre theorem works the same way every time: half the central angle gives you the circumference angle on the same arc. O₂ is the central angle here — halve it.",
-          af: "Die hoek-by-middelpunt-stelling werk elke keer op dieselfde manier: die helfte van die middelpuntshoek gee jou die omtrekhoek op dieselfde boog. O₂ is hier die middelpuntshoek — halveer dit." },
+          af: "Die hoek-by-middelpunt-stelling werk elke keer op dieselfde manier: die helfte van die middelpuntshoek gee jou die omtrekshoek op dieselfde boog. O₂ is hier die middelpuntshoek — halveer dit." },
         { en: "∠A = O₂ ÷ 2 = (360° − 2x) ÷ 2 = 180° − x. Add that to x: x + (180° − x) = 180°, for ANY x — the algebra cancels itself out.",
           af: "∠A = O₂ ÷ 2 = (360° − 2x) ÷ 2 = 180° − x. Tel dit by x: x + (180° − x) = 180°, vir ENIGE x — die algebra kanselleer homself uit." },
       ],
       reason: "cyclicOpp",
       note: {
         en: "The exact same theorem, run a second time — on O₂ instead of O₁ — hands you ∠A = (360° − 2x) ÷ 2 = 180° − x. Add it to x: x + (180° − x) = 180°, true for every x, because the x's cancel. That's the whole proof, one letter start to finish: mark x, double it once for O₁, get O₂ for free from a full turn, halve O₂ for ∠A, and watch it collapse to 180°. And the second pair falls out just as fast: B̂ + D̂ = 180° too — the four angles of any quadrilateral always add to 360° (int ∠s of quad), and Â + Ĉ already spent 180° of that total, so whatever's left for B̂ + D̂ is the other 180°.",
-        af: "Presies dieselfde stelling, 'n tweede keer uitgevoer — op O₂ in plaas van O₁ — gee jou ∠A = (360° − 2x) ÷ 2 = 180° − x. Tel dit by x: x + (180° − x) = 180°, waar vir enige x, want die x's kanselleer. Dit is die hele bewys, een letter van begin tot einde: merk x, verdubbel dit een keer vir O₁, kry O₂ verniet uit 'n volledige draai, halveer O₂ vir ∠A, en kyk hoe dit ineenstort tot 180°. En die tweede paar val net so vinnig uit: B̂ + D̂ = 180° ook — die vier hoeke van enige vierhoek tel altyd op tot 360° (binnehoeke van 'n vierhoek), en Â + Ĉ het reeds 180° van daardie totaal spandeer, dus is wat oorbly vir B̂ + D̂ die ander 180°.",
+        af: "Presies dieselfde stelling, 'n tweede keer uitgevoer — op O₂ in plaas van O₁ — gee jou ∠A = (360° − 2x) ÷ 2 = 180° − x. Tel dit by x: x + (180° − x) = 180°, waar vir enige x, want die x's kanselleer. Dit is die hele bewys, een letter van begin tot einde: merk x, verdubbel dit een keer vir O₁, kry O₂ verniet uit 'n volledige draai, halveer O₂ vir ∠A, en kyk hoe dit ineenstort tot 180°. En die tweede paar val net so vinnig uit: ook B̂ + D̂ = 180° — die vier hoeke van enige vierhoek tel altyd op tot 360° (som van ∠e in vierhoek), en Â + Ĉ het reeds 180° van daardie totaal spandeer, dus is wat oorbly vir B̂ + D̂ die ander 180°.",
       },
     },
 
@@ -467,7 +467,7 @@ export const round = {
       diagram: FIG_FINAL,
       note: {
         en: "<b>Join the two radii to the vertices NOT in the angle pair, run the angle-at-centre theorem twice on the SAME central angle — and never name more than one letter.</b><br><br>x gives you O₁ = 2x for free. Two rays around a point give you O₂ = 360° − 2x for free, before ∠A ever needs its own name. The SAME theorem, run again on O₂, hands you ∠A = 180° − x directly — and x + ∠A = 180° falls out with no algebra left to do. The second pair, B̂ + D̂, spends the OTHER 180° of the quad's 360°, for free.<br><br>Next: the exact same move, a relabelled and rotated picture — and the classic trap of joining the WRONG two radii.",
-        af: "<b>Verbind die twee radiusse na die hoekpunte wat NIE in die hoekpaar is nie, laat die hoek-by-middelpunt-stelling twee keer op DIESELFDE middelpuntshoek loop — en noem nooit meer as een letter nie.</b><br><br>x gee jou O₁ = 2x verniet. Twee strale om 'n punt gee jou O₂ = 360° − 2x verniet, nog voordat ∠A ooit sy eie naam nodig het. Dieselfde stelling, weer op O₂ uitgevoer, gee jou ∠A = 180° − x direk — en x + ∠A = 180° val uit sonder enige algebra oor. Die tweede paar, B̂ + D̂, spandeer die ANDER 180° van die vierhoek se 360°, verniet.<br><br>Volgende: presies dieselfde stap, 'n herlabelde en gedraaide prentjie — en die klassieke strik om die VERKEERDE twee radiusse te verbind.",
+        af: "<b>Trek die twee radii na die hoekpunte wat NIE in die hoekpaar is nie, pas die hoek-by-middelpunt-stelling twee keer op DIESELFDE middelpuntshoek toe — en noem nooit meer as een letter nie.</b><br><br>x gee jou O₁ = 2x verniet. Twee strale om 'n punt gee jou O₂ = 360° − 2x verniet, nog voordat ∠A ooit sy eie naam nodig het. Dieselfde stelling, weer op O₂ uitgevoer, gee jou ∠A = 180° − x direk — en x + ∠A = 180° val uit sonder dat daar nog algebra oorbly. Die tweede paar, B̂ + D̂, spandeer die ANDER 180° van die vierhoek se 360°, verniet.<br><br>Volgende: presies dieselfde stap, 'n herbenoemde en gedraaide prentjie — en die klassieke strik om die VERKEERDE twee radii te trek.",
       },
     },
 

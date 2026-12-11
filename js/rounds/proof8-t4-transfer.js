@@ -438,14 +438,14 @@ export const round = {
       ],
       hints: [
         { en: "Look back at the last round — which single line brought TWO free right angles into the picture at once, both anchored to points already on the picture?",
-          af: "Kyk terug na die vorige rondte — watter enkele lyn het TWEE verniet-regte-hoeke gelyktydig in die prentjie gebring, altwee geanker aan punte reeds op die prentjie?" },
+          af: "Kyk terug na die vorige rondte — watter enkele lyn het TWEE verniet-regte-hoeke gelyktydig in die prentjie gebring, altwee geanker aan punte wat reeds op die prentjie is?" },
         { en: "The diameter from the point of tangency. Same tool, the other side of the chord: draw TD. Its far end still needs joining to the right point — but a classmate is about to get that part wrong, next panel.",
-          af: "Die middellyn vanaf die raakpunt. Dieselfde hulpmiddel, die ander kant van die koord: trek TD. Die verste punt daarvan moet nog aan die regte punt verbind word — maar 'n klasmaat gaan dit, volgende paneel, verkeerd kry." },
+          af: "Die middellyn vanaf die raakpunt. Dieselfde hulpmiddel, die ander kant van die koord: trek TD. Die verste punt daarvan moet nog met die regte punt verbind word — maar 'n klasmaat gaan dit in die volgende paneel verkeerd kry." },
       ],
       reason: "construction",
       note: {
         en: "Same tool as the last round, whichever side of the chord the angle sits on: draw the diameter from T. It still hands you a free right angle at T (tan ⊥ diameter). Its far end still needs joining to the right point — but first, here's a classmate's attempt that joins it to the WRONG one.",
-        af: "Dieselfde hulpmiddel as die vorige rondte, ongeag aan watter kant van die koord die hoek sit: trek die middellyn vanaf T. Dit gee jou steeds 'n verniet regte hoek by T (raaklyn ⊥ middellyn). Die verste punt daarvan moet nog aan die regte punt verbind word — maar eers, hier's 'n klasmaat se poging wat dit aan die VERKEERDE een verbind.",
+        af: "Dieselfde hulpmiddel as die vorige rondte, ongeag aan watter kant van die koord die hoek sit: trek die middellyn vanaf T. Dit gee jou steeds 'n verniet regte hoek by T (raaklyn ⊥ middellyn). Die verste punt daarvan moet nog met die regte punt verbind word — maar eers, hier's 'n klasmaat se poging wat dit met die VERKEERDE een verbind.",
       },
     },
 
@@ -454,25 +454,25 @@ export const round = {
       type: "choice",
       prompt: {
         en: "A classmate got the first step right: the diameter TD is down, and the 90° between the tangent and TD is marked. The correct next move is to join D STRAIGHT to P, the point in the alternate segment — but instead they joined D to B, the chord's OTHER circumference point (shown here — and yes, that really does give a genuine right angle too, ∠TBD, angle in a semicircle). Does that join get them any closer to ∠TPB, the angle they're actually trying to prove?",
-        af: "'n Klasmaat het die eerste stap reg gekry: die middellyn TD is af, en die 90° tussen die raaklyn en TD is gemerk. Die regte volgende stap is om D REGUIT aan P te verbind, die punt in die oorstaande segment — maar in plaas daarvan het hulle D aan B verbind, die koord se ANDER omtrekpunt (hier gewys — en ja, dit gee wel werklik ook 'n eg regte hoek, ∠TBD, hoek in 'n halfsirkel). Bring daardie verbinding hulle enige nader aan ∠TPB, die hoek wat hulle eintlik probeer bewys?",
+        af: "'n Klasmaat het die eerste stap reg gekry: die middellyn TD is af, en die 90° tussen die raaklyn en TD is gemerk. Die regte volgende stap is om DP REGUIT te verbind, na die punt in die oorstaande segment — maar in plaas daarvan het hulle DB verbind, na die koord se ANDER omtrekpunt (hier gewys — en ja, dit gee wel werklik ook 'n egte regte hoek, ∠TBD, ∠e in semi ⊙). Bring daardie verbinding hulle enigsins nader aan ∠TPB, die hoek wat hulle eintlik probeer bewys?",
       },
       diagram: FIG_TRAP,
       options: [
-        { text: { en: "No — ∠TBD = 90° is real, but it's the angle at B, not P; nothing links it to ∠TPB unless P itself gets joined to D", af: "Nee — ∠TBD = 90° is eg, maar dit is die hoek by B, nie by P nie; niks koppel dit aan ∠TPB tensy P self aan D verbind word nie" }, correct: true },
+        { text: { en: "No — ∠TBD = 90° is real, but it's the angle at B, not P; nothing links it to ∠TPB unless P itself gets joined to D", af: "Nee — ∠TBD = 90° is eg, maar dit is die hoek by B, nie by P nie; niks koppel dit aan ∠TPB tensy PD verbind word nie" }, correct: true },
         { text: { en: "Yes — ∠TBD and ∠TPB are angles in the same segment, so they must be equal", af: "Ja — ∠TBD en ∠TPB is hoeke in dieselfde segment, dus moet hulle gelyk wees" } },
-        { text: { en: "No — because ∠TBD isn't actually a genuine 90° in this picture", af: "Nee — omdat ∠TBD nie werklik 'n eg 90° in hierdie prentjie is nie" } },
+        { text: { en: "No — because ∠TBD isn't actually a genuine 90° in this picture", af: "Nee — omdat ∠TBD nie werklik 'n egte 90° in hierdie prentjie is nie" } },
         { text: { en: "Yes — B and P are both on the circle, so any angle found at one automatically transfers to the other", af: "Ja — B en P is albei op die sirkel, dus dra enige hoek by een outomaties oor na die ander" } },
       ],
       hints: [
         { en: "Angles in the same segment need to stand on the SAME chord. ∠TBD stands on chord TD; ∠TPB stands on chord TB — are those the same chord?",
           af: "Hoeke in dieselfde segment moet op DIESELFDE koord staan. ∠TBD staan op koord TD; ∠TPB staan op koord TB — is dit dieselfde koord?" },
         { en: "Different chords, so that theorem doesn't apply here. ∠TBD = 90° is a completely genuine fact — B is on the circle and TD is a diameter, so angle in a semicircle guarantees it — but it's anchored to B, not P. The proof needs an angle AT P, and the only way to get one is to join P itself to D.",
-          af: "Verskillende koorde, dus geld daardie stelling nie hier nie. ∠TBD = 90° is 'n heeltemal eg feit — B is op die sirkel en TD is 'n middellyn, dus waarborg hoek-in-'n-halfsirkel dit — maar dit is geanker aan B, nie aan P nie. Die bewys benodig 'n hoek BY P, en die enigste manier om een te kry, is om P self aan D te verbind." },
+          af: "Verskillende koorde, dus geld daardie stelling nie hier nie. ∠TBD = 90° is 'n heeltemal egte feit — B is op die sirkel en TD is 'n middellyn, dus waarborg ∠e in semi ⊙ dit — maar dit is geanker aan B, nie aan P nie. Die bewys benodig 'n hoek BY P, en die enigste manier om een te kry, is om PD te verbind." },
       ],
       reason: "construction",
       note: {
         en: "Being legal and being USEFUL for THIS target are two different things. ∠TBD = 90° is completely genuine — but the angle we're trying to prove, ∠TPB, is hosted at P, not B, and nothing connects that right angle at B to P. The construction rule that saves you every time: \"You must join the point that you are trying to prove!\" The correct move is D joined straight to P.",
-        af: "Om wettig te wees en om NUTTIG te wees vir HIERDIE teiken is twee verskillende dinge. ∠TBD = 90° is heeltemal eg — maar die hoek wat ons probeer bewys, ∠TPB, sit by P, nie by B nie, en niks koppel daardie regte hoek by B aan P nie. Die konstruksiereël wat jou elke keer red: \"Jy moet die punt verbind wat jy probeer bewys!\" Die regte skuif is om D reguit aan P te verbind.",
+        af: "Om wettig te wees en om NUTTIG te wees vir HIERDIE teiken is twee verskillende dinge. ∠TBD = 90° is heeltemal eg — maar die hoek wat ons probeer bewys, ∠TPB, sit by P, nie by B nie, en niks koppel daardie regte hoek by B aan P nie. Die konstruksiereël wat jou elke keer red: \"Jy moet die punt verbind wat jy probeer bewys!\" Die regte skuif is om DP reguit te verbind.",
       },
     },
 
@@ -483,7 +483,7 @@ export const round = {
       diagram: FIG_STEP_JOIN,
       note: {
         en: "The classmate's mistake, undone: D joined STRAIGHT to P this time, the actual point in the alternate segment the claim is about — exactly what \"join the point you're trying to prove\" means. Triangle TDP is now closed.",
-        af: "Die klasmaat se fout, ongedaan gemaak: D word hierdie keer REGUIT aan P verbind, die werklike punt in die oorstaande segment waaroor die bewering gaan — presies wat \"verbind die punt wat jy probeer bewys\" beteken. Driehoek TDP is nou gesluit.",
+        af: "Die klasmaat se fout, ongedaan gemaak: DP word hierdie keer REGUIT verbind, na die werklike punt in die oorstaande segment waaroor die bewering gaan — presies wat \"verbind die punt wat jy probeer bewys\" beteken. Driehoek TDP is nou gesluit.",
       },
     },
 
@@ -539,7 +539,7 @@ export const round = {
       ],
       hints: [
         { en: "Adjacent pieces ADD to make the whole they sit inside. Which two pieces sit next to each other here, and what do they add up to?",
-          af: "Aangrensende stukke TEL BYMEKAAR om die geheel te vorm waarbinne hulle sit. Watter twee stukke sit hier langs mekaar, en wat tel hulle op tot?" },
+          af: "Aangrensende stukke TEL BYMEKAAR om die geheel te vorm waarbinne hulle sit. Watter twee stukke sit hier langs mekaar, en waartoe tel hulle op?" },
         { en: "T₁ = 90° + x. (Last round the chord sat inside the 90°, so it was subtraction; this time the diameter sits inside T₁, so it's addition.)",
           af: "T₁ = 90° + x. (Verlede rondte het die koord binne die 90° gesit, dus was dit aftrekking; hierdie keer sit die middellyn binne T₁, dus is dit optelling.)" },
       ],
@@ -557,7 +557,7 @@ export const round = {
       diagram: FIG_SEMI,
       note: {
         en: "P is already joined to T and B (from the claim), and now to D too — the join the classmate skipped. TD is a diameter and P is on the circle, so ∠TPD = 90° (angle in a semicircle), completely free. This is exactly why the join mattered: D joined to P puts the free right angle at the point we're actually trying to prove, not at B.",
-        af: "P is reeds aan T en B verbind (van die bewering af), en nou ook aan D — die verbinding wat die klasmaat oorgeslaan het. TD is 'n middellyn en P is op die sirkel, dus ∠TPD = 90° (hoek in 'n halfsirkel), heeltemal verniet. Dis presies hoekom die verbinding saak gemaak het: D aan P verbind sit die verniet regte hoek by die punt waaroor ons eintlik probeer bewys, nie by B nie.",
+        af: "PT en PB is reeds verbind (van die bewering af), en nou ook PD — die verbinding wat die klasmaat oorgeslaan het. TD is 'n middellyn en P is op die sirkel, dus ∠TPD = 90° (∠e in semi ⊙), heeltemal verniet. Dis presies hoekom die verbinding saak gemaak het: om DP te verbind, sit die verniet regte hoek by die punt wat ons eintlik probeer bewys, nie by B nie.",
       },
     },
 
@@ -566,7 +566,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "T and P both look at chord DB from the SAME side. What does \"angles in the same segment\" hand you for ∠DPB, the piece of the free 90° at P next to D?",
-        af: "T en P kyk albei na koord DB vanaf DIESELFDE kant. Wat gee \"hoeke in dieselfde segment\" jou vir ∠DPB, die stuk van die verniet 90° by P langs D?",
+        af: "T en P kyk albei na koord DB vanaf DIESELFDE kant. Wat gee \"∠e in dieselfde segment\" jou vir ∠DPB, die stuk van die verniet 90° by P langs D?",
       },
       diagram: FIG_SAME_SEG_ASK,
       options: [
@@ -584,7 +584,7 @@ export const round = {
       reason: "sameSeg",
       note: {
         en: "T₂ = ∠DTB and ∠DPB both stand on chord DB, from the same side — so \"angles in the same segment\" hands you ∠DPB = T₂ = x directly, no measuring. The free 90° at P (∠TPD) has now split into two named pieces, exactly the same way the free 90° at T did.",
-        af: "T₂ = ∠DTB en ∠DPB staan albei op koord DB, vanaf dieselfde kant — dus gee \"hoeke in dieselfde segment\" jou ∠DPB = T₂ = x direk, geen meting nodig nie. Die verniet 90° by P (∠TPD) het nou in twee benoemde stukke verdeel, presies soos die verniet 90° by T ook gedoen het.",
+        af: "T₂ = ∠DTB en ∠DPB staan albei op koord DB, vanaf dieselfde kant — dus gee \"∠e in dieselfde segment\" jou ∠DPB = T₂ = x direk, geen meting nodig nie. Die verniet 90° by P (∠TPD) het nou in twee benoemde stukke verdeel, presies soos die verniet 90° by T ook gedoen het.",
       },
     },
 
@@ -604,9 +604,9 @@ export const round = {
       ],
       hints: [
         { en: "∠TPD and ∠DPB sit NEXT to each other, both inside ∠TPB — not one carved out of the other this time.",
-          af: "∠TPD en ∠DPB sit langs mekaar, albei binne ∠TPB — nie een uit die ander uitgesny hierdie keer nie." },
+          af: "∠TPD en ∠DPB sit langs mekaar, albei binne ∠TPB — hierdie keer word nie een uit die ander uitgesny nie." },
         { en: "∠TPB = ∠TPD + ∠DPB = 90° + x. Same as the last round in spirit — the construction hands the tangent-chord angle straight back to itself, at the point in the alternate segment — but this time the two pieces ADD instead of one being subtracted from the other.",
-          af: "∠TPB = ∠TPD + ∠DPB = 90° + x. Dieselfde as die vorige rondte in gees — die konstruksie gee die raaklyn–koord-hoek reguit terug aan homself, by die punt in die oorstaande segment — maar hierdie keer TEL die twee stukke BYMEKAAR in plaas daarvan dat een van die ander afgetrek word." },
+          af: "∠TPB = ∠TPD + ∠DPB = 90° + x. In wese dieselfde as die vorige rondte — die konstruksie gee die raaklyn–koord-hoek reguit terug aan homself, by die punt in die oorstaande segment — maar hierdie keer TEL die twee stukke BYMEKAAR in plaas daarvan dat een van die ander afgetrek word." },
       ],
       reason: "tanChord",
       note: {
@@ -620,7 +620,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "This solution reaches the right conclusion, ∠TPB = 90° + x, the same as T₁ — but one line has the WRONG reason written next to it. Which one?",
-        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, ∠TPB = 90° + x, dieselfde as T₁ — maar een reël het die VERKEERDE rede langsaan geskryf. Watter een?",
+        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, ∠TPB = 90° + x, dieselfde as T₁ — maar langs een reël staan die VERKEERDE rede. Watter een?",
       },
       diagram: FIG_FINAL,
       solution: {
@@ -642,14 +642,14 @@ export const round = {
       ],
       hints: [
         { en: "This proof uses TWO different 90°s, from TWO different theorems. Check each one is credited to the theorem that actually produces it — one of them has borrowed the OTHER one's reason.",
-          af: "Hierdie bewys gebruik TWEE verskillende 90°'e, van TWEE verskillende stellings. Kyk of elkeen aan die stelling gekrediteer word wat dit werklik lewer — een van hulle het die ANDER een se rede geleen." },
+          af: "Hierdie bewys gebruik TWEE verskillende 90°'e, van TWEE verskillende stellings. Kyk of elkeen aan die stelling toegeskryf word wat dit werklik lewer — een van hulle het die ANDER een se rede geleen." },
         { en: "∠STD = 90° really is \"tan ⊥ diameter\" (T is where the tangent touches). But ∠TPD = 90° is at P, nowhere near the tangent — that one is \"∠s in semi-circle\", not \"tan ⊥ diameter\".",
           af: "∠STD = 90° is werklik \"raaklyn ⊥ middellyn\" (T is waar die raaklyn raak). Maar ∠TPD = 90° is by P, nêrens naby die raaklyn nie — daardie een is \"∠e in semi ⊙\", nie \"raaklyn ⊥ middellyn\" nie." },
       ],
       reason: "semiCircle",
       note: {
         en: "∠TPD = 90° is correct, but \"tan ⊥ diameter\" is the wrong reason for it — that theorem only ever produces a right angle AT the point of tangency, T. ∠TPD sits at P, a point on the circle seeing the diameter TD from the outside — that is \"∠s in semi-circle\", a different theorem that happens to also give 90° here.",
-        af: "∠TPD = 90° is korrek, maar \"raaklyn ⊥ middellyn\" is die verkeerde rede daarvoor — daardie stelling lewer net ooit 'n regte hoek BY die raakpunt, T. ∠TPD sit by P, 'n punt op die sirkel wat die middellyn TD van buite af sien — dit is \"∠e in semi ⊙\", 'n ander stelling wat toevallig ook hier 90° gee.",
+        af: "∠TPD = 90° is korrek, maar \"raaklyn ⊥ middellyn\" is die verkeerde rede daarvoor — daardie stelling lewer altyd net 'n regte hoek BY die raakpunt, T. ∠TPD sit by P, 'n punt op die sirkel wat die middellyn TD van buite af sien — dit is \"∠e in semi ⊙\", 'n ander stelling wat toevallig ook hier 90° gee.",
       },
     },
 
@@ -665,7 +665,7 @@ export const round = {
         { text: { en: "Draw the diameter TD, from the point of tangency", af: "Trek die middellyn TD, vanaf die raakpunt" }, correct: true },
         { text: { en: "Draw a line through B parallel to the tangent", af: "Teken 'n lyn deur B ewewydig aan die raaklyn" } },
         { text: { en: "Construct a second tangent to the circle at B", af: "Konstrueer 'n tweede raaklyn aan die sirkel by B" } },
-        { text: { en: "Assume ∠TPB = 90° + x first, then use that to finish the proof", af: "Neem eers aan ∠TPB = 90° + x, gebruik dit dan om die bewys klaar te maak" } },
+        { text: { en: "Assume ∠TPB = 90° + x first, then use that to finish the proof", af: "Neem eers aan dat ∠TPB = 90° + x, gebruik dit dan om die bewys klaar te maak" } },
       ],
       hints: [
         { en: "A legal move only ever uses points that ALREADY exist — join two of them, or draw a diameter through the centre and a point you already have. Which one of these four does only that?",
@@ -683,11 +683,11 @@ export const round = {
     /* ---------- 11 · recap — the trap named, the rule that carries every case ---------- */
     {
       type: "note",
-      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra het" },
+      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra is" },
       diagram: FIG_FINAL,
       note: {
         en: "The chord flipped to the other side of the tangent, and the construction still did not care: draw the diameter from the point of tangency, join its far end STRAIGHT to the point you're trying to prove, and two free right angles chase the tangent-chord angle back to itself. This time they ADD instead of splitting, but the destination is identical — T₁ = 90° + x, and ∠TPB lands on exactly the same expression.<br><br>Joining D to B instead of D to P (an honest mistake, the real classroom habit) is perfectly legal, and it even hands you a genuine right angle — just at the wrong point. It never reaches P, so it never reaches the angle we were actually trying to prove.<br><br>The rule that carries every version of this proof: <b>you must join the point that you are trying to prove.</b>",
-        af: "Die koord het na die ander kant van die raaklyn geswaai, en die konstruksie het steeds nie omgegee nie: trek die middellyn vanaf die raakpunt, verbind die verste punt daarvan REGUIT aan die punt wat jy probeer bewys, en twee verniet-regte-hoeke jaag die raaklyn–koord-hoek terug na homself. Hierdie keer TEL hulle BYMEKAAR in plaas daarvan om te verdeel, maar die bestemming is identies — T₁ = 90° + x, en ∠TPB land op presies dieselfde uitdrukking.<br><br>Om D aan B te verbind in plaas van D aan P ('n eerlike fout, die regte klaskamer-gewoonte) is heeltemal wettig, en gee jou selfs 'n eg regte hoek — net by die verkeerde punt. Dit bereik nooit P nie, dus bereik dit nooit die hoek wat ons eintlik probeer bewys het nie.<br><br>Die reël wat elke weergawe van hierdie bewys dra: <b>jy moet die punt verbind wat jy probeer bewys.</b>",
+        af: "Die koord het na die ander kant van die raaklyn geswaai, en die konstruksie het steeds nie omgegee nie: trek die middellyn vanaf die raakpunt, verbind die verste punt daarvan REGUIT met die punt wat jy probeer bewys, en twee verniet-regte-hoeke jaag die raaklyn–koord-hoek terug na homself. Hierdie keer TEL hulle BYMEKAAR in plaas daarvan om te verdeel, maar die bestemming is identies — T₁ = 90° + x, en ∠TPB land op presies dieselfde uitdrukking.<br><br>Om DB te verbind in plaas van DP ('n eerlike fout, die regte klaskamer-gewoonte) is heeltemal wettig, en gee jou selfs 'n egte regte hoek — net by die verkeerde punt. Dit bereik nooit P nie, dus bereik dit nooit die hoek wat ons eintlik probeer bewys het nie.<br><br>Die reël wat elke weergawe van hierdie bewys dra: <b>jy moet die punt verbind wat jy probeer bewys.</b>",
       },
     },
 

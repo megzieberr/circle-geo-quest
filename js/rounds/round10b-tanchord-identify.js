@@ -23,7 +23,7 @@ const BASES = [
     diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
       angles: [{ at: "T", legs: ["tg+", "A"], t: "x", o: { v: 49 } }, { at: "B", legs: ["T", "A"], t: "", o: { v: 49 } }, { at: "A", legs: ["T", "B"], t: "", o: { v: 57 } }, { at: "T", legs: ["A", "B"], t: "", o: { v: 74 } }] },
     targets: [{ id: "b", kind: "angle", angleIndex: 1 }, { id: "a", kind: "angle", angleIndex: 2 }, { id: "apex", kind: "angle", angleIndex: 3 }], correctId: "b",
-    answer: { en: "x = ∠ABT — the angle in the alternate segment of chord TA (not the base angle at A, not the apex at T).", af: "x = ∠ABT — die hoek in die oorstaande segment van koord TA (nie die basishoek by A of die apeks by T nie)." } },
+    answer: { en: "x = ∠ABT — the angle in the alternate segment of chord TA (not the base angle at A, not the apex at T).", af: "x = ∠ABT — die hoek in die oorstaande segment van koord TA (nie die basishoek by A of die tophoek by T nie)." } },
 
   { // B: single triangle, x on tg- side of chord TB → equals ∠A (∠TAB)
     diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
@@ -71,7 +71,7 @@ export const round = {
     { en: "The tangent-chord angle x equals the inscribed angle in the ALTERNATE segment — the one on the far side of the chord that x sits against.",
       af: "Die raaklyn-koord-hoek x is gelyk aan die omtrekshoek in die OORSTAANDE segment — die een aan die ander kant van die koord waarteen x sit." },
     { en: "First spot WHICH chord x is against (the chord from T). The equal angle is subtended by that same chord, on the other side of it — not the same-side angle (that's the supplement) or an angle on a different chord.",
-      af: "Sien eers WATTER koord x teen sit (die koord vanaf T). Die gelyke hoek word deur daardie selfde koord onderspan, aan die ander kant daarvan — nie die selfde-kant-hoek nie (dis die supplement) of 'n hoek op 'n ander koord nie." },
+      af: "Kyk eers teen WATTER koord x sit (die koord vanaf T). Die gelyke hoek word deur daardie selfde koord onderspan, aan die ander kant daarvan — nie die selfde-kant-hoek nie (dis die supplement) of 'n hoek op 'n ander koord nie." },
   ],
   questions,
 };

@@ -51,7 +51,7 @@ export const round = {
     { caption: { en: "As the line moves, the <b>angle changes</b> — here it meets the chord at about <b>124°</b>.", af: "Soos die lyn beweeg, <b>verander die hoek</b> — hier ontmoet dit die koord teen omtrent <b>124°</b>." },
       anim: "draw", persist: false, frag: line(210, "124°") },
 
-    { caption: { en: "The line from the centre can meet the chord at <b>all sorts of angles</b>. Next, <b>drag it yourself</b> and discover what's special about one of them!", af: "Die lyn vanaf die middelpunt kan die koord teen <b>allerlei hoeke</b> ontmoet. Volgende, <b>sleep dit self</b> en ontdek wat besonders is aan een van hulle!" },
+    { caption: { en: "The line from the centre can meet the chord at <b>all sorts of angles</b>. Next, <b>drag it yourself</b> and discover what's special about one of them!", af: "Die lyn vanaf die middelpunt kan die koord teen <b>allerlei hoeke</b> ontmoet. Hierna <b>drag jy dit self</b> en ontdek wat besonders is aan een van hulle!" },
       anim: "fade", persist: false, frag: line(143, "50°", true) + line(210, "124°", true) },
   ],
 };

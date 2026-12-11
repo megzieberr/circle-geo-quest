@@ -54,7 +54,7 @@ const UI = {
   lockedPrev:  { en: "Finish the stop before this one first.",
                  af: "Voltooi eers die halte voor hierdie een." },
   lockedStrip: { en: "Opens when the main line is done",
-                 af: "Maak oop wanneer die hooflyn klaar is" },
+                 af: "Gaan oop wanneer die hooflyn klaar is" },
   allDone:   { en: "The whole line is done.", af: "Die hele lyn is klaar." },
   branch:    { en: "The branch line",        af: "Die taklyn" },
   // NOT t("backHome") — that string is "Back to map", which on this screen would

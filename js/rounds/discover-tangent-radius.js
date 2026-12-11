@@ -31,7 +31,7 @@ const MODEL = () => ({
     };
   },
   measure() { return {}; },
-  readouts() { return [{ label: { en: "∠TPD as you drag P", af: "∠TPD terwyl jy P sleep" }, value: { en: "always the same…", af: "altyd dieselfde…" } }]; },
+  readouts() { return [{ label: { en: "∠TPD as you drag P", af: "∠TPD terwyl jy P drag" }, value: { en: "always the same…", af: "altyd dieselfde…" } }]; },
 });
 
 // no tangent yet — they answer ∠TPD from the semicircle theorem
@@ -51,8 +51,8 @@ export const round = {
   blurb: { en: "Build it yourself from tan-chord and the semicircle.", af: "Bou dit self uit raaklyn-koord en die halfsirkel." },
   panels: [
     { type: "explore",
-      prompt: { en: "TD is a diameter — drag P", af: "TD is 'n middellyn — sleep P" },
-      instruction: { en: "P is joined to both ends of the diameter TD. Drag P around — does ∠TPD ever change? In a moment you'll work out exactly what it is.", af: "P is aan albei punte van die middellyn TD verbind. Sleep P rond — verander ∠TPD ooit? Netnou werk jy presies uit wat dit is." },
+      prompt: { en: "TD is a diameter — drag P", af: "TD is 'n middellyn — drag P" },
+      instruction: { en: "P is joined to both ends of the diameter TD. Drag P around — does ∠TPD ever change? In a moment you'll work out exactly what it is.", af: "P is met albei punte van die middellyn TD verbind. Drag P rond — verander ∠TPD ooit? Netnou werk jy presies uit wat dit is." },
       interactive: MODEL() },
 
     { type: "blank",
@@ -77,7 +77,7 @@ export const round = {
         { text: { en: "T₁ — the left-hand angle (same side as P)", af: "T₁ — die linkerhandse hoek (dieselfde kant as P)" } },
       ],
       hints: [
-        { en: "Tan-chord links a tangent–chord angle to the angle in the OPPOSITE segment. P is on the LEFT, so its matching angle is on the…?", af: "Raaklyn-koord koppel 'n raaklyn–koord-hoek aan die hoek in die TEENOORGESTELDE segment. P is aan die LINKERKANT, so sy passende hoek is aan die…?" },
+        { en: "Tan-chord links a tangent–chord angle to the angle in the OPPOSITE segment. P is on the LEFT, so its matching angle is on the…?", af: "Raaklyn-koord koppel 'n raaklyn–koord-hoek aan die hoek in die OORSTAANDE segment. P is aan die LINKERKANT, dus is sy passende hoek aan die…?" },
       ],
       reason: "tanChord",
       note: { en: "T₂ is the tangent–chord angle whose alternate segment contains P, so T₂ = ∠TPD.", af: "T₂ is die raaklyn–koord-hoek wie se oorstaande segment P bevat, dus T₂ = ∠TPD." } },
@@ -100,7 +100,7 @@ export const round = {
       prompt: { en: "Finish the argument", af: "Voltooi die argument" },
       diagram: D_TAN,
       sentence: [
-        { en: "T₂ = 90°, and the diameter TD lies along the radius OT. So the tangent is ", af: "T₂ = 90°, en die middellyn TD lê langs die radius OT. So die raaklyn is " },
+        { en: "T₂ = 90°, and the diameter TD lies along the radius OT. So the tangent is ", af: "T₂ = 90°, en die middellyn TD lê langs die radius OT. Dus is die raaklyn " },
         { kind: "word", answer: "perpendicular", options: ["perpendicular", "parallel", "equal", "opposite", "tangent", "double"] },
         { en: " to the radius.", af: " op die radius." },
       ],

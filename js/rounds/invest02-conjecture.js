@@ -109,7 +109,7 @@ const CROSS_MODEL = () => ({
     return [
       { label: { en: "∠APB  (green)", af: "∠APB  (groen)" }, value: Math.round(m.p) + "°", color: GREEN },
       { label: { en: "∠AQB  (purple)", af: "∠AQB  (pers)" }, value: Math.round(m.q) + "°", color: PURPLE },
-      { label: { en: "the two added together", af: "die twee bymekaar getel" }, value: Math.round(m.sum) + "°", color: INK },
+      { label: { en: "the two added together", af: "die twee bymekaargetel" }, value: Math.round(m.sum) + "°", color: INK },
     ];
   },
 });
@@ -129,7 +129,7 @@ export const round = {
       prompt: { en: "Look again — and try to break it", af: "Kyk weer — en probeer dit breek" },
       instruction: {
         en: "Chord AB subtends ∠APB at P and ∠AQB at Q, both on the same arc. Drag every point, including A and B. You are not looking for the pattern this time — you already know it. You are hunting for one position where the two angles are NOT equal.",
-        af: "Koord AB onderspan ∠APB by P en ∠AQB by Q, albei op dieselfde boog. Sleep elke punt, ook A en B. Jy soek nie hierdie keer die patroon nie — jy ken dit al. Jy jag na een posisie waar die twee hoeke NIE gelyk is nie.",
+        af: "Koord AB onderspan ∠APB by P en ∠AQB by Q, albei op dieselfde boog. Drag elke punt, ook A en B. Jy soek nie hierdie keer die patroon nie — jy ken dit al. Jy jag na een posisie waar die twee hoeke NIE gelyk is nie.",
       },
       interactive: MODEL(),
     },
@@ -160,7 +160,7 @@ export const round = {
       reason: "sameSeg",
       note: {
         en: "That sentence is the conjecture, and all three blanks earn their place. Put P at the centre instead of on the circumference and the angle doubles. Move Q to the far side of the chord and the angles stop being equal altogether — which is exactly what the last panel of this station will do to you.",
-        af: "Daardie sin is die vermoede, en al drie oop plekke verdien hul plek. Sit P by die middelpunt in plaas van op die omtrek en die hoek verdubbel. Skuif Q na die ander kant van die koord en die hoeke is glad nie meer gelyk nie — wat presies is wat die laaste paneel van hierdie stasie aan jou gaan doen.",
+        af: "Daardie sin is die vermoede, en al drie oop plekke verdien hul plek. Sit P by die middelpunt in plaas van op die omtrek en die hoek verdubbel. Skuif Q na die ander kant van die koord en die hoeke is glad nie meer gelyk nie — en dit is presies wat die laaste paneel van hierdie stasie aan jou gaan doen.",
       },
     },
 
@@ -178,20 +178,20 @@ export const round = {
         { text: { en: "\"Any two angles standing on the same chord are equal.\"",
                   af: "\"Enige twee hoeke wat op dieselfde koord staan, is gelyk.\"" } },
         { text: { en: "\"When I dragged P and Q around the top of the circle, ∠APB and ∠AQB stayed equal.\"",
-                  af: "\"Toe ek P en Q om die bokant van die sirkel gesleep het, het ∠APB en ∠AQB gelyk gebly.\"" } },
+                  af: "\"Terwyl ek P en Q om die bokant van die sirkel drag, het ∠APB en ∠AQB gelyk gebly.\"" } },
         { text: { en: "\"∠APB = ∠AQB.\"", af: "\"∠APB = ∠AQB.\"" } },
       ],
       hints: [
         { en: "Three of these are true sentences. Ask a harder question: which one would still make sense to somebody who has never seen this diagram?",
           af: "Drie hiervan is ware sinne. Vra 'n moeiliker vraag: watter een sou steeds sin maak vir iemand wat hierdie diagram nog nooit gesien het nie?" },
         { en: "One reports what happened while dragging (that is an observation, not a conjecture). One is only about the letters in THIS picture. One forgot that an angle at the centre also stands on chord AB — and it is double, not equal.",
-          af: "Een rapporteer wat tydens die sleep gebeur het (dis 'n waarneming, nie 'n vermoede nie). Een gaan net oor die letters in HIERDIE prent. Een het vergeet dat 'n hoek by die middelpunt ook op koord AB staan — en dit is dubbel, nie gelyk nie." },
+          af: "Een rapporteer wat gebeur het terwyl jy drag (dis 'n waarneming, nie 'n vermoede nie). Een gaan net oor die letters in HIERDIE prent. Een het vergeet dat 'n hoek by die middelpunt ook op koord AB staan — en dit is dubbel, nie gelyk nie." },
       ],
       // Describes each option by its WORDS, never by its position — the
       // options are shuffled now. See js/options-order.js.
       note: {
         en: "A conjecture is a claim about EVERY case, written so a stranger can test it. \"∠APB = ∠AQB\" is an answer about one picture. \"When I dragged…\" is an observation — true, but it claims nothing beyond what was measured. \"Any two angles…\" quietly includes the angle at the centre, which is double. Only the one that names the chord, the circumference AND the side survives a reader who wants to prove you wrong.",
-        af: "'n Vermoede is 'n bewering oor ELKE geval, so geskryf dat 'n vreemdeling dit kan toets. \"∠APB = ∠AQB\" is 'n antwoord oor een prent. \"Toe ek gesleep het…\" is 'n waarneming — waar, maar dit beweer niks buite wat gemeet is nie. \"Enige twee hoeke…\" sluit stilweg die hoek by die middelpunt in, wat dubbel is. Net die een wat die koord, die omtrek EN die kant noem, oorleef 'n leser wat jou verkeerd wil bewys.",
+        af: "'n Vermoede is 'n bewering oor ELKE geval, so geskryf dat 'n vreemdeling dit kan toets. \"∠APB = ∠AQB\" is 'n antwoord oor een prent. \"Terwyl ek drag…\" is 'n waarneming — waar, maar dit beweer niks buite wat gemeet is nie. \"Enige twee hoeke…\" sluit stilweg die hoek by die middelpunt in, wat dubbel is. Net die een wat die koord, die omtrek EN die kant noem, oorleef 'n leser wat jou verkeerd wil bewys.",
       },
     },
 
@@ -245,7 +245,7 @@ export const round = {
       panelId: "s2p5",
       prompt: {
         en: "Drag Q DOWN onto the other arc, below chord AB. The equality breaks — but something else takes its place. Watch the third readout while you drag, then say what is true about the two angles now.",
-        af: "Sleep Q AF na die ander boog, onder koord AB. Die gelykheid breek — maar iets anders neem sy plek in. Hou die derde aflesing dop terwyl jy sleep, en sê dan wat nou waar is van die twee hoeke.",
+        af: "Drag Q AF na die ander boog, onder koord AB. Die gelykheid breek — maar iets anders neem sy plek in. Hou die derde aflesing dop terwyl jy drag, en sê dan wat nou waar is van die twee hoeke.",
       },
       interactive: CROSS_MODEL(),
       minChars: 15,
@@ -264,18 +264,18 @@ export const round = {
       ],
       hints: [
         { en: "Stop reading the two angles separately and read the bottom number instead. Drag A, B and Q all over the place. What does that third readout refuse to do?",
-          af: "Hou op om die twee hoeke apart te lees en lees eerder die onderste getal. Sleep A, B en Q oral rond. Wat weier daardie derde aflesing om te doen?" },
+          af: "Hou op om die twee hoeke apart te lees en lees eerder die onderste getal. Drag A, B en Q oral rond. Wat weier daardie derde aflesing om te doen?" },
         { en: "It never moves off 180°. Two angles that add to 180° have a name — and joining A, P, B, Q in order gives you a four-sided shape with all four corners on the circle.",
-          af: "Dit beweeg nooit van 180° af nie. Twee hoeke wat tot 180° optel het 'n naam — en as jy A, P, B, Q in volgorde verbind, kry jy 'n vierhoek met al vier hoekpunte op die sirkel." },
+          af: "Dit beweeg nooit van 180° af nie. Twee hoeke wat tot 180° optel, het 'n naam — en as jy A, P, B, Q in volgorde verbind, kry jy 'n vierhoek met al vier hoekpunte op die sirkel." },
       ],
       memoDisplay: {
         en: "They are supplementary — the two angles always add up to 180°, however you drag the points. Once Q is on the far arc, APBQ is a cyclic quadrilateral and ∠P and ∠Q are its opposite angles.",
-        af: "Hulle is supplementêr — die twee hoeke tel altyd op tot 180°, hoe jy die punte ook al sleep. Sodra Q op die ander boog is, is APBQ 'n koordevierhoek en is ∠P en ∠Q sy teenoorstaande hoeke.",
+        af: "Hulle is supplementêr — die twee hoeke tel altyd op tot 180°, hoe jy die punte ook al drag. Sodra Q op die ander boog is, is APBQ 'n koordevierhoek en is ∠P en ∠Q sy teenoorstaande hoeke.",
       },
       reason: "cyclicOpp",
       note: {
         en: "Nothing was added to the picture. The same chord, the same circle, one point moved across the chord — and \"angles in the same segment\" became \"opposite angles of a cyclic quadrilateral\". They are not two facts to memorise separately; they are the same fact seen from either side of AB. That is also why the condition you kept putting in your conjecture — SAME side — was never decoration.",
-        af: "Niks is by die prent gevoeg nie. Dieselfde koord, dieselfde sirkel, een punt oor die koord geskuif — en \"hoeke in dieselfde segment\" het \"teenoorstaande hoeke van 'n koordevierhoek\" geword. Dit is nie twee feite om apart te memoriseer nie; dit is dieselfde feit van weerskante van AB af gesien. Dit is ook hoekom die voorwaarde wat jy elke keer in jou vermoede gesit het — DIESELFDE kant — nooit versiering was nie.",
+        af: "Niks is by die prent gevoeg nie. Dieselfde koord, dieselfde sirkel, een punt oor die koord geskuif — en \"∠e in dieselfde segment\" het \"teenoorst. ∠e van kvh\" geword. Dit is nie twee feite om apart te memoriseer nie; dit is dieselfde feit van weerskante van AB af gesien. Dit is ook hoekom die voorwaarde wat jy elke keer in jou vermoede gesit het — DIESELFDE kant — nooit versiering was nie.",
       },
     },
 

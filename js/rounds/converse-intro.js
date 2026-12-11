@@ -42,7 +42,7 @@ export const round = {
         { text: { en: "From “it is cyclic” to the angle facts (the theorem)", af: "Vanaf “dit is 'n koordevierhoek” na die hoekfeite (die stelling)" } },
         { text: { en: "You can't prove it — you just measure the angles", af: "Jy kan dit nie bewys nie — jy meet net die hoeke" } },
       ],
-      hints: [{ en: "Proving means ENDING at 'it is cyclic'. So you must START from the angle facts.", af: "Bewys beteken om te EINDIG by 'dit is 'n koordevierhoek'. So jy moet BEGIN by die hoekfeite." }],
+      hints: [{ en: "Proving means ENDING at 'it is cyclic'. So you must START from the angle facts.", af: "Bewys beteken om te EINDIG by 'dit is 'n koordevierhoek'. Dus moet jy BEGIN by die hoekfeite." }],
       note: { en: "Right — you start from the angles and conclude it's cyclic. That's the converse.", af: "Reg — jy begin by die hoeke en lei af dis 'n koordevierhoek. Dít is die omgekeerde." } },
 
     { type: "note",

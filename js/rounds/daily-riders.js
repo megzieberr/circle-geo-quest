@@ -78,7 +78,7 @@ export const round = {
       prompt: { en: "P and Q are on the same side of chord AB. ∠APB = 47°. Find ∠AQB.", af: "P en Q is aan dieselfde kant van koord AB. ∠APB = 47°. Bereken ∠AQB." },
       diagram: { pts: { A: 213, B: 307, P: 60, Q: 120 }, chords: [["A", "P"], ["B", "P"], ["A", "Q"], ["B", "Q"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "47°", o: { v: 47, r: 40 } }, { at: "Q", legs: ["A", "B"], t: "?", o: { v: 47, r: 40 } } ] },
-      answer: { en: "∠AQB = ∠APB = 47° (same segment).", af: "∠AQB = ∠APB = 47° (dieselfde segment)." },
+      answer: { en: "∠AQB = ∠APB = 47° (same segment).", af: "∠AQB = ∠APB = 47° (∠e in dieselfde segment)." },
       explainReason: "sameSeg",
       reasonOptions: [ { code: "sameSeg", correct: true }, { code: "centreDouble" }, { code: "cyclicOpp" }, { code: "isosBase" } ] },
 
@@ -86,7 +86,7 @@ export const round = {
       prompt: { en: "P and Q stand on chord AB on the same side. ∠APB = 63°. Find ∠AQB.", af: "P en Q staan op koord AB aan dieselfde kant. ∠APB = 63°. Bereken ∠AQB." },
       diagram: { pts: { A: 210, B: 336, P: 70, Q: 130 }, chords: [["A", "P"], ["B", "P"], ["A", "Q"], ["B", "Q"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "63°", o: { v: 63, r: 37 } }, { at: "Q", legs: ["A", "B"], t: "?", o: { v: 63, r: 37 } } ] },
-      answer: { en: "∠AQB = ∠APB = 63° (same segment).", af: "∠AQB = ∠APB = 63° (dieselfde segment)." },
+      answer: { en: "∠AQB = ∠APB = 63° (same segment).", af: "∠AQB = ∠APB = 63° (∠e in dieselfde segment)." },
       explainReason: "sameSeg",
       reasonOptions: [ { code: "sameSeg", correct: true }, { code: "cyclicOpp" }, { code: "centreDouble" }, { code: "triSum" } ] },
 
@@ -121,7 +121,7 @@ export const round = {
       diagram: { pts: { A: 90, B: 5, C: 270, D: 175 }, out: [{ name: "E", along: ["B", "C"], len: 30 }],
         chords: [["A", "B"], ["B", "C"], ["C", "D"], ["D", "A"], ["C", "E"]],
         angles: [ { at: "A", legs: ["D", "B"], t: "95°", o: { v: 95, r: 35 } }, { at: "C", legs: ["D", "E"], t: "?", o: { v: 95, r: 35 } } ] },
-      answer: { en: "∠DCE = ∠A = 95° (exterior ∠ of a cyclic quad).", af: "∠DCE = ∠A = 95° (buitehoek van 'n koordevierhoek)." },
+      answer: { en: "∠DCE = ∠A = 95° (exterior ∠ of a cyclic quad).", af: "∠DCE = ∠A = 95° (buite ∠ van kvh)." },
       explainReason: "cyclicExt",
       reasonOptions: [ { code: "cyclicExt", correct: true }, { code: "cyclicOpp" }, { code: "straightLine" }, { code: "sameSeg" } ] },
 
@@ -130,7 +130,7 @@ export const round = {
       prompt: { en: "AB is a diameter and C is on the circle. Find ∠ACB.", af: "AB is 'n middellyn en C is op die sirkel. Bereken ∠ACB." },
       diagram: { O: true, pts: { A: 180, B: 0, C: 110 }, chords: [["A", "B"], ["A", "C"], ["B", "C"]],
         angles: [ { at: "C", legs: ["A", "B"], t: "?", o: { v: 90, r: 35 } } ] },
-      answer: { en: "∠ACB = 90° (∠ in a semicircle).", af: "∠ACB = 90° (∠ in 'n halfsirkel)." },
+      answer: { en: "∠ACB = 90° (∠ in a semicircle).", af: "∠ACB = 90° (∠e in semi ⊙)." },
       explainReason: "semiCircle",
       reasonOptions: [ { code: "semiCircle", correct: true }, { code: "centreDouble" }, { code: "isosBase" }, { code: "tanRadius" } ] },
 
@@ -166,7 +166,7 @@ export const round = {
       diagram: { pts: { A: 90, B: 310, C: 30 }, out: [{ name: "D", along: ["B", "C"], len: 32 }],
         chords: [["A", "B"], ["B", "C"], ["A", "C"], ["C", "D"]],
         angles: [ { at: "A", legs: ["B", "C"], t: "40°", o: { v: 40, r: 43 } }, { at: "B", legs: ["A", "C"], t: "30°", o: { v: 30, r: 46 } }, { at: "C", legs: ["A", "D"], t: "?", o: { v: 70, r: 37 } } ] },
-      answer: { en: "∠ACD = 40° + 30° = 70° (exterior ∠ of △).", af: "∠ACD = 40° + 30° = 70° (buitehoek van △)." },
+      answer: { en: "∠ACD = 40° + 30° = 70° (exterior ∠ of △).", af: "∠ACD = 40° + 30° = 70° (buite ∠ van △)." },
       explainReason: "triExt",
       reasonOptions: [ { code: "triExt", correct: true }, { code: "triSum" }, { code: "cyclicExt" }, { code: "straightLine" } ] },
 
@@ -175,7 +175,7 @@ export const round = {
       diagram: { pts: { A: 90, B: 244, C: 354 }, out: [{ name: "D", along: ["B", "C"], len: 32 }],
         chords: [["A", "B"], ["B", "C"], ["A", "C"], ["C", "D"]],
         angles: [ { at: "A", legs: ["B", "C"], t: "55°", o: { v: 55, r: 40 } }, { at: "B", legs: ["A", "C"], t: "48°", o: { v: 48, r: 40 } }, { at: "C", legs: ["A", "D"], t: "?", o: { v: 103, r: 35 } } ] },
-      answer: { en: "∠ACD = 55° + 48° = 103° (exterior ∠ of △).", af: "∠ACD = 55° + 48° = 103° (buitehoek van △)." },
+      answer: { en: "∠ACD = 55° + 48° = 103° (exterior ∠ of △).", af: "∠ACD = 55° + 48° = 103° (buite ∠ van △)." },
       explainReason: "triExt",
       reasonOptions: [ { code: "triExt", correct: true }, { code: "triSum" }, { code: "cyclicExt" }, { code: "roundPt" } ] },
 
@@ -184,7 +184,7 @@ export const round = {
       prompt: { en: "In △ABC, ∠A = 50° and ∠B = 60°. Find ∠C.", af: "In △ABC is ∠A = 50° en ∠B = 60°. Bereken ∠C." },
       diagram: { pts: { A: 90, B: 230, C: 330 }, chords: [["A", "B"], ["B", "C"], ["A", "C"]],
         angles: [ { at: "A", legs: ["B", "C"], t: "50°", o: { v: 50, r: 40 } }, { at: "B", legs: ["A", "C"], t: "60°", o: { v: 60, r: 40 } }, { at: "C", legs: ["A", "B"], t: "?", o: { v: 70, r: 37 } } ] },
-      answer: { en: "∠C = 180° − 50° − 60° = 70° (∠ sum of △).", af: "∠C = 180° − 50° − 60° = 70° (∠ som van △)." },
+      answer: { en: "∠C = 180° − 50° − 60° = 70° (∠ sum of △).", af: "∠C = 180° − 50° − 60° = 70° (binne ∠e △)." },
       explainReason: "triSum",
       reasonOptions: [ { code: "triSum", correct: true }, { code: "triExt" }, { code: "isosBase" }, { code: "straightLine" } ] },
 
@@ -206,7 +206,7 @@ export const round = {
         angles: [ { at: "L", legs: ["O", "R"], t: "50°", o: { v: 50, r: 40 } }, { at: "T", legs: ["L", "R"], t: "a", o: { v: 40, r: 43 } } ] },
       answer: { en: "a = 40°.", af: "a = 40°." },
       solution: [
-        { s: { en: "OL = OR (radii), so ∠ORL = ∠OLR = 50°", af: "OL = OR (radiusse), dus ∠ORL = ∠OLR = 50°" }, r: "isosBase" },
+        { s: { en: "OL = OR (radii), so ∠ORL = ∠OLR = 50°", af: "OL = OR (radii), dus ∠ORL = ∠OLR = 50°" }, r: "isosBase" },
         { s: { en: "∠LOR = 180° − 50° − 50° = 80°", af: "∠LOR = 180° − 50° − 50° = 80°" }, r: "triSum" },
         { s: { en: "a = ∠LTR = 80° ÷ 2 = 40°", af: "a = ∠LTR = 80° ÷ 2 = 40°" }, r: "centreDouble" },
       ] },
@@ -218,7 +218,7 @@ export const round = {
         angles: [ { at: "O", legs: ["A", "B"], t: "78°", o: { v: 78, r: 33 } }, { at: "A", legs: ["O", "B"], t: "x", o: { v: 51, r: 33 } } ] },
       answer: { en: "x = 51°.", af: "x = 51°." },
       solution: [
-        { s: { en: "OA = OB (radii), so ∠OAB = ∠OBA", af: "OA = OB (radiusse), dus ∠OAB = ∠OBA" }, r: "isosBase" },
+        { s: { en: "OA = OB (radii), so ∠OAB = ∠OBA", af: "OA = OB (radii), dus ∠OAB = ∠OBA" }, r: "isosBase" },
         { s: { en: "x = (180° − 78°) ÷ 2 = 51°", af: "x = (180° − 78°) ÷ 2 = 51°" }, r: "triSum" },
       ] },
 
@@ -228,7 +228,7 @@ export const round = {
         angles: [ { at: "O", legs: ["A", "B"], t: "108°", o: { v: 108, r: 34 } }, { at: "A", legs: ["O", "B"], t: "x", o: { v: 36, r: 34 } } ] },
       answer: { en: "x = 36°.", af: "x = 36°." },
       solution: [
-        { s: { en: "OA = OB (radii), so ∠OAB = ∠OBA", af: "OA = OB (radiusse), dus ∠OAB = ∠OBA" }, r: "isosBase" },
+        { s: { en: "OA = OB (radii), so ∠OAB = ∠OBA", af: "OA = OB (radii), dus ∠OAB = ∠OBA" }, r: "isosBase" },
         { s: { en: "x = (180° − 108°) ÷ 2 = 36°", af: "x = (180° − 108°) ÷ 2 = 36°" }, r: "triSum" },
       ] },
 
@@ -238,7 +238,7 @@ export const round = {
         angles: [ { at: "O", legs: ["A", "B"], t: "110°", o: { v: 110, r: 34 } }, { at: "B", legs: ["O", "A"], t: "w", o: { v: 35, r: 34 } } ] },
       answer: { en: "w = 35°.", af: "w = 35°." },
       solution: [
-        { s: { en: "OA = OB (radii), so ∠OBA = ∠OAB", af: "OA = OB (radiusse), dus ∠OBA = ∠OAB" }, r: "isosBase" },
+        { s: { en: "OA = OB (radii), so ∠OBA = ∠OAB", af: "OA = OB (radii), dus ∠OBA = ∠OAB" }, r: "isosBase" },
         { s: { en: "w = (180° − 110°) ÷ 2 = 35°", af: "w = (180° − 110°) ÷ 2 = 35°" }, r: "triSum" },
       ] },
 
@@ -249,7 +249,7 @@ export const round = {
         angles: [ { at: "P", legs: ["A", "B"], t: "", o: { v: 90, mark: 1 } }, { at: "B", legs: ["A", "P"], t: "42°", o: { v: 42, r: 43 } }, { at: "A", legs: ["B", "P"], t: "p", o: { v: 48, r: 40 } } ] },
       answer: { en: "p = 48°.", af: "p = 48°." },
       solution: [
-        { s: { en: "∠APB = 90° (∠ in a semicircle)", af: "∠APB = 90° (∠ in 'n halfsirkel)" }, r: "semiCircle" },
+        { s: { en: "∠APB = 90° (∠ in a semicircle)", af: "∠APB = 90° (∠e in semi ⊙)" }, r: "semiCircle" },
         { s: { en: "p = 180° − 90° − 42° = 48°", af: "p = 180° − 90° − 42° = 48°" }, r: "triSum" },
       ] },
 
@@ -259,7 +259,7 @@ export const round = {
         angles: [ { at: "P", legs: ["A", "B"], t: "", o: { v: 90, mark: 1 } }, { at: "A", legs: ["B", "P"], t: "42°", o: { v: 42, r: 43 } }, { at: "B", legs: ["A", "P"], t: "q", o: { v: 48, r: 40 } } ] },
       answer: { en: "q = 48°.", af: "q = 48°." },
       solution: [
-        { s: { en: "∠APB = 90° (∠ in a semicircle)", af: "∠APB = 90° (∠ in 'n halfsirkel)" }, r: "semiCircle" },
+        { s: { en: "∠APB = 90° (∠ in a semicircle)", af: "∠APB = 90° (∠e in semi ⊙)" }, r: "semiCircle" },
         { s: { en: "q = 180° − 90° − 42° = 48°", af: "q = 180° − 90° − 42° = 48°" }, r: "triSum" },
       ] },
 
@@ -302,30 +302,30 @@ export const round = {
         angles: [ { at: "P", legs: ["T", "S"], t: "56°", o: { v: 56, r: 40 } }, { at: "T", legs: ["P", "S"], t: "x", o: { v: 62, r: 37 } } ] },
       answer: { en: "x = 62°.", af: "x = 62°." },
       solution: [
-        { s: { en: "PT = PS (tangents from a point), so △PTS is isosceles", af: "PT = PS (raaklyne vanaf 'n punt), dus △PTS is gelykbenig" }, r: "tansCommonPt" },
+        { s: { en: "PT = PS (tangents from a point), so △PTS is isosceles", af: "PT = PS (raaklyne vanaf dieselfde punt), dus is △PTS gelykbenig" }, r: "tansCommonPt" },
         { s: { en: "x = (180° − 56°) ÷ 2 = 62°", af: "x = (180° − 56°) ÷ 2 = 62°" }, r: "isosBase" },
       ] },
 
     // ---- centre = 2 × circumference → isosceles ----
     { id: "dr_m_centiso", type: "num", accent: BLU, value: 50,
-      prompt: { en: "O is the centre and ∠APB = 40°. OA and OB are radii. Find x = ∠OAB.", af: "O is die middelpunt en ∠APB = 40°. OA en OB is radiusse. Bereken x = ∠OAB." },
+      prompt: { en: "O is the centre and ∠APB = 40°. OA and OB are radii. Find x = ∠OAB.", af: "O is die middelpunt en ∠APB = 40°. OA en OB is radii. Bereken x = ∠OAB." },
       diagram: { O: true, pts: { A: 160, B: 80, P: 300 }, chords: [{ a: "O", b: "A", mk: "t1" }, { a: "O", b: "B", mk: "t1" }, ["P", "A"], ["P", "B"], ["A", "B"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "40°", o: { v: 40, r: 43 } }, { at: "A", legs: ["O", "B"], t: "x", o: { v: 50, r: 42 } } ] },
       answer: { en: "x = 50°.", af: "x = 50°." },
       solution: [
         { s: { en: "∠AOB = 2 × 40° = 80°", af: "∠AOB = 2 × 40° = 80°" }, r: "centreDouble" },
-        { s: { en: "OA = OB (radii), so x = (180° − 80°) ÷ 2 = 50°", af: "OA = OB (radiusse), dus x = (180° − 80°) ÷ 2 = 50°" }, r: "isosBase" },
+        { s: { en: "OA = OB (radii), so x = (180° − 80°) ÷ 2 = 50°", af: "OA = OB (radii), dus x = (180° − 80°) ÷ 2 = 50°" }, r: "isosBase" },
       ] },
 
     // ---- C3: two tangents + two radii → the centre angle ----
     { id: "dr_m_c3", type: "num", accent: PNK, value: 130,
-      prompt: { en: "AT and AS are tangents from A with ∠TAS = 50°. OT and OS are radii. Find f = ∠TOS.", af: "AT en AS is raaklyne vanaf A met ∠TAS = 50°. OT en OS is radiusse. Bereken f = ∠TOS." },
+      prompt: { en: "AT and AS are tangents from A with ∠TAS = 50°. OT and OS are radii. Find f = ∠TOS.", af: "AT en AS is raaklyne vanaf A met ∠TAS = 50°. OT en OS is radii. Bereken f = ∠TOS." },
       diagram: { h: 300, cx: 160, cy: 108, R: 62, O: true, pts: { T: 340, S: 210 }, ext: [{ name: "A", t: ["T", "S"] }], chords: [["O", "T"], ["O", "S"]],
         angles: [ { at: "A", legs: ["T", "S"], t: "50°", o: { v: 50, r: 40 } }, { at: "O", legs: ["T", "S"], t: "f", o: { v: 130, r: 33 } } ] },
       answer: { en: "f = 130°.", af: "f = 130°." },
       solution: [
         { s: { en: "OT ⊥ AT and OS ⊥ AS", af: "OT ⊥ AT en OS ⊥ AS" }, r: "tanRadius" },
-        { s: { en: "f = 360° − 90° − 90° − 50° = 130° (∠s of quad OTAS)", af: "f = 360° − 90° − 90° − 50° = 130° (∠e van vierhoek OTAS)" } },
+        { s: { en: "f = 360° − 90° − 90° − 50° = 130° (∠s of quad OTAS)", af: "f = 360° − 90° − 90° − 50° = 130° (som van ∠e in vierhoek)" } },
       ] },
 
     // ---- C6: tangent ⊥ diameter, then split the right angle ----

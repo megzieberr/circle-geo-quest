@@ -106,7 +106,7 @@ export const round = {
 
     // reflex case (centre angle not drawn — it would be > 180°)
     { id: "r3q5", type: "calc-mc", accent: AC, hints: H.reflexFind,
-      prompt: { en: "P is on the minor arc, so ∠APB = 110° looks at the major arc. Find the REFLEX angle ∠AOB at the centre.", af: "P is op die kleiner boog, dus ∠APB = 110° kyk na die groter boog. Bereken die INSPRINGENDE middelpuntshoek ∠AOB." },
+      prompt: { en: "P is on the minor arc, so ∠APB = 110° looks at the major arc. Find the REFLEX angle ∠AOB at the centre.", af: "P is op die kleiner boog, dus kyk ∠APB = 110° na die groter boog. Bereken die INSPRINGENDE middelpuntshoek ∠AOB." },
       diagram: { O: true, pts: { A: 160, B: 20, P: 90 }, chords: [["O", "A"], ["O", "B"], ["P", "A"], ["P", "B"]], angles: [{ at: "P", legs: ["A", "B"], t: "110°", o: { v: 110, r: lr(110) } }] },
       options: [ { text: "220°", correct: true }, { text: "110°" }, { text: "140°" }, { text: "55°" } ],
       answer: { en: "Reflex ∠AOB = 2 × 110° = 220°.", af: "Inspringende ∠AOB = 2 × 110° = 220°." }, explainReason: "centreDouble" },

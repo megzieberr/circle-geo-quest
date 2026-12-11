@@ -133,7 +133,15 @@ export const CONFIG = {
   // listed never sees it, true or false.
   //
   // `?stations=1` overrides the flag (never the class check), for previewing.
-  stationsLive: true,
+  //
+  // HIDDEN AGAIN 2026-12-11, for Gr11 and Gr12 — her word: "the investigation
+  // station should be hidden for now please... I will open it when I load the
+  // api key again". The marking key is dead (check-answer answered "401
+  // invalid x-api-key" to the probe that day). Hidden, not retired: code, SQL,
+  // memos and progress untouched. To reopen: a new ANTHROPIC_API_KEY in the
+  // Supabase secrets, proven with tools/probe-checker.mjs, then this flag back
+  // to true, on her yes.
+  stationsLive: false,
   // The classes that see the Investigation Station while stationsLive is true.
   stationsFor: ["gr12"],
   // struggling-learner support ("Boost mode")

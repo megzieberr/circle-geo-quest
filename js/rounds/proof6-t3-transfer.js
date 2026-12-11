@@ -197,10 +197,10 @@ const SOL_CAP = { en: "A learner's solution", af: "'n Leerder se oplossing" };
 
 export const round = {
   id: "pr6", n: 0, accent: AC, kind: "proof", group: "g7",
-  title: { en: "T3 transfer: the wrong-radii trap", af: "T3-oordrag: die strik van die verkeerde radiusse" },
+  title: { en: "T3 transfer: the wrong-radii trap", af: "T3-oordrag: die strik van die verkeerde radii" },
   blurb: {
     en: "Same theorem, a relabelled picture — and the trap of joining the radii to the wrong two vertices.",
-    af: "Dieselfde stelling, 'n herlabelde prentjie — en die strik om die radiusse aan die verkeerde twee hoekpunte te verbind.",
+    af: "Dieselfde stelling, 'n herlabelde prentjie — en die strik om die radii met die verkeerde twee hoekpunte te verbind.",
   },
   panels: [
 
@@ -209,25 +209,25 @@ export const round = {
       type: "choice",
       prompt: {
         en: "A new picture: PQRS is a cyclic quadrilateral, rotated from the last one. ∠P and ∠R are the opposite pair this time (marked). What is the first move — the one construction that survives every version of this proof?",
-        af: "'n Nuwe prentjie: PQRS is 'n koordevierhoek, gedraai vanaf die vorige een. ∠P en ∠R is die teenoorstaande paar hierdie keer (gemerk). Wat is die eerste stap — die een konstruksie wat elke weergawe van hierdie bewys oorleef?",
+        af: "'n Nuwe prentjie: PQRS is 'n koordevierhoek, gedraai vanaf die vorige een. ∠P en ∠R is hierdie keer die teenoorstaande paar (gemerk). Wat is die eerste stap — die een konstruksie wat elke weergawe van hierdie bewys oorleef?",
       },
       diagram: FIG_CLAIM,
       options: [
-        { text: { en: "Join the radii OQ and OS — the vertices NOT in the pair", af: "Verbind die radiusse OQ en OS — die hoekpunte wat NIE in die paar is nie" }, correct: true },
-        { text: { en: "Join the radii OP and OR — the two vertices already in the pair", af: "Verbind die radiusse OP en OR — die twee hoekpunte reeds in die paar" } },
+        { text: { en: "Join the radii OQ and OS — the vertices NOT in the pair", af: "Verbind die radii OQ en OS — die hoekpunte wat NIE in die paar is nie" }, correct: true },
+        { text: { en: "Join the radii OP and OR — the two vertices already in the pair", af: "Verbind die radii OP en OR — die twee hoekpunte wat reeds in die paar is" } },
         { text: { en: "Join PR directly and work inside triangle PQR instead", af: "Verbind PR direk en werk eerder binne driehoek PQR" } },
         { text: { en: "Measure ∠P and ∠R with a protractor and add them", af: "Meet ∠P en ∠R met 'n gradeboog en tel hulle bymekaar" } },
       ],
       hints: [
         { en: "Look back at the last round — did we join radii to the vertices IN the angle pair, or the ones NOT in it?",
-          af: "Kyk terug na die vorige rondte — het ons radiusse verbind aan die hoekpunte IN die hoekpaar, of dié wat NIE daarin is nie?" },
+          af: "Kyk terug na die vorige rondte — het ons radii met die hoekpunte IN die hoekpaar verbind, of met dié wat NIE daarin is nie?" },
         { en: "The ones NOT in it. Here that's Q and S. Same tool, new letters: join OQ and OS.",
           af: "Dié wat nie daarin is nie. Hier is dit Q en S. Dieselfde hulpmiddel, nuwe letters: verbind OQ en OS." },
       ],
       reason: "construction",
       note: {
         en: "Same tool as the last round, new letters: join the radii to the two vertices NOT in the angle pair — here that's Q and S, not P and R. The picture rotated; the construction did not.",
-        af: "Dieselfde hulpmiddel as die vorige rondte, nuwe letters: verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie — hier is dit Q en S, nie P en R nie. Die prentjie het gedraai; die konstruksie het nie.",
+        af: "Dieselfde hulpmiddel as die vorige rondte, nuwe letters: verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie — hier is dit Q en S, nie P en R nie. Die prentjie het gedraai; die konstruksie het nie.",
       },
     },
 
@@ -240,21 +240,21 @@ export const round = {
       },
       diagram: FIG_TRAP,
       options: [
-        { text: { en: "No — those radii end AT P and R; the theorem needs a central angle on the SAME arc as ∠P or ∠R, and ∠POR isn't on either", af: "Nee — daardie radiusse eindig BY P en R; die stelling benodig 'n middelpuntshoek op DIESELFDE boog as ∠P of ∠R, en ∠POR is op nie een van die twee nie" }, correct: true },
+        { text: { en: "No — those radii end AT P and R; the theorem needs a central angle on the SAME arc as ∠P or ∠R, and ∠POR isn't on either", af: "Nee — daardie radii eindig BY P en R; die stelling benodig 'n middelpuntshoek op DIESELFDE boog as ∠P of ∠R, en ∠POR is op nie een van die twee nie" }, correct: true },
         { text: { en: "Yes — non-reflex ∠POR = 2∠P, the same doubling rule as every other central angle", af: "Ja — nie-inspringende ∠POR = 2∠P, dieselfde verdubbelingsreël as elke ander middelpuntshoek" } },
         { text: { en: "Yes — OP = OR makes triangle POR isosceles, and isosceles triangles alone finish this proof", af: "Ja — OP = OR maak driehoek POR gelykbenig, en gelykbenige driehoeke alleen maak hierdie bewys klaar" } },
         { text: { en: "No — because OP and OR happen not to be equal in length on this circle", af: "Nee — omdat OP en OR toevallig nie gelyke lengtes op hierdie sirkel het nie" } },
       ],
       hints: [
         { en: "The angle-at-centre theorem always pairs a central angle with a circumference angle standing on the exact SAME arc. ∠POR's two rays go straight to P and to R — where do ∠P and ∠R themselves actually sit?",
-          af: "Die hoek-by-middelpunt-stelling koppel altyd 'n middelpuntshoek aan 'n omtrekhoek wat op presies DIESELFDE boog staan. ∠POR se twee strale loop reguit na P en na R — waar sit ∠P en ∠R self werklik?" },
+          af: "Die hoek-by-middelpunt-stelling koppel altyd 'n middelpuntshoek aan 'n omtrekshoek wat op presies DIESELFDE boog staan. ∠POR se twee strale loop reguit na P en na R — waar sit ∠P en ∠R self werklik?" },
         { en: "∠P and ∠R sit exactly where those two radii end — a circumference angle can never be the \"same arc\" partner of a central angle that terminates at its own vertex. Legal move, wrong pair, dead end.",
-          af: "∠P en ∠R sit presies waar daardie twee radiusse eindig — 'n omtrekhoek kan nooit die \"selfde boog\"-vennoot wees van 'n middelpuntshoek wat by sy eie hoekpunt eindig nie. Wettige skuif, verkeerde paar, dooie einde." },
+          af: "∠P en ∠R sit presies waar daardie twee radii eindig — 'n omtrekshoek kan nooit die \"selfde boog\"-vennoot wees van 'n middelpuntshoek wat by sy eie hoekpunt eindig nie. Wettige skuif, verkeerde paar, doodloopstraat." },
       ],
       reason: "construction",
       note: {
         en: "Being legal and being USEFUL are two different things. OP and OR are honest radii — but they end at P and R themselves, so ∠POR can never stand on the same arc as ∠P or ∠R. The theorem needs the central angle built from the OTHER two vertices, the ones the angle pair is actually looking at. This is the classic trap of this proof: it feels like the obvious move, and it goes nowhere.",
-        af: "Om wettig te wees en om NUTTIG te wees is twee verskillende dinge. OP en OR is eerlike radiusse — maar hulle eindig by P en R self, dus kan ∠POR nooit op dieselfde boog as ∠P of ∠R staan nie. Die stelling benodig die middelpuntshoek gebou uit die ANDER twee hoekpunte, dié waarna die hoekpaar werklik kyk. Dit is die klassieke strik van hierdie bewys: dit voel soos die voor-die-hand-liggende skuif, en dit kom nêrens uit nie.",
+        af: "Om wettig te wees en om NUTTIG te wees is twee verskillende dinge. OP en OR is eerlike radii — maar hulle eindig by P en R self, dus kan ∠POR nooit op dieselfde boog as ∠P of ∠R staan nie. Die stelling benodig die middelpuntshoek wat uit die ANDER twee hoekpunte gebou is, dié waarna die hoekpaar werklik kyk. Dit is die klassieke strik van hierdie bewys: dit voel soos die voor-die-hand-liggende skuif, en dit kom nêrens uit nie.",
       },
     },
 
@@ -263,7 +263,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Back to the correct pair: OQ and OS are drawn, and ∠P = 60° is given (green, marked). Same chain as last round, one number instead of a letter: the theorem once on O₁ (same green) doubles ∠P to 120°. Before ∠R gets a value, O₂ (orange) — the rest of the turn around O, drawn the long way round — is 360° − 120° = 240°, for free. Run the theorem AGAIN, on O₂, to reach ∠R. What is ∠R, and what does that make ∠P + ∠R?",
-        af: "Terug na die regte paar: OQ en OS is getrek, en ∠P = 60° is gegee (groen, gemerk). Dieselfde ketting as die vorige rondte, een getal in plaas van 'n letter: die stelling een keer op O₁ (dieselfde groen) verdubbel ∠P na 120°. Voordat ∠R 'n waarde kry, is O₂ (oranje) — die res van die draai om O, die lang pad om geteken — 360° − 120° = 240°, verniet. Laat die stelling weer loop, op O₂, om ∠R te kry. Wat is ∠R, en wat maak dit ∠P + ∠R?",
+        af: "Terug na die regte paar: OQ en OS is getrek, en ∠P = 60° is gegee (groen, gemerk). Dieselfde ketting as die vorige rondte, een getal in plaas van 'n letter: die stelling een keer op O₁ (dieselfde groen) verdubbel ∠P na 120°. Voordat ∠R 'n waarde kry, is O₂ (oranje) — die res van die draai om O, die lang pad om geteken — 360° − 120° = 240°, verniet. Pas die stelling weer toe, op O₂, om ∠R te kry. Wat is ∠R, en wat maak dit ∠P + ∠R?",
       },
       diagram: FIG_CORRECT,
       options: [
@@ -276,12 +276,12 @@ export const round = {
         { en: "O₁ = 2 × 60° = 120°. Two rays out of O split the whole turn into two pieces, no new letter needed: O₂ = 360° − 120° = 240° — the same move as last round, before ∠R has any value at all.",
           af: "O₁ = 2 × 60° = 120°. Twee strale uit O verdeel die hele draai in twee stukke, geen nuwe letter nodig nie: O₂ = 360° − 120° = 240° — dieselfde skuif as die vorige rondte, voordat ∠R enige waarde het." },
         { en: "Now run the theorem again, on O₂ this time: ∠R = O₂ ÷ 2 = 240° ÷ 2 = 120°. Then ∠P + ∠R = 60° + 120° = 180° — supplementary, exactly as the last round proved it always must be.",
-          af: "Laat die stelling nou weer loop, hierdie keer op O₂: ∠R = O₂ ÷ 2 = 240° ÷ 2 = 120°. Dan ∠P + ∠R = 60° + 120° = 180° — supplementêr, presies soos die vorige rondte bewys het dit altyd moet wees." },
+          af: "Pas die stelling nou weer toe, hierdie keer op O₂: ∠R = O₂ ÷ 2 = 240° ÷ 2 = 120°. Dan ∠P + ∠R = 60° + 120° = 180° — supplementêr, presies soos die vorige rondte bewys het dat dit altyd moet wees." },
       ],
       reason: "cyclicOpp",
       note: {
         en: "The exact same chain as last round, numbers instead of a second letter: O₁ = 2 × 60° = 120° (theorem once). Before ∠R has a value, O₂ = 360° − 120° = 240° (∠s round a point — no new letter needed). Theorem again, on O₂: ∠R = 240° ÷ 2 = 120°. ∠P + ∠R = 60° + 120° = 180° — the picture rotated and the numbers are new, but the result is exactly what the last round proved: opposite angles of a cyclic quad are always supplementary.",
-        af: "Presies dieselfde ketting as die vorige rondte, getalle in plaas van 'n tweede letter: O₁ = 2 × 60° = 120° (stelling een keer). Voordat ∠R 'n waarde het, is O₂ = 360° − 120° = 240° (∠e om 'n punt — geen nuwe letter nodig nie). Stelling weer, op O₂: ∠R = 240° ÷ 2 = 120°. ∠P + ∠R = 60° + 120° = 180° — die prentjie het gedraai en die getalle is nuut, maar die resultaat is presies wat die vorige rondte bewys het: teenoorstaande hoeke van 'n koordevierhoek is altyd supplementêr.",
+        af: "Presies dieselfde ketting as die vorige rondte, getalle in plaas van 'n tweede letter: O₁ = 2 × 60° = 120° (Mdpt∠ = 2 × Omtreks∠ — een keer). Voordat ∠R 'n waarde het, is O₂ = 360° − 120° = 240° (∠e om 'n punt — geen nuwe letter nodig nie). Stelling weer, op O₂: ∠R = 240° ÷ 2 = 120°. ∠P + ∠R = 60° + 120° = 180° — die prentjie het gedraai en die getalle is nuut, maar die resultaat is presies wat die vorige rondte bewys het: teenoorstaande hoeke van 'n koordevierhoek is altyd supplementêr.",
       },
     },
 
@@ -290,7 +290,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "This solution reaches the right conclusion, ∠P + ∠R = 180° — but one line has the WRONG reason written next to it. Which one?",
-        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, ∠P + ∠R = 180° — maar een reël het die VERKEERDE rede langsaan geskryf. Watter een?",
+        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, ∠P + ∠R = 180° — maar langs een reël staan die VERKEERDE rede. Watter een?",
       },
       diagram: FIG_CORRECT,
       solution: {
@@ -311,14 +311,14 @@ export const round = {
       ],
       hints: [
         { en: "Check each reason against what it actually needs. \"∠ at centre = 2 × ∠ at circumference\" only ever compares ONE central angle to ONE circumference angle on the same arc. Which line isn't doing that at all?",
-          af: "Toets elke rede teen wat dit werklik nodig het. \"Mdpt∠ = 2 × Omtreks∠\" vergelyk net ooit EEN middelpuntshoek met EEN omtrekhoek op dieselfde boog. Watter reël doen dit glad nie?" },
+          af: "Toets elke rede teen wat dit werklik nodig het. \"Mdpt∠ = 2 × Omtreks∠\" vergelyk altyd net EEN middelpuntshoek met EEN omtrekshoek op dieselfde boog. Watter reël doen dit glad nie?" },
         { en: "\"O₁ + O₂ = 360°\" never mentions a circumference angle at all — it's two rays out of O splitting a full turn in half. That reason is \"∠s round a pt\", not the doubling theorem.",
-          af: "\"O₁ + O₂ = 360°\" noem glad nie 'n omtrekhoek nie — dit is twee strale uit O wat 'n volledige draai in twee verdeel. Daardie rede is \"∠e om 'n punt\", nie die verdubbelingstelling nie." },
+          af: "\"O₁ + O₂ = 360°\" noem glad nie 'n omtrekshoek nie — dit is twee strale uit O wat 'n volledige draai in twee verdeel. Daardie rede is \"∠e om 'n punt\", nie die verdubbelingstelling nie." },
       ],
       reason: "roundPt",
       note: {
         en: "O₁ + O₂ = 360° is correct maths, but \"∠ at centre = 2 × ∠ at circumference\" is the wrong reason for it — that reason needs a circumference angle in the sentence, and this line doesn't have one. Two rays out of a point completing a full turn is a separate, more basic fact: \"∠s round a pt\".",
-        af: "O₁ + O₂ = 360° is korrekte wiskunde, maar \"Mdpt∠ = 2 × Omtreks∠\" is die verkeerde rede daarvoor — daardie rede benodig 'n omtrekhoek in die sin, en hierdie reël het nie een nie. Twee strale uit 'n punt wat 'n volledige draai voltooi, is 'n aparte, meer basiese feit: \"∠e om 'n punt\".",
+        af: "O₁ + O₂ = 360° is korrekte wiskunde, maar \"Mdpt∠ = 2 × Omtreks∠\" is die verkeerde rede daarvoor — daardie rede benodig 'n omtrekshoek in die sin, en hierdie reël het nie een nie. Twee strale uit 'n punt wat 'n volledige draai voltooi, is 'n aparte, meer basiese feit: \"∠e om 'n punt\".",
       },
     },
 
@@ -331,32 +331,32 @@ export const round = {
       },
       diagram: FIG_CLAIM,
       options: [
-        { text: { en: "Join the radii OQ and OS", af: "Verbind die radiusse OQ en OS" }, correct: true },
+        { text: { en: "Join the radii OQ and OS", af: "Verbind die radii OQ en OS" }, correct: true },
         { text: { en: "Construct a tangent to the circle at R", af: "Konstrueer 'n raaklyn aan die sirkel by R" } },
         { text: { en: "Draw a line through O parallel to PQ", af: "Teken 'n lyn deur O ewewydig aan PQ" } },
-        { text: { en: "Assume ∠QOS = 2∠P first, then use that to finish the proof", af: "Neem eers aan ∠QOS = 2∠P, gebruik dit dan om die bewys klaar te maak" } },
+        { text: { en: "Assume ∠QOS = 2∠P first, then use that to finish the proof", af: "Neem eers aan dat ∠QOS = 2∠P, gebruik dit dan om die bewys klaar te maak" } },
       ],
       hints: [
         { en: "A legal move only ever uses points that ALREADY exist — join two of them, or draw a radius from O to a point on the circle. Which one of these four does only that?",
           af: "'n Wettige skuif gebruik net punte wat REEDS bestaan — verbind twee van hulle, of teken 'n radius van O na 'n punt op die sirkel. Watter een van hierdie vier doen net dit?" },
         { en: "Joining OQ and OS uses two points you already have — the centre and two points on the circle. That's always allowed; it's just two radii. The other three all hand you something nobody has proven yet: touching the circle once, running parallel forever, or — worst of all — the exact result the proof is trying to reach.",
-          af: "Om OQ en OS te verbind, gebruik twee punte wat jy reeds het — die middelpunt en twee punte op die sirkel. Dit is altyd toegelaat; dis net twee radiusse. Die ander drie gee jou almal iets wat niemand nog bewys het nie: raak die sirkel net een keer, loop vir ewig ewewydig, of — die ergste van almal — presies die resultaat wat die bewys probeer bereik." },
+          af: "Om OQ en OS te verbind, gebruik twee punte wat jy reeds het — die middelpunt en twee punte op die sirkel. Dit is altyd toegelaat; dis net twee radii. Die ander drie gee jou almal iets wat niemand nog bewys het nie: raak die sirkel net een keer, loop vir ewig ewewydig, of — die ergste van almal — presies die resultaat wat die bewys probeer bereik." },
       ],
       reason: "construction",
       note: {
         en: "Two points that already exist can always be joined — O, Q and S give you nothing more exotic than two ordinary radii, guaranteed true lines. The other three all smuggle in something extra: that a line touches the circle only once (a tangent), that two lines never meet (parallel), or the exact result the proof is trying to reach, assumed up front. That last one is the sneakiest, because it FEELS like a shortcut. The classroom rule says it best: \"When we assume, we make an ass out of u and me.\"",
-        af: "Twee punte wat reeds bestaan kan altyd verbind word — O, Q en S gee jou niks anders as twee gewone radiusse nie, gewaarborgde ware lyne. Die ander drie smokkel almal iets ekstra in: dat 'n lyn die sirkel net een keer raak (raaklyn), dat twee lyne nooit ontmoet nie (parallel), of die presiese resultaat wat die bewys probeer bereik, vooraf aangeneem. Daardie laaste een is die slinksste, want dit VOEL soos 'n kortpad. Die klaskamerreël sê dit die beste: \"When we assume, we make an ass out of u and me.\"",
+        af: "Twee punte wat reeds bestaan kan altyd verbind word — O, Q en S gee jou niks anders as twee gewone radii nie, gewaarborgde ware lyne. Die ander drie smokkel almal iets ekstra in: dat 'n lyn die sirkel net een keer raak (raaklyn), dat twee lyne mekaar nooit ontmoet nie (parallel), of die presiese resultaat wat die bewys probeer bereik, vooraf aangeneem. Daardie laaste een is die slinksste, want dit VOEL soos 'n kortpad. Die klaskamerreël sê dit die beste: \"When we assume, we make an ass out of u and me.\"",
       },
     },
 
     /* ---------- 6 · recap — the trap named, the result unchanged ---------- */
     {
       type: "note",
-      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra het" },
+      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra is" },
       diagram: FIG_CORRECT,
       note: {
         en: "The picture rotated, the letters changed from A, B, C, D to P, Q, R, S — and the construction still did not care: join the radii to the two vertices NOT in the angle pair, run the angle-at-centre theorem twice on that one central angle, and add. Joining the OTHER two radii instead (OP and OR — a classmate's honest mistake) is perfectly legal, and perfectly useless, because it never reaches a central angle on the same arc as ∠P or ∠R.<br><br>Opposite angles of a cyclic quad are always supplementary — 180°, every time, no matter which two vertices happen to be called the angle pair.",
-        af: "Die prentjie het gedraai, die letters het verander van A, B, C, D na P, Q, R, S — en die konstruksie het steeds nie omgegee nie: verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie, laat die hoek-by-middelpunt-stelling twee keer op daardie een middelpuntshoek loop, en tel bymekaar. Om eerder die ANDER twee radiusse te verbind (OP en OR — 'n klasmaat se eerlike fout) is heeltemal wettig, en heeltemal nutteloos, want dit bereik nooit 'n middelpuntshoek op dieselfde boog as ∠P of ∠R nie.<br><br>Teenoorstaande hoeke van 'n koordevierhoek is altyd supplementêr — 180°, elke keer, ongeag watter twee hoekpunte toevallig die hoekpaar genoem word.",
+        af: "Die prentjie het gedraai, die letters het verander van A, B, C, D na P, Q, R, S — en die konstruksie het steeds nie omgegee nie: verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie, pas die hoek-by-middelpunt-stelling twee keer op daardie een middelpuntshoek toe, en tel bymekaar. Om eerder die ANDER twee radii te verbind (OP en OR — 'n klasmaat se eerlike fout) is heeltemal wettig, en heeltemal nutteloos, want dit bereik nooit 'n middelpuntshoek op dieselfde boog as ∠P of ∠R nie.<br><br>Teenoorstaande hoeke van 'n koordevierhoek is altyd supplementêr — 180°, elke keer, ongeag watter twee hoekpunte toevallig die hoekpaar genoem word.",
       },
     },
 

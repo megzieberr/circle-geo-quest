@@ -31,7 +31,7 @@ export const round = {
       af: "Om te BEWYS 'n vierhoek is 'n koordevierhoek, toets 'n OMGEKEERDE: tel die teenoorstaande hoeke op tot 180°? OF is 'n buitehoek gelyk aan die binne-teenoorstaande hoek? OF stem twee hoeke aan dieselfde kant van 'n koord ooreen?",
     },
     { en: "If the condition holds, it IS cyclic — and the reason is the CONVERSE ('opp ∠s supplementary ⇒ cyclic'), not the forward theorem. If it fails (e.g. they add to 170°), it is NOT cyclic.",
-      af: "As die voorwaarde geld, IS dit 'n koordevierhoek — en die rede is die OMGEKEERDE ('teenoorst. ∠e supplementêr ⇒ kvh'), nie die voorwaartse stelling nie. As dit faal (bv. hulle tel op tot 170°), is dit NIE 'n koordevierhoek nie.",
+      af: "As die voorwaarde geld, IS dit 'n koordevierhoek — en die rede is die OMGEKEERDE ('omgek. teenoorst. ∠e van kvh'), nie die voorwaartse stelling nie. As dit faal (bv. hulle tel op tot 170°), is dit NIE 'n koordevierhoek nie.",
     },
   ],
   questions: [

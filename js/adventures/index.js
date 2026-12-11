@@ -197,9 +197,9 @@ const ALG_TC = {
 export const ADVENTURES = [
   {
     id: "adv-centre-values", type: "values", accent: ACCENTS[3],
-    title: { en: "Centre & Segment Quest", af: "Middelpunt & Segment-soeke" },
+    title: { en: "Centre & Segment Quest", af: "Middelpunt & Segment-soektog" },
     blurb: { en: "Type each angle. The reason for each is given.", af: "Tik elke hoek. Die rede vir elkeen is gegee." },
-    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpunthoek Ô = 100°." },
+    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpuntshoek Ô = 100°." },
     diagram: D1,
     rows: [
       { name: "P̂", value: 50, reason: "centreDouble" },
@@ -221,7 +221,7 @@ export const ADVENTURES = [
   },
   {
     id: "adv-tanchord-values", type: "values", accent: ACCENTS[2],
-    title: { en: "Tangent–Chord Quest", af: "Raaklyn–Koord-soeke" },
+    title: { en: "Tangent–Chord Quest", af: "Raaklyn–Koord-soektog" },
     blurb: { en: "Type each angle. The reason for each is given.", af: "Tik elke hoek. Die rede vir elkeen is gegee." },
     given: { en: "Given: STU is a tangent at T, with ∠UTA = 49° and ∠STB = 57°.", af: "Gegee: STU is 'n raaklyn by T, met ∠UTA = 49° en ∠STB = 57°." },
     diagram: D3,
@@ -235,7 +235,7 @@ export const ADVENTURES = [
     id: "adv-centre-reasons", type: "reasons", accent: ACCENTS[1],
     title: { en: "Centre & Segment Reasons", af: "Middelpunt & Segment-redes" },
     blurb: { en: "Each statement is given — choose the right reason.", af: "Elke stelling is gegee — kies die regte rede." },
-    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpunthoek Ô = 100°." },
+    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpuntshoek Ô = 100°." },
     diagram: D1,
     bank: ["centreDouble", "sameSeg", "semiCircle", "cyclicOpp", "isosBase", "straightLine"],
     rows: [
@@ -260,7 +260,7 @@ export const ADVENTURES = [
   /* ===== NEW: more theorems with the existing two types ===== */
   {
     id: "adv-linecentre-values", type: "values", accent: ACCENTS[3], unit: "",
-    title: { en: "Line from the Centre Quest", af: "Lyn vanaf die Middelpunt-soeke" },
+    title: { en: "Line from the Centre Quest", af: "Lyn-vanaf-die-Middelpunt-soektog" },
     blurb: { en: "Type each length. The reason for each is given.", af: "Tik elke lengte. Die rede vir elkeen is gegee." },
     given: { en: "Given: O is the centre, OM ⊥ chord AB, radius OA = 10 and OM = 6.", af: "Gegee: O is die middelpunt, OM ⊥ koord AB, radius OA = 10 en OM = 6." },
     diagram: D5,
@@ -271,7 +271,7 @@ export const ADVENTURES = [
   },
   {
     id: "adv-equalchords-values", type: "values", accent: ACCENTS[2],
-    title: { en: "Equal Chords Quest", af: "Gelyke Koorde-soeke" },
+    title: { en: "Equal Chords Quest", af: "Gelyke-Koorde-soektog" },
     blurb: { en: "Type each angle. The reason for each is given.", af: "Tik elke hoek. Die rede vir elkeen is gegee." },
     given: { en: "Given: chords AB = CD, and ∠AOB = 80°.", af: "Gegee: koorde AB = CD, en ∠AOB = 80°." },
     diagram: D7,
@@ -294,7 +294,7 @@ export const ADVENTURES = [
   },
   {
     id: "adv-tanradius-values", type: "values", accent: ACCENTS[1],
-    title: { en: "Tangent ⊥ Radius Quest", af: "Raaklyn ⊥ Radius-soeke" },
+    title: { en: "Tangent ⊥ Radius Quest", af: "Raaklyn ⊥ Radius-soektog" },
     blurb: { en: "Type each angle. The reason for each is given.", af: "Tik elke hoek. Die rede vir elkeen is gegee." },
     given: { en: "Given: STU is a tangent at T, O is the centre, and the tangent–chord angle (between the tangent and chord TA) is 35°.", af: "Gegee: STU is 'n raaklyn by T, O is die middelpunt, en die raaklyn–koord-hoek (tussen die raaklyn en koord TA) is 35°." },
     diagram: D9,
@@ -322,7 +322,7 @@ export const ADVENTURES = [
     id: "adv-centre-mixed", type: "mixed", accent: ACCENTS[3],
     title: { en: "Centre & Segment Boss", af: "Middelpunt & Segment-baas" },
     blurb: { en: "Fill in BOTH the angle and its reason.", af: "Vul BEIDE die hoek en sy rede in." },
-    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpunthoek Ô = 100°." },
+    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpuntshoek Ô = 100°." },
     diagram: D1,
     bank: ["centreDouble", "sameSeg", "semiCircle", "cyclicOpp", "isosBase", "equalChords"],
     rows: [
@@ -394,7 +394,7 @@ export const ADVENTURES = [
       { s: "L̂ = 75°", r: "cyclicExt" },
     ],
     badLine: 2,
-    fix: { en: "The value 75° is right, but the reason is wrong. L̂ and N̂ are OPPOSITE angles of the cyclic quad (they add to 180°), so the reason is “opp ∠s of cyclic quad”, not “ext ∠ of cyclic quad”.", af: "Die waarde 75° is reg, maar die rede is verkeerd. L̂ en N̂ is TEENOORSTAANDE hoeke van die koordevierhoek (hulle tel op tot 180°), dus is die rede “teenoorst. ∠e van kvh”, nie “buite∠ van kvh” nie." },
+    fix: { en: "The value 75° is right, but the reason is wrong. L̂ and N̂ are OPPOSITE angles of the cyclic quad (they add to 180°), so the reason is “opp ∠s of cyclic quad”, not “ext ∠ of cyclic quad”.", af: "Die waarde 75° is reg, maar die rede is verkeerd. L̂ en N̂ is TEENOORSTAANDE hoeke van die koordevierhoek (hulle tel op tot 180°), dus is die rede “teenoorst. ∠e van kvh”, nie “buite ∠ van kvh” nie." },
   },
   {
     id: "adv-tangentpoint-spot", type: "spoterror", accent: ACCENTS[0],
@@ -408,7 +408,7 @@ export const ADVENTURES = [
       { s: "∠TQS = 64°", r: "tanChord" },
     ],
     badLine: 1,
-    fix: { en: "∠TPS is wrong. In △PTS the three angles add to 180°, so ∠TPS = 180° − 64° − 64° = 52°, not 64°.", af: "∠TPS is verkeerd. In △PTS tel die drie hoeke op tot 180°, dus ∠TPS = 180° − 64° − 64° = 52°, nie 64°." },
+    fix: { en: "∠TPS is wrong. In △PTS the three angles add to 180°, so ∠TPS = 180° − 64° − 64° = 52°, not 64°.", af: "∠TPS is verkeerd. In △PTS tel die drie hoeke op tot 180°, dus is ∠TPS = 180° − 64° − 64° = 52°, nie 64° nie." },
   },
 
   /* ===== MORE solve-for-x (algebra) ===== */
@@ -448,7 +448,7 @@ export const ADVENTURES = [
       { s: "Q̂ = 100°", r: "sameSeg" },
     ],
     badLine: 2,
-    fix: { en: "Q̂ is wrong. P̂ and Q̂ stand on the same chord AB in the same segment, so Q̂ = P̂ = 50°, not 100°.", af: "Q̂ is verkeerd. P̂ en Q̂ staan op dieselfde koord AB in dieselfde segment, dus Q̂ = P̂ = 50°, nie 100° nie." },
+    fix: { en: "Q̂ is wrong. P̂ and Q̂ stand on the same chord AB in the same segment, so Q̂ = P̂ = 50°, not 100°.", af: "Q̂ is verkeerd. P̂ en Q̂ staan op dieselfde koord AB in dieselfde segment, dus is Q̂ = P̂ = 50°, nie 100° nie." },
   },
   {
     id: "adv-spot-semicircle", type: "spoterror", accent: ACCENTS[2],
@@ -493,12 +493,12 @@ export const ADVENTURES = [
     id: "adv-say-centre", type: "sayit", accent: ACCENTS[3],
     title: { en: "Say It Like the Examiner: Centre & Segment", af: "Sê Dit Soos die Eksaminator: Middelpunt & Segment" },
     blurb: { en: "You can SEE it — now write it in exam words.", af: "Jy kan dit SIEN — skryf dit nou in eksamenwoorde." },
-    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpunthoek Ô = 100°." },
+    given: { en: "Given: the centre angle Ô = 100°.", af: "Gegee: die middelpuntshoek Ô = 100°." },
     diagram: D1,
     rows: [
       { s: "P̂ = 50°",
-        parts: [{ en: "∠ at centre", af: "middelpuntshoek" }, { en: "= 2 ×", af: "= 2 ×" }, { en: "∠ at circumference", af: "omtrekshoek" }],
-        decoys: [{ en: "= ½ ×", af: "= ½ ×" }, { en: "∠ at midpoint", af: "koordhoek" }] },
+        parts: [{ en: "∠ at centre", af: "Mdpt∠" }, { en: "= 2 ×", af: "= 2 ×" }, { en: "∠ at circumference", af: "Omtreks∠" }],
+        decoys: [{ en: "= ½ ×", af: "= ½ ×" }, { en: "∠ at midpoint", af: "Koord∠" }] },
       { s: "Q̂ = P̂",
         parts: [{ en: "∠s", af: "∠e" }, { en: "in same seg", af: "in dieselfde segment" }],
         decoys: [{ en: "on same chord", af: "op dieselfde koord" }, { en: "in opp seg", af: "in die teenoorstaande segment" }] },
@@ -521,8 +521,8 @@ export const ADVENTURES = [
         parts: [{ en: "∠s opp", af: "∠e teenoor" }, { en: "equal sides", af: "gelyke sye" }],
         decoys: [{ en: "sides opp", af: "sye teenoor" }, { en: "equal ∠s", af: "gelyke ∠e" }] },
       { s: "∠TOA = 70°",
-        parts: [{ en: "int ∠s", af: "binne-∠e" }, { en: "of Δ", af: "van Δ" }],
-        decoys: [{ en: "ext ∠", af: "buite∠" }, { en: "of cyclic quad", af: "van kvh" }] },
+        parts: [{ en: "int ∠s", af: "binne ∠e" }, { en: "of Δ", af: "Δ" }],
+        decoys: [{ en: "ext ∠", af: "buite ∠" }, { en: "of cyclic quad", af: "van kvh" }] },
     ],
   },
   {
@@ -533,14 +533,14 @@ export const ADVENTURES = [
     diagram: D8,
     rows: [
       { s: "∠DCE = 100°",
-        parts: [{ en: "ext ∠", af: "buite∠" }, { en: "of cyclic quad", af: "van kvh" }],
+        parts: [{ en: "ext ∠", af: "buite ∠" }, { en: "of cyclic quad", af: "van kvh" }],
         decoys: [{ en: "of Δ", af: "van Δ" }, { en: "opp ∠s", af: "teenoorst. ∠e" }] },
       { s: "∠BCD = 80°",
-        parts: [{ en: "∠s on", af: "∠e op" }, { en: "a str line", af: "'n reguitlyn" }],
-        decoys: [{ en: "a diameter", af: "'n middellyn" }, { en: "∠s in", af: "∠e in" }] },
+        parts: [{ en: "∠s on", af: "∠e op" }, { en: "a str line", af: "reguit lyn" }],
+        decoys: [{ en: "a diameter", af: "middellyn" }, { en: "∠s in", af: "∠e in" }] },
       { s: "Â + ∠BCD = 180°",
         parts: [{ en: "opp ∠s", af: "teenoorst. ∠e" }, { en: "of cyclic quad", af: "van kvh" }],
-        decoys: [{ en: "int ∠s", af: "binne-∠e" }, { en: "of Δ", af: "van Δ" }] },
+        decoys: [{ en: "int ∠s", af: "binne ∠e" }, { en: "of Δ", af: "van Δ" }] },
     ],
   },
 ];

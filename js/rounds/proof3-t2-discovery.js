@@ -270,7 +270,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "The construction: P has been extended straight through the centre O to a new point, Q, on the far side of the circle — OP, OA and OB are all radii, tick-marked equal (OQ is drawn too, the rest of that same diameter). Why is drawing this diameter through P the useful first move?",
-        af: "Die konstruksie: P is reguit deur die middelpunt O verleng na 'n nuwe punt, Q, aan die verste kant van die sirkel — OP, OA en OB is almal radiusse, gemerk as gelyk (OQ is ook geteken, die res van dieselfde middellyn). Hoekom is dit die nuttige eerste stap om hierdie middellyn deur P te trek?",
+        af: "Die konstruksie: P is reguit deur die middelpunt O verleng na 'n nuwe punt, Q, aan die verste kant van die sirkel — OP, OA en OB is almal radii, gemerk as gelyk (OQ is ook geteken, die res van dieselfde middellyn). Hoekom is dit die nuttige eerste stap om hierdie middellyn deur P te trek?",
       },
       diagram: FIG_CONSTRUCT_BARE,
       options: [
@@ -283,12 +283,12 @@ export const round = {
         { en: "Look at what's tick-marked equal on the diagram: OP, OA, OB — every one of them is a radius. What kind of triangle has two equal sides?",
           af: "Kyk na wat op die diagram as gelyk gemerk is: OP, OA, OB — elkeen daarvan is 'n radius. Watter soort driehoek het twee gelyke sye?" },
         { en: "OP = OA (both radii) makes triangle OPA isosceles; OP = OB makes OPB isosceles too. Two isosceles triangles, for free, just from drawing a diameter.",
-          af: "OP = OA (albei radiusse) maak driehoek OPA gelykbenig; OP = OB maak OPB ook gelykbenig. Twee gelykbenige driehoeke, verniet, net deur 'n middellyn te trek." },
+          af: "OP = OA (radii) maak driehoek OPA gelykbenig; OP = OB maak OPB ook gelykbenig. Twee gelykbenige driehoeke, verniet, net deur 'n middellyn te trek." },
       ],
       reason: "construction",
       note: {
         en: "OP, OA and OB are all radii of the same circle, so they're automatically equal — no measuring needed. That single fact makes triangle OPA isosceles (OP = OA) and triangle OPB isosceles (OP = OB). Two isosceles triangles, built for free.",
-        af: "OP, OA en OB is almal radiusse van dieselfde sirkel, dus is hulle outomaties gelyk — geen meting nodig nie. Daardie een feit maak driehoek OPA gelykbenig (OP = OA) en driehoek OPB ook gelykbenig (OP = OB). Twee gelykbenige driehoeke, verniet gebou.",
+        af: "OP, OA en OB is almal radii van dieselfde sirkel, dus is hulle outomaties gelyk — geen meting nodig nie. Daardie een feit maak driehoek OPA gelykbenig (OP = OA) en driehoek OPB ook gelykbenig (OP = OB). Twee gelykbenige driehoeke, verniet gebou.",
       },
     },
 
@@ -301,7 +301,7 @@ export const round = {
       },
       diagram: FIG_CONSTRUCT_BARE,
       options: [
-        { text: { en: "OP, OA and OB are all radii of the same circle", af: "OP, OA en OB is almal radiusse van dieselfde sirkel" }, correct: true },
+        { text: { en: "OP, OA and OB are all radii of the same circle", af: "OP, OA en OB is almal radii van dieselfde sirkel" }, correct: true },
         { text: { en: "PA = PB because they look about the same length", af: "PA = PB omdat hulle omtrent dieselfde lengte lyk" } },
         { text: { en: "∠OPA = ∠OAP because vertically opposite angles are equal", af: "∠OPA = ∠OAP omdat regoorstaande hoeke gelyk is" } },
         { text: { en: "OQ is a diameter, so OP must equal PQ", af: "OQ is 'n middellyn, dus moet OP gelyk wees aan PQ" } },
@@ -310,12 +310,12 @@ export const round = {
         { en: "Ignore how anything LOOKS on screen — a proof needs a reason that is true everywhere, not just in this one drawing. What do you know for certain about O, P, A and B, no matter where they sit on the circle?",
           af: "Ignoreer hoe enigiets op die skerm LYK — 'n bewys benodig 'n rede wat orals waar is, nie net in hierdie een tekening nie. Wat weet jy vir seker van O, P, A en B, ongeag waar hulle op die sirkel sit?" },
         { en: "O is the centre, and P, A, B are all on the circle — so OP, OA and OB are all radii, and every radius of a circle is the same length. That is the reason, not the picture.",
-          af: "O is die middelpunt, en P, A, B is almal op die sirkel — dus is OP, OA en OB almal radiusse, en elke radius van 'n sirkel is dieselfde lengte. Dit is die rede, nie die prentjie nie." },
+          af: "O is die middelpunt, en P, A, B is almal op die sirkel — dus is OP, OA en OB almal radii, en elke radius van 'n sirkel is dieselfde lengte. Dit is die rede, nie die prentjie nie." },
       ],
       reason: "radii",
       note: {
         en: "OP, OA and OB are radii of the same circle — always equal, by definition, no measuring required. That is what makes triangle OPA isosceles (OP = OA, so the angles opposite them are equal) and triangle OPB isosceles the same way.",
-        af: "OP, OA en OB is radiusse van dieselfde sirkel — altyd gelyk, per definisie, geen meting nodig nie. Dit is wat driehoek OPA gelykbenig maak (OP = OA, dus is die hoeke daarteenoor gelyk) en driehoek OPB net so.",
+        af: "OP, OA en OB is radii van dieselfde sirkel — altyd gelyk, per definisie, geen meting nodig nie. Dit is wat driehoek OPA gelykbenig maak (OP = OA, dus is die hoeke daarteenoor gelyk) en driehoek OPB net so.",
       },
     },
 
@@ -324,7 +324,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "OP = OA (both radii) — so triangle OPA is isosceles, and its base angle at P is marked x. Which OTHER angle in that triangle must also equal x?",
-        af: "OP = OA (albei radiusse) — dus is driehoek OPA gelykbenig, en sy basishoek by P is gemerk x. Watter ANDER hoek in daardie driehoek moet ook gelyk wees aan x?",
+        af: "OP = OA (radii) — dus is driehoek OPA gelykbenig, en sy basishoek by P is as x gemerk. Watter ANDER hoek in daardie driehoek moet ook gelyk wees aan x?",
       },
       diagram: FIG_ISOSCELES,
       options: [
@@ -378,7 +378,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "So O₁ = 2x and O₂ = 2y (same reasoning on triangle OPB, highlighted now) — both marked. O sits on segment PQ, between the two, so O₁ and O₂ together make up the whole angle ∠AOB. What is ∠AOB?",
-        af: "So O₁ = 2x en O₂ = 2y (dieselfde redenasie op driehoek OPB, nou uitgelig) — albei gemerk. O sit op lyn PQ, tussen die twee, dus maak O₁ en O₂ saam die hele hoek ∠AOB. Wat is ∠AOB?",
+        af: "Dus O₁ = 2x en O₂ = 2y (dieselfde redenasie op driehoek OPB, nou uitgelig) — albei gemerk. O sit op lyn PQ, tussen die twee, dus maak O₁ en O₂ saam die hele hoek ∠AOB. Wat is ∠AOB?",
       },
       diagram: FIG_COMBINE,
       options: [
@@ -389,7 +389,7 @@ export const round = {
       ],
       hints: [
         { en: "You already have O₁ and O₂ marked on the figure. What does \"together they make up the whole angle\" mean you should do with them?",
-          af: "Jy het reeds O₁ en O₂ op die figuur gemerk. Wat beteken \"saam maak hulle die hele hoek\" jy met hulle moet doen?" },
+          af: "Jy het reeds O₁ en O₂ op die figuur gemerk. \"Saam maak hulle die hele hoek\" — wat moet jy dus met hulle doen?" },
         { en: "Add them: ∠AOB = O₁ + O₂ = 2x + 2y.",
           af: "Tel hulle bymekaar: ∠AOB = O₁ + O₂ = 2x + 2y." },
       ],

@@ -154,7 +154,7 @@ const UI = {
   dynamicComplete:{ en: "Nice moving!", af: "Goed beweeg!" },
   introDone:      { en: "You've met every part!", af: "Jy ken nou elke deel!" },
   discoverUnlocked:{ en: "Nice exploring — the next round is unlocked.", af: "Goed verken — die volgende rondte is oopgesluit." },
-  dragHint:       { en: "Drag the dot to explore.", af: "Sleep die kol om te verken." },
+  dragHint:       { en: "Drag the dot to explore.", af: "Drag die kol om te verken." },
 
   // adventures (Grand Master bonus)
   adventures:      { en: "Adventures", af: "Avonture" },
@@ -277,7 +277,7 @@ const UI = {
   wkClimbHook:    { en: "One good round could do it!", af: "Een goeie rondte kan dit doen!" },
   wkRallyClimb:   { en: "climb the board before it locks!", af: "klim die telbord voor dit sluit!" },
   wkTopNow:       { en: "You're #1 this week — defend your crown! 👑", af: "Jy is #1 hierdie week — verdedig jou kroon! 👑" },
-  wkNoScoreYet:   { en: "You haven't scored this week yet — a quick Daily Challenge bumps you up.", af: "Jy het nog nie hierdie week getel nie — 'n vinnige Daaglikse Uitdaging stoot jou op." },
+  wkNoScoreYet:   { en: "You haven't scored this week yet — a quick Daily Challenge bumps you up.", af: "Jy het nog nie hierdie week punte verdien nie — 'n vinnige Daaglikse Uitdaging stoot jou op." },
   // -- Monday–Tuesday crown (last week's settled results) --
   wkCrownEyebrow: { en: "Results day", af: "Uitslagdag" },
   wkCrownTitle:   { en: "Last week's results", af: "Verlede week se uitslae" },
@@ -320,7 +320,7 @@ const UI = {
   installWhy:     { en: "Install it like a normal app — you get a home-screen icon, and you can switch on daily reminders.", af: "Installeer dit soos 'n gewone app — jy kry 'n tuisskerm-ikoon en kan daaglikse onthounotas aanskakel." },
   installIphone:  { en: "iPhone or iPad", af: "iPhone of iPad" },
   installAndroid: { en: "Android phone or tablet", af: "Android-foon of -tablet" },
-  installNotifLine:{ en: "Want daily reminders? After installing, open the app, tap 🔔 Turn on, then Allow.", af: "Wil jy daaglikse onthounotas hê? Ná installasie, maak die app oop, tik 🔔 Skakel aan, en kies Toelaat." },
+  installNotifLine:{ en: "Want daily reminders? After installing, open the app, tap 🔔 Turn on, then Allow.", af: "Wil jy daaglikse onthounotas hê? Ná installasie, maak die app oop, tap 🔔 Skakel aan, en kies Toelaat." },
   installAlready: { en: "You've already installed Circle Quest — you're all set! 🎉", af: "Jy het Circle Quest reeds geïnstalleer — alles reg! 🎉" },
   installGotIt:   { en: "Got it!", af: "Reg so!" },
 
@@ -332,13 +332,13 @@ const UI = {
   surveyChange:     { en: "Change my answer", af: "Verander my antwoord" },
   surveyThanks:     { en: "Thanks for your feedback! 💛", af: "Dankie vir jou terugvoer! 💛" },
   surveyTitle:      { en: "How was Circle Quest for you?", af: "Hoe was Circle Quest vir jou?" },
-  surveyAnon:       { en: "100% anonymous — your teacher can't see who said what, so be totally honest.", af: "100% anoniem — jou onderwyser kan nie sien wie wat gesê het nie, so wees heeltemal eerlik." },
-  surveyPickFace:   { en: "Tap the face that fits best", af: "Tik die gesig wat die beste pas" },
+  surveyAnon:       { en: "100% anonymous — your teacher can't see who said what, so be totally honest.", af: "100% anoniem — jou onderwyser kan nie sien wie wat gesê het nie, wees dus heeltemal eerlik." },
+  surveyPickFace:   { en: "Tap the face that fits best", af: "Tap die gesig wat die beste pas" },
   surveyWriteLabel: { en: "Want to tell us more? (optional)", af: "Wil jy ons meer vertel? (opsioneel)" },
   surveyPlaceholder:{ en: "Was it fun or boring? Too easy or too hard? Did you get stuck or confused? Should we keep playing games like this for the rest of the term?", af: "Was dit lekker of vervelig? Te maklik of te moeilik? Het jy vasgehaak of deurmekaar geraak? Moet ons aanhou om sulke speletjies vir die res van die kwartaal te speel?" },
   surveySubmit:     { en: "Send to teacher", af: "Stuur aan onderwyser" },
   surveySending:    { en: "Sending…", af: "Stuur…" },
-  surveyPickFirst:  { en: "Tap a face first 🙂", af: "Tik eers 'n gesig 🙂" },
+  surveyPickFirst:  { en: "Tap a face first 🙂", af: "Tap eers 'n gesig 🙂" },
   surveyFail:       { en: "Couldn't send. Check your connection and try again.", af: "Kon nie stuur nie. Kontroleer jou verbinding en probeer weer." },
   surveyDone:       { en: "Thank you! 💛", af: "Dankie! 💛" },
   surveyDoneMsg:    { en: "Your honest feedback helps your teacher make this better for you.", af: "Jou eerlike terugvoer help jou onderwyser om dit vir jou beter te maak." },
@@ -346,7 +346,7 @@ const UI = {
   surveyPopupBlurb: { en: "One last thing — tell your teacher how it felt. It's anonymous.", af: "Nog een ding — vertel jou onderwyser hoe dit gevoel het. Dit is anoniem." },
   surveyLater:      { en: "Maybe later", af: "Dalk later" },
   // the five faces (crying → heart-eyes); labels are for hover/accessibility
-  face1:            { en: "Hated it", af: "Gehaat dit" },
+  face1:            { en: "Hated it", af: "Het dit gehaat" },
   face2:            { en: "Didn't like it", af: "Nie van gehou nie" },
   face3:            { en: "It was OK", af: "Dit was OK" },
   face4:            { en: "Liked it", af: "Daarvan gehou" },
@@ -437,6 +437,9 @@ export const REASONS = {
   congTri:       { en: "≡ Δs",                af: "≡ Δe" },
   triExt:        { en: "ext ∠ of Δ",          af: "buite ∠ van Δ" },
   roundPt:       { en: "∠s round a pt",       af: "∠e om 'n punt" },
+  // added 11 Dec 2026: DBE Gr12 Exam Guidelines 2021, quadrilaterals row 1
+  // (ENG "sum of ∠s in quad", AFR list V1 "som van ∠e in vierhoek")
+  quadSum:       { en: "sum of ∠s in quad",   af: "som van ∠e in vierhoek" },
   // foundation reasons the circle theorems rest on — were missing entirely, so a
   // learner could never pick them in a reason-picker even when they were correct
   vertOpp:       { en: "vert opp ∠s =",       af: "regoorst. ∠e" },
@@ -548,7 +551,7 @@ LEGACY["tan-chord theorem (chord TS at T)"] = {
   en: "tan chord theorem (chord TS at T)",
   af: "rkl-koord stelling (koord TS by T)",
 };
-LEGACY["alt ∠s, AB ∥ SU"] = { en: "alt ∠s, AB ∥ SU", af: "verw. ∠e, AB ∥ SU" };
+LEGACY["alt ∠s, AB ∥ SU"] = { en: "alt ∠s, AB ∥ SU", af: "verw. ∠e ; AB ∥ SU" };
 
 /* --- IEB Appendix G alignment (see docs/ieb-acceptable-reasons.md) ---
    LEGACY is seeded by iterating REASONS[*].en, so renaming an English string

@@ -54,7 +54,7 @@ export const round = {
   panels: [
     { type: "explore",
       prompt: { en: "Move P (and B) — compare the two angles", af: "Skuif P (en B) — vergelyk die twee hoeke" },
-      instruction: { en: "Orange is the angle between the tangent and chord TB. Blue is ∠TPB, the angle the chord subtends from P in the alternate segment. Drag B (change the chord) and P (move in the segment). How do the two angles compare?", af: "Oranje is die hoek tussen die raaklyn en koord TB. Blou is ∠TPB, die hoek wat die koord vanaf P in die oorstaande segment onderspan. Sleep B (verander die koord) en P (beweeg in die segment). Hoe vergelyk die twee hoeke?" },
+      instruction: { en: "Orange is the angle between the tangent and chord TB. Blue is ∠TPB, the angle the chord subtends from P in the alternate segment. Drag B (change the chord) and P (move in the segment). How do the two angles compare?", af: "Oranje is die hoek tussen die raaklyn en koord TB. Blou is ∠TPB, die hoek wat die koord vanaf P in die oorstaande segment onderspan. Drag B (verander die koord) en P (beweeg in die segment). Hoe vergelyk die twee hoeke?" },
       interactive: MODEL() },
 
     { type: "blank",
@@ -66,7 +66,7 @@ export const round = {
         { en: " segment.", af: " segment." },
       ],
       hints: [
-        { en: "Drag P all over its segment, and drag B too. Compare the orange and blue angles each time.", af: "Sleep P oral in sy segment, en sleep B ook. Vergelyk die oranje en blou hoeke elke keer." },
+        { en: "Drag P all over its segment, and drag B too. Compare the orange and blue angles each time.", af: "Drag P oral in sy segment, en drag B ook. Vergelyk die oranje en blou hoeke elke keer." },
         { en: "The tangent–chord angle always equals the angle in the segment on the OTHER side — the alternate segment.", af: "Die raaklyn–koord-hoek is altyd gelyk aan die hoek in die segment aan die ANDER kant — die oorstaande segment." },
       ],
       reason: "tanChord",

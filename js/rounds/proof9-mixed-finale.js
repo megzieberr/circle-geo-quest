@@ -55,7 +55,7 @@ const TOOL_T1 = {
      right angle) genuinely runs on SSS — pr2's own recap sentence is
      "let RHS or SSS carry the rest", and panel 3 below IS that variant. */
   en: "Join the two radii to the chord's endpoints; prove the triangles congruent (RHS or SSS).",
-  af: "Verbind die twee radiusse na die koord se eindpunte; bewys die driehoeke kongruent (RSS of SSS).",
+  af: "Verbind die twee radii met die koord se eindpunte; bewys dat die driehoeke kongruent is (RSS of SSS).",
 };
 const TOOL_T2 = {
   en: "Draw the diameter through the circumference point; two isosceles triangles, doubled by the exterior angle theorem.",
@@ -63,7 +63,7 @@ const TOOL_T2 = {
 };
 const TOOL_T3 = {
   en: "Join the radii to the two vertices NOT in the angle pair; run the angle-at-centre theorem twice and add.",
-  af: "Verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie; laat die hoek-by-middelpunt-stelling twee keer loop en optel.",
+  af: "Verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie; pas die hoek-by-middelpunt-stelling twee keer toe en tel op.",
 };
 const TOOL_T4 = {
   en: "Draw the diameter from the point of tangency; chase two free right angles through a triangle.",
@@ -186,20 +186,20 @@ const FIG_TAN_CHORD = {
 
 export const round = {
   id: "pr9", n: 0, accent: AC, kind: "proof", group: "g7",
-  title: { en: "Mixed finale: pick your tool", af: "Gemengde eindronde: kies jou werktuig" },
+  title: { en: "Mixed finale: pick your tool", af: "Gemengde eindrondte: kies jou werktuig" },
   blurb: {
     en: "Claim, then tool — all four theorems shuffled, plus a lightning round on legal moves.",
-    af: "Bewering, dan werktuig — al vier stellings deurmekaar, plus 'n weerligronde oor wettige skuiwe.",
+    af: "Bewering, dan werktuig — al vier stellings deurmekaar, plus 'n weerligrondte oor wettige skuiwe.",
   },
   panels: [
 
     /* ---------- 1 · welcome ---------- */
     {
       type: "note",
-      prompt: { en: "The mixed finale", af: "Die gemengde eindronde" },
+      prompt: { en: "The mixed finale", af: "Die gemengde eindrondte" },
       note: {
         en: "Four theorems, four constructions — and now the real test: given a bare claim, with no round telling you which theorem it belongs to, can you tell which tool actually proves it? Read each claim, then tap the ONE construction-and-engine pair that does the job. The wrong options are always someone else's tool, borrowed and hoping you won't notice.<br><br>Then a short lightning round on what counts as a legal move. No new maths from here — just the reflex: claim, then tool.",
-        af: "Vier stellings, vier konstruksies — en nou die regte toets: gegee 'n kaal bewering, met geen rondte wat vir jou sê aan watter stelling dit behoort nie, kan jy uitwerk watter werktuig dit werklik bewys? Lees elke bewering, tik dan die EEN konstruksie-en-werktuig-paar wat die werk doen. Die verkeerde opsies is altyd iemand anders se werktuig, geleen en hopend jy sal nie agterkom nie.<br><br>Daarna 'n kort weerligronde oor wat as 'n wettige skuif tel. Niks nuwe wiskunde van hier af nie — net die refleks: bewering, dan werktuig.",
+        af: "Vier stellings, vier konstruksies — en nou die regte toets: gegee 'n kaal bewering, met geen rondte wat vir jou sê aan watter stelling dit behoort nie, kan jy uitwerk watter werktuig dit werklik bewys? Lees elke bewering, tap dan die EEN konstruksie-en-werktuig-paar wat die werk doen. Die verkeerde opsies is altyd iemand anders se werktuig, geleen in die hoop dat jy dit nie sal agterkom nie.<br><br>Daarna 'n kort weerligrondte oor wat as 'n wettige skuif tel. Geen nuwe wiskunde van hier af nie — net die refleks: bewering, dan werktuig.",
       },
     },
 
@@ -216,12 +216,12 @@ export const round = {
         { en: "This claim is about a line from the centre meeting a chord — no tangent, no cyclic quad, no second circumference point. Which tool builds two triangles straight from the two ends of the chord?",
           af: "Hierdie bewering gaan oor 'n lyn vanaf die middelpunt wat 'n koord ontmoet — geen raaklyn, geen koordevierhoek, geen tweede omtrekpunt nie. Watter werktuig bou twee driehoeke reguit uit die koord se twee eindpunte?" },
         { en: "Join the two radii to the chord's endpoints, then prove the triangles congruent — that's the one that never mentions a second circumference point, a cyclic quad, or a tangent.",
-          af: "Verbind die twee radiusse na die koord se eindpunte, bewys dan die driehoeke kongruent — dit is die een wat nooit 'n tweede omtrekpunt, 'n koordevierhoek of 'n raaklyn noem nie." },
+          af: "Verbind die twee radii met die koord se eindpunte, bewys dan dat die driehoeke kongruent is — dit is die een wat nooit 'n tweede omtrekpunt, 'n koordevierhoek of 'n raaklyn noem nie." },
       ],
       reason: "construction",
       note: {
         en: "Join the two radii to the chord's endpoints, then prove the triangles congruent is the tell whenever the whole claim lives on ONE chord and the centre, with no other point on the circle involved at all.",
-        af: "Verbind die twee radiusse na die koord se eindpunte, bewys dan die driehoeke kongruent is die teken wanneer die hele bewering net op EEN koord en die middelpunt leef, met geen ander punt op die sirkel betrokke nie.",
+        af: "Om die twee radii met die koord se eindpunte te verbind en dan te bewys dat die driehoeke kongruent is, is die teken wanneer die hele bewering net op EEN koord en die middelpunt leef, met geen ander punt op die sirkel betrokke nie.",
       },
     },
 
@@ -238,12 +238,12 @@ export const round = {
         { en: "Same ingredients as the last claim — a line from the centre, one chord, nothing else — just said the other way round: this time the midpoint is the starting fact and the right angle is what's being chased.",
           af: "Dieselfde bestanddele as die vorige bewering — 'n lyn vanaf die middelpunt, een koord, niks anders nie — net andersom gesê: hierdie keer is die middelpunt die beginfeit en die regte hoek is wat gejaag word." },
         { en: "It doesn't matter which direction the claim runs — given the right angle, prove the bisecting, or given the bisecting, prove the right angle — the construction is identical: join the two radii to the chord's endpoints.",
-          af: "Dit maak nie saak in watter rigting die bewering loop nie — gegee die regte hoek, bewys die halvering, of gegee die halvering, bewys die regte hoek — die konstruksie is identies: verbind die twee radiusse na die koord se eindpunte." },
+          af: "Dit maak nie saak in watter rigting die bewering loop nie — gegee die regte hoek, bewys die halvering, of gegee die halvering, bewys die regte hoek — die konstruksie is identies: verbind die twee radii met die koord se eindpunte." },
       ],
       reason: "construction",
       note: {
         en: "Same tool as the last claim, said backwards — the construction never cared which fact was given and which was being proven. Join the two radii to the chord's endpoints, either way round.",
-        af: "Dieselfde werktuig as die vorige bewering, net agterstevoor gesê — die konstruksie het nooit omgegee watter feit gegee was en watter bewys moes word nie. Verbind die twee radiusse na die koord se eindpunte, in albei rigtings.",
+        af: "Dieselfde werktuig as die vorige bewering, net agterstevoor gesê — die konstruksie het nooit omgegee watter feit gegee was en watter bewys moes word nie. Verbind die twee radii met die koord se eindpunte, in albei rigtings.",
       },
     },
 
@@ -258,14 +258,14 @@ export const round = {
       options: toolOptions("T2"),
       hints: [
         { en: "\"Same segment\" doesn't name a new tool — it's a claim about two circumference angles on one chord, and you already met the construction that PROVES that fact, not just states it.",
-          af: "\"Dieselfde segment\" noem nie 'n nuwe werktuig nie — dit is 'n bewering oor twee omtrekhoeke op een koord, en jy het reeds die konstruksie ontmoet wat daardie feit BEWYS, nie net dit stel nie." },
+          af: "\"∠e in dieselfde segment\" noem nie 'n nuwe werktuig nie — dit is 'n bewering oor twee omtrekshoeke op een koord, en jy het reeds die konstruksie ontmoet wat daardie feit BEWYS, en dit nie net stel nie." },
         { en: "Draw the diameter through one of the circumference points, double its base angle with the exterior angle theorem — run the same argument again through the OTHER point, and both proofs land on half of the exact same central angle, which is why they're equal.",
           af: "Trek die middellyn deur een van die omtrekpunte, verdubbel sy basishoek met die buitehoekstelling — voer dieselfde argument weer uit deur die ANDER punt, en albei bewyse beland op die helfte van presies dieselfde middelpuntshoek, en dis hoekom hulle gelyk is." },
       ],
       reason: "sameSeg",
       note: {
         en: "\"Angles in the same segment are equal\" was never its own separate tool — it's the angle-at-centre construction, run once through each point, both landing on half of the same central angle. Draw the diameter through the circumference point is still the tell.",
-        af: "\"Hoeke in dieselfde segment is gelyk\" was nooit sy eie aparte werktuig nie — dit is die hoek-by-middelpunt-konstruksie, een keer deur elke punt uitgevoer, en albei beland op die helfte van dieselfde middelpuntshoek. Trek die middellyn deur die omtrekpunt is steeds die teken.",
+        af: "\"∠e in dieselfde segment\" was nooit sy eie aparte werktuig nie — dit is die hoek-by-middelpunt-konstruksie, een keer deur elke punt uitgevoer, en albei beland op die helfte van dieselfde middelpuntshoek. Om die middellyn deur die omtrekpunt te trek, is steeds die teken.",
       },
     },
 
@@ -274,20 +274,20 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Speed match: prove that the reflex angle at the centre is double the angle at the circumference standing on the same arc. Which construction and engine actually proves it?",
-        af: "Spoed-passing: bewys dat die inspringende hoek by die middelpunt dubbel die hoek by die omtrek is wat op dieselfde boog staan. Watter konstruksie en werktuig bewys dit werklik?",
+        af: "Spoed-passing: bewys dat die inspringende hoek by die middelpunt twee keer die hoek by die omtrek is wat op dieselfde boog staan. Watter konstruksie en werktuig bewys dit werklik?",
       },
       diagram: FIG_REFLEX,
       options: toolOptions("T2"),
       hints: [
         { en: "Reflex just means the angle going the long way round — the construction that produces it is still the one built from a diameter through the circumference point.",
-          af: "Inspringend beteken net die hoek wat die lang pad om gaan — die konstruksie wat dit lewer, is steeds die een gebou uit 'n middellyn deur die omtrekpunt." },
+          af: "Inspringend beteken net die hoek wat die lang pad om gaan — die konstruksie wat dit lewer, is steeds die een wat uit 'n middellyn deur die omtrekpunt gebou word." },
         { en: "Draw the diameter through the circumference point, double each base angle with the exterior angle theorem, and add — exactly the same steps, just landing on the far angle at the centre instead of the near one.",
-          af: "Trek die middellyn deur die omtrekpunt, verdubbel elke basishoek met die buitehoekstelling, en tel bymekaar — presies dieselfde stappe, net wat op die ver hoek by die middelpunt beland in plaas van die naby een." },
+          af: "Trek die middellyn deur die omtrekpunt, verdubbel elke basishoek met die buitehoekstelling, en tel bymekaar — presies dieselfde stappe, net dat jy op die ver hoek by die middelpunt beland in plaas van op die nabye een." },
       ],
       reason: "centreDouble",
       note: {
         en: "Reflex or not, it's still the same construction — draw the diameter through the circumference point, double the base angles, add. Which angle at the centre the sum lands on depends on the picture, never on a different tool.",
-        af: "Inspringend of nie, dit is steeds dieselfde konstruksie — trek die middellyn deur die omtrekpunt, verdubbel die basishoeke, tel bymekaar. Watter hoek by die middelpunt die som uitteken, hang van die prentjie af, nooit van 'n ander werktuig nie.",
+        af: "Inspringend of nie, dit is steeds dieselfde konstruksie — trek die middellyn deur die omtrekpunt, verdubbel die basishoeke, tel bymekaar. Op watter hoek by die middelpunt die som uitkom, hang van die prentjie af, nooit van 'n ander werktuig nie.",
       },
     },
 
@@ -304,12 +304,12 @@ export const round = {
         { en: "This claim is about a cyclic quadrilateral's OPPOSITE angles — not a single angle at the centre versus one at the circumference. Which tool needed TWO applications of a theorem, on the SAME central angle, to reach two angles at once?",
           af: "Hierdie bewering gaan oor 'n koordevierhoek se TEENOORSTAANDE hoeke — nie net een hoek by die middelpunt teenoor een by die omtrek nie. Watter werktuig het TWEE toepassings van 'n stelling op DIESELFDE middelpuntshoek nodig gehad, om twee hoeke gelyktydig te bereik?" },
         { en: "Join the radii to the two vertices NOT in the angle pair, then run the angle-at-centre theorem twice on that one central angle and add — the cyclic-quad tool, not the plain angle-at-centre one.",
-          af: "Verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie, laat die hoek-by-middelpunt-stelling dan twee keer op daardie een middelpuntshoek loop en optel — die koordevierhoek-werktuig, nie die gewone hoek-by-middelpunt een nie." },
+          af: "Verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie, pas die hoek-by-middelpunt-stelling dan twee keer op daardie een middelpuntshoek toe en tel op —die koordevierhoek-werktuig, nie die gewone hoek-by-middelpunt een nie." },
       ],
       reason: "cyclicOpp",
       note: {
         en: "Join the radii to the two vertices NOT in the angle pair — that's the tell. It builds ONE central angle that both opposite angles stand on from either side, and the angle-at-centre theorem, run twice on that one angle, hands you the 180°.",
-        af: "Verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie — dit is die teken. Dit bou EEN middelpuntshoek waarop beide teenoorstaande hoeke van weerskante af staan, en die hoek-by-middelpunt-stelling, twee keer op daardie een hoek uitgevoer, gee jou die 180°.",
+        af: "Verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie — dit is die teken. Dit bou EEN middelpuntshoek waarop beide teenoorstaande hoeke van weerskante af staan, en die hoek-by-middelpunt-stelling, twee keer op daardie een hoek toegepas, gee jou die 180°.",
       },
     },
 
@@ -326,12 +326,12 @@ export const round = {
         { en: "This claim pairs a tangent with a chord, not a chord with the centre. Which tool starts by drawing a diameter from the point where the TANGENT touches?",
           af: "Hierdie bewering koppel 'n raaklyn aan 'n koord, nie 'n koord aan die middelpunt nie. Watter werktuig begin deur 'n middellyn te trek vanaf die punt waar die RAAKLYN raak?" },
         { en: "Draw the diameter from the point of tangency — it hands you two free right angles (tan ⊥ diameter, and the angle in a semicircle), and a triangle's angle sum does the rest.",
-          af: "Trek die middellyn vanaf die raakpunt — dit gee jou twee verniet-regte-hoeke (raaklyn ⊥ middellyn, en die hoek in 'n halfsirkel), en 'n driehoek se hoeksom doen die res." },
+          af: "Trek die middellyn vanaf die raakpunt — dit gee jou twee verniet-regte-hoeke (raaklyn ⊥ middellyn, en ∠e in semi ⊙), en 'n driehoek se hoeksom doen die res." },
       ],
       reason: "tanChord",
       note: {
         en: "Draw the diameter from the point of tangency is the tell whenever a tangent and a chord meet — it's the only tool of the four that ever mentions a tangent at all.",
-        af: "Trek die middellyn vanaf die raakpunt is die teken wanneer 'n raaklyn en 'n koord ontmoet — dit is die enigste een van die vier werktuie wat ooit 'n raaklyn noem.",
+        af: "Om die middellyn vanaf die raakpunt te trek, is die teken wanneer 'n raaklyn en 'n koord mekaar ontmoet — dit is die enigste een van die vier werktuie wat ooit 'n raaklyn noem.",
       },
     },
 
@@ -340,7 +340,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Lightning round: a classmate, partway through a proof, says: \"I'm going to construct a tangent to the circle at point P.\" Legal move?",
-        af: "Weerligronde: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan 'n raaklyn aan die sirkel by punt P konstrueer.\" Wettige skuif?",
+        af: "Weerligrondte: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan 'n raaklyn aan die sirkel by punt P konstrueer.\" Wettige skuif?",
       },
       options: [
         { text: { en: "Legal", af: "Wettig" } },
@@ -364,7 +364,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Lightning round: a classmate, partway through a proof, says: \"I'm going to extend this radius straight through the centre, to where it meets the circle again on the far side.\" Legal move?",
-        af: "Weerligronde: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan hierdie radius reguit deur die middelpunt verleng, na waar dit weer die sirkel aan die verste kant ontmoet.\" Wettige skuif?",
+        af: "Weerligrondte: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan hierdie radius reguit deur die middelpunt verleng, na waar dit weer die sirkel aan die verste kant ontmoet.\" Wettige skuif?",
       },
       options: [
         { text: { en: "Legal", af: "Wettig" }, correct: true },
@@ -372,7 +372,7 @@ export const round = {
       ],
       hints: [
         { en: "The centre and the point the radius already touches on the circle both already exist. Does the line stop being certain just because it keeps going past the centre?",
-          af: "Die middelpunt en die punt wat die radius reeds op die sirkel raak, bestaan albei reeds. Hou die lyn op om seker te wees net omdat dit verby die middelpunt aanhou?" },
+          af: "Die middelpunt en die punt wat die radius reeds op die sirkel raak, bestaan albei reeds. Is die lyn nie meer seker nie net omdat dit verby die middelpunt aangaan?" },
         { en: "No — a straight line through two points you already have (the centre and the far meeting point on the circle) is still just a diameter, no different from an ordinary radius.",
           af: "Nee — 'n reguit lyn deur twee punte wat jy reeds het (die middelpunt en die verste ontmoetingspunt op die sirkel) is steeds net 'n middellyn, nie anders as 'n gewone radius nie." },
       ],
@@ -388,7 +388,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Lightning round: a classmate, partway through a proof, says: \"I'm going to draw a new line through the centre O, parallel to chord AB, so I can use alternate angles.\" Legal move?",
-        af: "Weerligronde: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan 'n nuwe lyn deur die middelpunt O teken, ewewydig aan koord AB, sodat ek verwisselende hoeke kan gebruik.\" Wettige skuif?",
+        af: "Weerligrondte: 'n klasmaat, halfpad deur 'n bewys, sê: \"Ek gaan 'n nuwe lyn deur die middelpunt O teken, ewewydig aan koord AB, sodat ek verwisselende hoeke kan gebruik.\" Wettige skuif?",
       },
       options: [
         { text: { en: "Legal", af: "Wettig" } },
@@ -413,7 +413,7 @@ export const round = {
       prompt: { en: "Four theorems, four constructions, one reflex", af: "Vier stellings, vier konstruksies, een refleks" },
       note: {
         en: "Four claims, four tools, and the same reflex every time:<br><br><b>A line from the centre and a chord</b> — join the two radii to the chord's endpoints, then prove the triangles congruent.<br><b>An angle at the centre and one at the circumference</b> — draw the diameter through the circumference point, then let the exterior angles add up (the same move that proves two angles in the same segment are equal, run twice).<br><b>A cyclic quadrilateral's opposite angles</b> — join the radii to the two vertices NOT in the angle pair, then let the angle-at-centre theorem run twice and add.<br><b>A tangent and a chord</b> — draw the diameter from the point of tangency, then chase two free right angles through a triangle.<br><br>Every proof this chapter has built comes down to the same habit: read the claim, name the construction, reach for the engine that actually does the work. That's the whole reflex — claim, then tool.",
-        af: "Vier bewerings, vier werktuie, en dieselfde refleks elke keer:<br><br><b>'n Lyn vanaf die middelpunt en 'n koord</b> — verbind die twee radiusse na die koord se eindpunte, bewys dan die driehoeke kongruent.<br><b>'n Hoek by die middelpunt en een by die omtrek</b> — trek die middellyn deur die omtrekpunt, laat die buitehoeke dan optel (dieselfde stap wat bewys twee hoeke in dieselfde segment gelyk is, twee keer uitgevoer).<br><b>'n Koordevierhoek se teenoorstaande hoeke</b> — verbind die radiusse na die twee hoekpunte wat NIE in die hoekpaar is nie, laat die hoek-by-middelpunt-stelling dan twee keer loop en optel.<br><b>'n Raaklyn en 'n koord</b> — trek die middellyn vanaf die raakpunt, jaag dan twee verniet-regte-hoeke deur 'n driehoek.<br><br>Elke bewys wat hierdie hoofstuk gebou het, kom neer op dieselfde gewoonte: lees die bewering, benoem die konstruksie, gryp na die werktuig wat werklik die werk doen. Dit is die hele refleks — bewering, dan werktuig.",
+        af: "Vier bewerings, vier werktuie, en dieselfde refleks elke keer:<br><br><b>'n Lyn vanaf die middelpunt en 'n koord</b> — verbind die twee radii met die koord se eindpunte, bewys dan dat die driehoeke kongruent is.<br><b>'n Hoek by die middelpunt en een by die omtrek</b> — trek die middellyn deur die omtrekpunt, laat die buitehoeke dan optel (dieselfde stap wat bewys dat twee hoeke in dieselfde segment gelyk is, twee keer uitgevoer).<br><b>'n Koordevierhoek se teenoorstaande hoeke</b> — verbind die radii met die twee hoekpunte wat NIE in die hoekpaar is nie, pas die hoek-by-middelpunt-stelling dan twee keer toe en tel op.<br><b>'n Raaklyn en 'n koord</b> — trek die middellyn vanaf die raakpunt, jaag dan twee verniet-regte-hoeke deur 'n driehoek.<br><br>Elke bewys wat hierdie hoofstuk gebou het, kom neer op dieselfde gewoonte: lees die bewering, benoem die konstruksie, gryp na die werktuig wat werklik die werk doen. Dit is die hele refleks — bewering, dan werktuig.",
       },
     },
 

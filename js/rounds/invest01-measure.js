@@ -241,7 +241,7 @@ export const round = {
   title: { en: "Measure & Notice", af: "Meet & Merk Op" },
   blurb: {
     en: "Investigation. Drag it, measure it, write the pattern down — then find out what measuring can never do.",
-    af: "Ondersoek. Sleep dit, meet dit, skryf die patroon neer — en vind dan uit wat meting nooit kan doen nie.",
+    af: "Ondersoek. Drag dit, meet dit, skryf die patroon neer — en vind dan uit wat meting nooit kan doen nie.",
   },
   panels: [
 
@@ -269,7 +269,7 @@ export const round = {
       prompt: { en: "Two angles on one chord", af: "Twee hoeke op een koord" },
       instruction: {
         en: "∠AOB (orange) sits at the centre; ∠APB (blue) sits on the circle. Both stand on chord AB. Drag A, B and P — every time you let go, that position goes into your table. Collect at least three different positions, which is how an investigation actually starts.",
-        af: "∠AOB (oranje) sit by die middelpunt; ∠APB (blou) sit op die sirkel. Albei staan op koord AB. Sleep A, B en P — elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies, want so begin 'n ondersoek werklik.",
+        af: "∠AOB (oranje) sit by die middelpunt; ∠APB (blou) sit op die sirkel. Albei staan op koord AB. Drag A, B en P — elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies, want so begin 'n ondersoek werklik.",
       },
       interactive: MODEL(),
       // NO derived column here: "2 × ∠APB" would hand over the next panel.
@@ -354,9 +354,9 @@ export const round = {
       ],
       hints: [
         { en: "Count the positions in your table. Now count how many positions A, B and P could be dragged to altogether.",
-          af: "Tel die posisies in jou tabel. Tel nou hoeveel posisies A, B en P altesaam na gesleep kan word." },
+          af: "Tel die posisies in jou tabel. Tel nou na hoeveel posisies jy A, B en P altesaam kan drag." },
         { en: "There is no end to them, so you can never measure them all — and the sentence you wrote says ALWAYS, which is a claim about every single one of them. The answer is no.",
-          af: "Daar is geen einde aan hulle nie, so jy kan hulle nooit almal meet nie — en die sin wat jy geskryf het, sê ALTYD, wat 'n bewering oor elke enkele een van hulle is. Die antwoord is nee." },
+          af: "Daar is geen einde aan hulle nie, dus kan jy hulle nooit almal meet nie — en die sin wat jy geskryf het, sê ALTYD, wat 'n bewering oor elke enkele een van hulle is. Die antwoord is nee." },
       ],
       /* The middle paragraph is scaffolding for the typed panel that follows
          (her call, 2026-07-30: "add one more paragraph about how this is a
@@ -398,7 +398,7 @@ export const round = {
         { en: "give ONE reason why measuring has not proved it — one good reason is enough",
           af: "EEN rede gee waarom meting dit nie bewys het nie — een goeie rede is genoeg" },
         { en: "there is more than one good reason here, so pick the one you believe and say it properly — you are not hunting for one magic sentence",
-          af: "daar is meer as een goeie rede hier, so kies die een wat jy glo en sê dit behoorlik — jy soek nie na een towersin nie" },
+          af: "daar is meer as een goeie rede hier, kies dus die een wat jy glo en sê dit behoorlik — jy soek nie na een towersin nie" },
         { en: "say what your measuring could NOT reach, not just what it showed",
           af: "sê wat jou meting NIE kon bereik nie, nie net wat dit gewys het nie" },
         { en: "you have already answered yes or no, so you do not have to repeat it",
@@ -425,7 +425,7 @@ export const round = {
       ],
       memoDisplay: {
         en: "Because measuring only ever checks the positions you actually measured, and A, B and P can be dragged to endlessly many others — so the table supports the conjecture without proving it. (A second reason on its own is also enough: the readings are rounded to whole degrees, so even the measured rows are only double as far as the screen could show.) Only a proof covers every position at once, and that is the next thing to go looking for.",
-        af: "Omdat meting net ooit die posisies nagaan wat jy werklik gemeet het, en A, B en P na oneindig baie ander gesleep kan word — dus ondersteun die tabel die vermoede sonder om dit te bewys. ('n Tweede rede op sy eie is ook genoeg: die lesings word tot heelgetal-grade afgerond, dus is selfs die gemete rye net dubbel sover die skerm kon wys.) Net 'n bewys dek elke posisie in een slag, en dit is die volgende ding om te gaan soek.",
+        af: "Omdat meting altyd net die posisies nagaan wat jy werklik gemeet het, en jy A, B en P na oneindig baie ander posisies kan drag — dus ondersteun die tabel die vermoede sonder om dit te bewys. ('n Tweede rede op sy eie is ook genoeg: die lesings word tot heelgetal-grade afgerond, dus is selfs die gemete rye net dubbel sover die skerm kon wys.) Net 'n bewys dek elke posisie in een slag, en dit is die volgende ding om te gaan soek.",
       },
       reason: "centreDouble",
       note: {
@@ -450,7 +450,7 @@ export const round = {
       prompt: { en: "A different theorem, measured the same way", af: "'n Ander stelling, op dieselfde manier gemeet" },
       instruction: {
         en: "From the point A outside the circle, two tangents touch it at F and C. Drag A — pull it in close to the circle, push it far away, swing it round the other side. Every time you let go, that position goes into your table. Collect at least three different positions.",
-        af: "Vanaf die punt A buite die sirkel raak twee raaklyne dit by F en C. Sleep A — trek dit naby aan die sirkel, stoot dit ver weg, swaai dit om na die ander kant. Elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies.",
+        af: "Vanaf die punt A buite die sirkel raak twee raaklyne dit by F en C. Drag A — trek dit naby aan die sirkel, stoot dit ver weg, swaai dit om na die ander kant. Elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies.",
       },
       interactive: TANGENT_MODEL(),
       record: { ...TAN_SHOW, min: 3, max: 6 },
@@ -467,7 +467,7 @@ export const round = {
       showRecord: TAN_SHOW,
       prompt: {
         en: "Look down your tangent table. What do your own readings actually say?",
-        af: "Kyk af met jou raaklyn-tabel. Wat sê jou eie lesings eintlik?",
+        af: "Kyk van bo na onder deur jou raaklyn-tabel. Wat sê jou eie lesings eintlik?",
       },
       options: [
         { text: { en: "AF and AC are equal to each other, at every position of A I tried.",
@@ -483,12 +483,12 @@ export const round = {
         { en: "Read each row across before you read the table down. What are you comparing inside a single row, and what are you comparing between one row and the next?",
           af: "Lees elke ry oor voordat jy die tabel af lees. Wat vergelyk jy binne 'n enkele ry, en wat vergelyk jy tussen een ry en die volgende?" },
         { en: "Across a row, your two numbers match. Down the table they do not — the pair gets bigger as you drag A further out, and smaller as you pull it in. So the two tangents match EACH OTHER at any one position; they are not stuck at one fixed size. The answer you pick has to say the first thing without claiming the second.",
-          af: "Oor 'n ry pas jou twee getalle. Af met die tabel pas hulle nie — die paar word groter soos jy A verder uitsleep, en kleiner soos jy dit intrek. Die twee raaklyne pas dus BY MEKAAR by enige een posisie; hulle sit nie op een vaste grootte vas nie. Die antwoord wat jy kies moet die eerste ding sê sonder om die tweede te beweer." },
+          af: "Oor 'n ry pas jou twee getalle. Van bo na onder in die tabel pas hulle nie — die paar word groter soos jy A verder na buite drag, en kleiner soos jy dit intrek. Die twee raaklyne pas dus BY MEKAAR by enige een posisie; hulle sit nie op een vaste grootte vas nie. Die antwoord wat jy kies moet die eerste ding sê sonder om die tweede te beweer." },
       ],
       reason: "tansCommonPt",
       note: {
         en: "Equal to each other is not the same as staying the same size, and that is the confusion this table exists to clear up. Both numbers grew when you dragged A away and shrank when you pulled it in — they simply did it together, keeping pace with each other the whole way.<br><br>And notice what has NOT happened here. You measured a handful of positions and the pattern held at every one — which is precisely as far as measuring ever gets you. A is free to sit anywhere outside that circle, and there is no end to the places it could go.",
-        af: "Gelyk aan mekaar is nie dieselfde as om dieselfde grootte te bly nie, en dit is die verwarring wat hierdie tabel bestaan om op te klaar. Albei getalle het gegroei toe jy A weggesleep het en gekrimp toe jy dit ingetrek het — hulle het dit net saam gedoen, en die hele pad by mekaar gehou.<br><br>En let op wat NIE hier gebeur het nie. Jy het 'n handvol posisies gemeet en die patroon het by elkeen gehou — wat presies is so ver as wat meting jou ooit bring. A kan enige plek buite daardie sirkel sit, en daar is geen einde aan die plekke waarheen dit kan gaan nie.",
+        af: "Gelyk aan mekaar is nie dieselfde as om dieselfde grootte te bly nie, en dit is die verwarring wat hierdie tabel bestaan om op te klaar. Albei getalle het gegroei wanneer jy A weg drag, en gekrimp wanneer jy dit intrek — hulle het dit net saam gedoen, en die hele pad by mekaar gehou.<br><br>En let op wat NIE hier gebeur het nie. Jy het 'n handvol posisies gemeet en die patroon het by elkeen gehou — wat presies so ver is as wat meting jou ooit bring. A kan enige plek buite daardie sirkel sit, en daar is geen einde aan die plekke waarheen dit kan gaan nie.",
       },
     },
 
@@ -504,7 +504,7 @@ export const round = {
       prompt: { en: "A third theorem, measured the same way", af: "'n Derde stelling, op dieselfde manier gemeet" },
       instruction: {
         en: "Chord AB (orange) is fixed. Drag C to grow or shrink chord CD (blue) — and watch the two angles at the centre. Every time you let go, that position goes into your table. Collect at least three different positions.",
-        af: "Koord AB (oranje) is vas. Sleep C om koord CD (blou) te vergroot of verklein — en let op die twee hoeke by die middelpunt. Elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies.",
+        af: "Koord AB (oranje) is vas. Drag C om koord CD (blou) te vergroot of verklein — en let op die twee hoeke by die middelpunt. Elke keer as jy los, gaan daardie posisie in jou tabel in. Versamel ten minste drie verskillende posisies.",
       },
       interactive: EQCHORD_MODEL(),
       record: { ...EQ_SHOW, min: 3, max: 6 },
@@ -518,7 +518,7 @@ export const round = {
       showRecord: EQ_SHOW,
       prompt: {
         en: "Look down your table. When are the two central angles equal?",
-        af: "Kyk af met jou tabel. Wanneer is die twee middelpuntshoeke gelyk?",
+        af: "Kyk van bo na onder deur jou tabel. Wanneer is die twee middelpuntshoeke gelyk?",
       },
       options: [
         { text: { en: "Only when chord CD is the same length as chord AB.",
@@ -541,8 +541,8 @@ export const round = {
       ],
       reason: "equalChords",
       note: {
-        en: "You already met this rule in the discovery round: equal chords subtend equal angles at the centre. Your table just proved it again from a fixed AB — as CD grows away from AB's length, ∠COD pulls away from ∠AOB, and only closes back up when the chords match.",
-        af: "Jy het hierdie reël reeds in die ontdekkingsronde teëgekom: gelyke koorde onderspan gelyke hoeke by die middelpunt. Jou tabel het dit nou net weer bewys vanaf 'n vaste AB — soos CD van AB se lengte af wegbeweeg, trek ∠COD weg van ∠AOB, en sluit eers weer toe wanneer die koorde ooreenstem.",
+        en: "You already met this rule in the discovery round: equal chords subtend equal angles at the centre. Your table just supported it again from a fixed AB — as CD grows away from AB's length, ∠COD pulls away from ∠AOB, and only closes back up when the chords match.",
+        af: "Jy het hierdie reël reeds in die ontdekkingsrondte teëgekom: gelyke koorde onderspan gelyke hoeke by die middelpunt. Jou tabel het dit nou net weer ondersteun vanaf 'n vaste AB — soos CD van AB se lengte af wegbeweeg, trek ∠COD weg van ∠AOB, en sluit eers weer toe wanneer die koorde ooreenstem.",
       },
     },
 

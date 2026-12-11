@@ -354,7 +354,7 @@ export const round = {
       diagram: FIG_CLAIM,
       options: [
         { text: { en: "Tan ⊥ diameter and the angle in a semicircle", af: "Raaklyn ⊥ middellyn en die hoek in 'n halfsirkel" }, correct: true },
-        { text: { en: "Congruent triangles, matched up some other way", af: "Kongruente driehoeke, op een of ander ander manier gepaar" } },
+        { text: { en: "Congruent triangles, matched up some other way", af: "Kongruente driehoeke, op 'n ander manier gepaar" } },
         { text: { en: "Isosceles triangles, built from two equal chords", af: "Gelykbenige driehoeke, gebou uit twee gelyke koorde" } },
         { text: { en: "The angle-at-centre theorem, run twice over", af: "Die hoek-by-middelpunt-stelling, twee keer uitgevoer" } },
         { text: { en: "Equal chords always giving you equal angles", af: "Gelyke koorde wat altyd gelyke hoeke gee" } },
@@ -365,7 +365,7 @@ export const round = {
       },
       reactWrong: {
         en: "Good guess — here's a hint: watch what happens the moment we draw the diameter from T, then join its far end STRAIGHT to P.",
-        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons die middellyn vanaf T trek, en die verste punt daarvan REGUIT aan P verbind.",
+        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons die middellyn vanaf T trek, en die verste punt daarvan REGUIT met P verbind.",
       },
       after: {
         en: "Two new lines are about to appear at once — the diameter through T, and a line straight from its far end to P. Nothing else changes yet.",
@@ -378,7 +378,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "The construction: the diameter TD has been drawn, straight through the point of tangency T — AND D has been joined straight to P, the very point in the alternate segment the claim is about. Why is that pair of lines the useful first move?",
-        af: "Die konstruksie: die middellyn TD is getrek, reguit deur die raakpunt T — EN D is reguit aan P verbind, die selfde punt in die oorstaande segment waaroor die bewering gaan. Hoekom is daardie paar lyne die nuttige eerste stap?",
+        af: "Die konstruksie: die middellyn TD is getrek, reguit deur die raakpunt T — EN DP is reguit verbind — P is dieselfde punt in die oorstaande segment waaroor die bewering gaan. Hoekom is daardie paar lyne die nuttige eerste stap?",
       },
       diagram: FIG_CONSTRUCT_BARE,
       options: [
@@ -392,12 +392,12 @@ export const round = {
         { en: "You already know two theorems about a diameter: what does it do to the tangent at its own endpoint, and what does it do to the angle it subtends at ANY other point on the circle — including P?",
           af: "Jy ken reeds twee stellings oor 'n middellyn: wat doen dit aan die raaklyn by sy eie eindpunt, en wat doen dit aan die hoek wat dit by ENIGE ander punt op die sirkel onderspan — P ingesluit?" },
         { en: "A tangent is always perpendicular to the diameter at the point of contact (90° at T), and P is already on the circle, so it sees that same diameter at 90° too (angle in a semicircle). Two lines, two free right angles — and P was never a stand-in, it's the real point from panel 1.",
-          af: "'n Raaklyn is altyd loodreg op die middellyn by die raakpunt (90° by T), en P is reeds op die sirkel, dus sien dit dieselfde middellyn ook teen 90° (hoek in 'n halfsirkel). Twee lyne, twee verniet-regte-hoeke — en P was nooit 'n plaasvervanger nie, dis die werklike punt van paneel 1 af." },
+          af: "'n Raaklyn is altyd loodreg op die middellyn by die raakpunt (90° by T), en P is reeds op die sirkel, dus sien dit dieselfde middellyn ook teen 90° (∠e in semi ⊙). Twee lyne, twee verniet-regte-hoeke — en P was nooit 'n plaasvervanger nie, dis die werklike punt van paneel 1 af." },
       ],
       reason: "construction",
       note: {
         en: "Drawing the diameter through T, then joining its far end straight to P, is the whole trick: it hands you 90° at T for free (tan ⊥ diameter) AND 90° at P for free (angle in a semicircle) — two already-proven facts, both switched on by these two lines, and both anchored to the actual P you were asked about.",
-        af: "Om die middellyn deur T te trek, en dan die verste punt daarvan reguit aan P te verbind, is die hele kunsie: dit gee jou 90° by T verniet (raaklyn ⊥ middellyn) EN 90° by P verniet (hoek in 'n halfsirkel) — twee reeds-bewese feite, altwee aangeskakel deur hierdie twee lyne, en albei geanker aan die werklike P waaroor jy gevra is.",
+        af: "Om die middellyn deur T te trek, en dan die verste punt daarvan reguit met P te verbind, is die hele kunsie: dit gee jou 90° by T verniet (raaklyn ⊥ middellyn) EN 90° by P verniet (∠e in semi ⊙) — twee reeds-bewese feite, altwee aangeskakel deur hierdie twee lyne, en albei geanker aan die werklike P waaroor jy gevra is.",
       },
     },
 
@@ -433,7 +433,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "P is already joined to both T and A (from the claim), and now to D too (the new construction). TD is a diameter, and P is on the circle — so ∠TPD = 90° (angle in a semicircle, marked), completely free. T and P both look at chord DA from the SAME side. What does \"angles in the same segment\" hand you for ∠DPA, the piece of that 90° next to D?",
-        af: "P is reeds aan albei T en A verbind (van die bewering af), en nou ook aan D (die nuwe konstruksie). TD is 'n middellyn, en P is op die sirkel — dus ∠TPD = 90° (hoek in 'n halfsirkel, gemerk), heeltemal verniet. T en P kyk albei na koord DA vanaf DIESELFDE kant. Wat gee \"hoeke in dieselfde segment\" jou vir ∠DPA, die stuk van daardie 90° langs D?",
+        af: "PT en PA is reeds verbind (van die bewering af), en nou ook PD (die nuwe konstruksie). TD is 'n middellyn, en P is op die sirkel — dus ∠TPD = 90° (∠e in semi ⊙, gemerk), heeltemal verniet. T en P kyk albei na koord DA vanaf DIESELFDE kant. Wat gee \"∠e in dieselfde segment\" jou vir ∠DPA, die stuk van daardie 90° langs D?",
       },
       diagram: FIG_SEMI,
       options: [
@@ -464,12 +464,12 @@ export const round = {
         diagram: FIG_BOWTIE,
         note: {
           en: "Look at the shape the green lines make — two triangles meeting point-to-point, like a bowtie.<br><br>The top corners are <b>D</b> and <b>A</b>, and both pointed corners sit on the circle: one at <b>T</b>, one at <b>P</b>. That means <b>∠DTA</b> and <b>∠DPA</b> are both standing on the SAME chord, DA, from the SAME side of it.<br><br>Angles like that are always equal — that is \"angles in the same segment\", and it doesn't matter how far apart T and P are, or how stretched the bowtie looks. Slide P anywhere along that arc and the angle at P never changes.<br><br>So the x you marked at T appears again at P, for free.<br><br>Whenever you're hunting for equal angles, look for this bowtie: two points on the circle, both looking at the same chord from the same side.",
-          af: "Kyk na die vorm wat die groen lyne maak — twee driehoeke wat punt-teen-punt ontmoet, soos 'n strikdas.<br><br>Die boonste hoeke is <b>D</b> en <b>A</b>, en albei skerp punte sit op die sirkel: een by <b>T</b>, een by <b>P</b>. Dit beteken <b>∠DTA</b> en <b>∠DPA</b> staan albei op DIESELFDE koord, DA, vanaf DIESELFDE kant daarvan.<br><br>Sulke hoeke is altyd gelyk — dit is \"hoeke in dieselfde segment\", en dit maak nie saak hoe ver T en P uitmekaar is nie, of hoe uitgerek die strikdas lyk nie. Skuif P enige plek langs daardie boog en die hoek by P verander nooit.<br><br>Die x wat jy by T gemerk het, verskyn dus verniet weer by P.<br><br>Wanneer jy ook al na gelyke hoeke soek, kyk vir hierdie strikdas: twee punte op die sirkel wat albei na dieselfde koord vanaf dieselfde kant kyk.",
+          af: "Kyk na die vorm wat die groen lyne maak — twee driehoeke wat punt-teen-punt ontmoet, soos 'n strikdas.<br><br>Die boonste hoeke is <b>D</b> en <b>A</b>, en albei skerp punte sit op die sirkel: een by <b>T</b>, een by <b>P</b>. Dit beteken <b>∠DTA</b> en <b>∠DPA</b> staan albei op DIESELFDE koord, DA, vanaf DIESELFDE kant daarvan.<br><br>Sulke hoeke is altyd gelyk — dit is \"∠e in dieselfde segment\", en dit maak nie saak hoe ver T en P uitmekaar is nie, of hoe uitgerek die strikdas lyk nie. Skuif P enige plek langs daardie boog en die hoek by P verander nooit.<br><br>Die x wat jy by T gemerk het, verskyn dus verniet weer by P.<br><br>Wanneer jy ook al na gelyke hoeke soek, let op hierdie strikdas: twee punte op die sirkel wat albei na dieselfde koord vanaf dieselfde kant kyk.",
         },
       },
       note: {
         en: "T₂ = ∠DTA and ∠DPA both stand on chord DA, from the same side — so \"angles in the same segment\" hands you ∠DPA = T₂ = x directly, no measuring. The free 90° at P (∠TPD) has now split into two named pieces, exactly the same way the free 90° at T did.",
-        af: "T₂ = ∠DTA en ∠DPA staan albei op koord DA, vanaf dieselfde kant — dus gee \"hoeke in dieselfde segment\" jou ∠DPA = T₂ = x direk, geen meting nodig nie. Die verniet 90° by P (∠TPD) het nou in twee benoemde stukke verdeel, presies soos die verniet 90° by T ook gedoen het.",
+        af: "T₂ = ∠DTA en ∠DPA staan albei op koord DA, vanaf dieselfde kant — dus gee \"∠e in dieselfde segment\" jou ∠DPA = T₂ = x direk, geen meting nodig nie. Die verniet 90° by P (∠TPD) het nou in twee benoemde stukke verdeel, presies soos die verniet 90° by T ook gedoen het.",
       },
     },
 
@@ -496,7 +496,7 @@ export const round = {
       reason: "tanChord",
       note: {
         en: "∠TPA = 90° − ∠DPA = 90° − x — exactly T₁. That is the whole proof, for the actual P from panel 1, not a stand-in reached through D: draw the diameter from the point of tangency, join its far end straight to P, let tan ⊥ diameter split the free 90° at T, and let angle-in-a-semicircle plus angles-in-the-same-segment split the free 90° at P the exact same way.",
-        af: "∠TPA = 90° − ∠DPA = 90° − x — presies T₁. Dit is die hele bewys, vir die werklike P van paneel 1 af, nie 'n plaasvervanger wat deur D bereik word nie: trek die middellyn vanaf die raakpunt, verbind die verste punt daarvan reguit aan P, laat raaklyn ⊥ middellyn die verniet 90° by T verdeel, en laat hoek-in-'n-halfsirkel plus hoeke-in-dieselfde-segment die verniet 90° by P presies dieselfde manier verdeel.",
+        af: "∠TPA = 90° − ∠DPA = 90° − x — presies T₁. Dit is die hele bewys, vir die werklike P van paneel 1 af, nie 'n plaasvervanger wat deur D bereik word nie: trek die middellyn vanaf die raakpunt, verbind die verste punt daarvan reguit met P, laat raaklyn ⊥ middellyn die verniet 90° by T verdeel, en laat hoek-in-'n-halfsirkel plus hoeke-in-dieselfde-segment die verniet 90° by P op presies dieselfde manier verdeel.",
       },
     },
 
@@ -507,7 +507,7 @@ export const round = {
       diagram: FIG_FINAL,
       note: {
         en: "<b>Draw the diameter from the point of tangency, and join its far end STRAIGHT to the point you're asked about — two free right angles and one same-segment swap chase you straight to the result.</b><br><br>Tan ⊥ diameter splits the free 90° at T into the tangent-chord angle and x. The same diameter gives P a free 90° too, and \"angles in the same segment\" splits THAT 90° the exact same way — x, then the angle you actually wanted. Both halves land on 90° − x. No detour through a stand-in point required.<br><br>Next: the exact same construction, on the OTHER side of the chord — where the two 90°s combine differently.",
-        af: "<b>Trek die middellyn vanaf die raakpunt, en verbind die verste punt daarvan REGUIT aan die punt waaroor jy gevra is — twee verniet-regte-hoeke en een selfde-segment-verwisseling jaag jou reguit na die resultaat.</b><br><br>Raaklyn ⊥ middellyn verdeel die verniet 90° by T in die raaklyn–koord-hoek en x. Dieselfde middellyn gee P ook 'n verniet 90°, en \"hoeke in dieselfde segment\" verdeel DAARDIE 90° presies dieselfde manier — x, dan die hoek wat jy eintlik wou hê. Albei helftes land op 90° − x. Geen ompad deur 'n plaasvervangerpunt nodig nie.<br><br>Volgende: presies dieselfde konstruksie, aan die ANDER kant van die koord — waar die twee 90°'e verskillend saamkom.",
+        af: "<b>Trek die middellyn vanaf die raakpunt, en verbind die verste punt daarvan REGUIT met die punt waaroor jy gevra is — twee verniet-regte-hoeke en een selfde-segment-verwisseling jaag jou reguit na die resultaat.</b><br><br>Raaklyn ⊥ middellyn verdeel die verniet 90° by T in die raaklyn–koord-hoek en x. Dieselfde middellyn gee P ook 'n verniet 90°, en \"∠e in dieselfde segment\" verdeel DAARDIE 90° op presies dieselfde manier — x, dan die hoek wat jy eintlik wou hê. Albei helftes land op 90° − x. Geen ompad deur 'n plaasvervangerpunt nodig nie.<br><br>Volgende: presies dieselfde konstruksie, aan die ANDER kant van die koord — waar die twee 90°'e verskillend saamkom.",
       },
     },
 

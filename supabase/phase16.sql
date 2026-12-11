@@ -242,7 +242,7 @@ insert into public.panel_memos (panel_id, memo, must_have) values
   's2p4',
   'Angles subtended by the same chord (or the same arc), at the circumference of the circle and in the same segment, are equal.' || chr(10) ||
   'The three conditions all earn their place. "At the circumference" keeps out the angle at the centre, which is double rather than equal. "In the same segment" (equivalently: on the same side of the chord) is essential, because an angle on the far arc is supplementary to these, not equal. And the claim is about EVERY position, not the positions that happened to be measured.' || chr(10) ||
-  'The IEB Appendix G short reason is "angle s in the same seg" (Afrikaans: "hoeke in dieselfde segment").',
+  'The IEB Appendix G short reason is "angle s in the same seg" (Afrikaans: "∠e in dieselfde segment"; the long form "hoeke in dieselfde segment" is still accepted).',
   'says the angles are EQUAL' || chr(10) ||
   'says they stand on / are subtended by the SAME chord or the same arc' || chr(10) ||
   'says WHERE the angles are. ACCEPT any one of these, and treat them as fully equivalent: "at the circumference" / "on the circle" / "on the circumference" / "in the same segment" / "on the same arc" / "by die omtrek" / "op die sirkel" / "in dieselfde segment" / "op dieselfde boog". Any one of them alone satisfies this line — do not ask for a second one. Count it as MISSING only when the answer''s sole location wording is "on the same side of the chord" (or "aan dieselfde kant"), because the angle at the centre is on that side too and is double.' || chr(10) ||

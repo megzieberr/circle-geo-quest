@@ -96,16 +96,16 @@ const UI = {
   dontGetIt:   { en: "I don't get it",                af: "Ek snap dit nie" },
   stillStuck:  { en: "I still don't get it",          af: "Ek snap dit steeds nie" },
   showAnswer:  { en: "Show me a good answer",         af: "Wys my 'n goeie antwoord" },
-  starters:    { en: "Stuck? Tap one to start:",      af: "Vasgevang? Tik een om te begin:" },
+  starters:    { en: "Stuck? Tap one to start:",      af: "Sit jy vas? Tap een om te begin:" },
   writeMore:   { en: "Write a little more first",     af: "Skryf eers 'n bietjie meer" },
   memoLabel:   { en: "One good answer",               af: "Een goeie antwoord" },
   needsLabel:  { en: "Your answer needs to:",         af: "Jou antwoord moet:" },
   recordMore:  { en: "{n} recorded — stop at {min} or more different positions.",
                  af: "{n} aangeteken — stop by {min} of meer verskillende posisies." },
   recordEnough:{ en: "{n} readings recorded. Drag to a few more if you like, then carry on.",
-                 af: "{n} lesings aangeteken. Sleep na 'n paar meer as jy wil, en gaan dan voort." },
+                 af: "{n} lesings aangeteken. Drag na nog 'n paar as jy wil, en gaan dan voort." },
   recordEmpty: { en: "Nothing recorded yet — drag a point and let go.",
-                 af: "Nog niks aangeteken nie — sleep 'n punt en laat los." },
+                 af: "Nog niks aangeteken nie — drag 'n punt en laat los." },
 };
 
 export function renderInvestigate(app, host, params) {

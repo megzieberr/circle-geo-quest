@@ -703,7 +703,7 @@ export function renderResults(app, host, params) {
     const warn = el("div", "result-msg warn");
     warn.innerHTML = "📶 " + tx({
       en: "We couldn't reach the server, so this round isn't saved yet. Your progress is kept and will sync automatically — please retry or check your connection before moving on.",
-      af: "Ons kon nie die bediener bereik nie, so hierdie rondte is nog nie gestoor nie. Jou vordering word behou en sal outomaties sinkroniseer — probeer asseblief weer of kontroleer jou verbinding voordat jy aangaan.",
+      af: "Ons kon nie die bediener bereik nie, dus is hierdie rondte nog nie gestoor nie. Jou vordering word behou en sal outomaties sinkroniseer — probeer asseblief weer of kontroleer jou verbinding voordat jy aangaan.",
     });
     screen.querySelector(".result-card").insertBefore(warn, actions);
     mkBtn(t("tryAgain"), true, goRetry);

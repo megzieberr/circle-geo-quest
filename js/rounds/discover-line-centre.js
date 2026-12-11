@@ -52,10 +52,10 @@ const MODEL = () => ({
 export const round = {
   id: "dline", n: 1, accent: AC, kind: "discover", group: "g1",
   title: { en: "Discover: line from the centre", af: "Ontdek: lyn vanaf die middelpunt" },
-  blurb: { en: "Drag to find the link between the angle and the two pieces.", af: "Sleep om die verband tussen die hoek en die twee stukke te vind." },
+  blurb: { en: "Drag to find the link between the angle and the two pieces.", af: "Drag om die verband tussen die hoek en die twee stukke te vind." },
   panels: [
     { type: "explore",
-      prompt: { en: "Drag M along the chord", af: "Sleep M langs die koord" },
+      prompt: { en: "Drag M along the chord", af: "Drag M langs die koord" },
       instruction: { en: "Watch the angle the line from O makes with the chord, and the two pieces AM and MB. Bring the line to where it stands straight up on the chord.", af: "Let op die hoek wat die lyn vanaf O met die koord maak, en die twee stukke AM en MB. Bring die lyn tot waar dit reguit op die koord staan." },
       interactive: MODEL(),
       until: m => Math.abs(m.angle - 90) < 2.5 },
@@ -71,11 +71,11 @@ export const round = {
         { en: " parts.", af: " dele." },
       ],
       hints: [
-        { en: "Drag M until the angle reads 90°. What kind of angle is exactly 90°?", af: "Sleep M tot die hoek 90° wys. Watter soort hoek is presies 90°?" },
+        { en: "Drag M until the angle reads 90°. What kind of angle is exactly 90°?", af: "Drag M tot die hoek 90° wys. Watter soort hoek is presies 90°?" },
         { en: "At 90°, compare AM and MB in the panel. Are they the same size?", af: "By 90°, vergelyk AM en MB in die paneel. Is hulle dieselfde grootte?" },
       ],
       reason: "centrePerpChord",
-      note: { en: "So when the right angle is <b>given</b>, the line from the centre <b>bisects</b> the chord (AM = MB). Reason: <i>line from centre ⊥ to chord</i>.", af: "So wanneer die regte hoek <b>gegee</b> is, <b>halveer</b> die lyn vanaf die middelpunt die koord (AM = MB). Rede: <i>lyn vanuit mdpt ⊥ op koord</i>." } },
+      note: { en: "So when the right angle is <b>given</b>, the line from the centre <b>bisects</b> the chord (AM = MB). Reason: <i>line from centre ⊥ to chord</i>.", af: "Wanneer die regte hoek dus <b>gegee</b> is, <b>halveer</b> die lyn vanaf die middelpunt die koord (AM = MB). Rede: <i>lyn vanuit mdpt ⊥ op koord</i>." } },
 
     { type: "blank",
       prompt: { en: "Now turn it around", af: "Draai dit nou om" },
@@ -88,11 +88,11 @@ export const round = {
         { en: ".", af: "." },
       ],
       hints: [
-        { en: "Drag M to the exact middle, so AM = MB. Now read the angle.", af: "Sleep M na die presiese middel, sodat AM = MB. Lees nou die hoek." },
+        { en: "Drag M to the exact middle, so AM = MB. Now read the angle.", af: "Drag M na die presiese middel, sodat AM = MB. Lees nou die hoek." },
         { en: "At the midpoint the line stands at 90° — that is what 'perpendicular' means.", af: "By die middelpunt staan die lyn teen 90° — dit is wat 'loodreg' beteken." },
       ],
       reason: "centreMidChord",
-      note: { en: "So when the bisecting is <b>given</b> (M is the midpoint), the line from the centre is <b>perpendicular</b> to the chord. Reason: <i>line from centre to midpt of chord</i>.", af: "So wanneer die halvering <b>gegee</b> is (M is die middelpunt), is die lyn vanaf die middelpunt <b>loodreg</b> op die koord. Rede: <i>lyn vanuit mdpt na mdpt van koord</i>." } },
+      note: { en: "So when the bisecting is <b>given</b> (M is the midpoint), the line from the centre is <b>perpendicular</b> to the chord. Reason: <i>line from centre to midpt of chord</i>.", af: "Wanneer die halvering dus <b>gegee</b> is (M is die middelpunt), is die lyn vanaf die middelpunt <b>loodreg</b> op die koord. Rede: <i>lyn vanuit mdpt na mdpt van koord</i>." } },
 
     { type: "note",
       prompt: { en: "Two reasons — pick by what you are GIVEN", af: "Twee redes — kies volgens wat GEGEE is" },

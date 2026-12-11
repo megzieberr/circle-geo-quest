@@ -14,7 +14,7 @@ export const round = {
   // "name the theorem" round: the hint teaches what to look for, not the answer.
   defaultHints: [
     { en: "Look for the tell-tale feature: a tangent touching the circle, a diameter through O, a 4-sided cyclic quad, two radii (isosceles), or two angles standing on the same chord.",
-      af: "Soek die verklikkende kenmerk: 'n raaklyn wat die sirkel raak, 'n middellyn deur O, 'n 4-sydige koordevierhoek, twee radiusse (gelykbenig), of twee hoeke wat op dieselfde koord staan." },
+      af: "Soek die verklikkende kenmerk: 'n raaklyn wat die sirkel raak, 'n middellyn deur O, 'n 4-sydige koordevierhoek, twee radii (gelykbenig), of twee hoeke wat op dieselfde koord staan." },
     { en: "Tangent + chord ⇒ tan-chord. Diameter + angle on the circle ⇒ angle in a semicircle. Tangent + radius ⇒ tan ⊥ radius. Centre angle with a circumference angle ⇒ centre = 2 × circumference. Same chord, same side ⇒ same segment. Cyclic quad: opposite angles ⇒ supplementary, a side extended ⇒ exterior = opposite interior. Two tangents from a point ⇒ equal.",
       af: "Raaklyn + koord ⇒ raaklyn-koord. Middellyn + hoek op die sirkel ⇒ hoek in 'n halfsirkel. Raaklyn + radius ⇒ raaklyn ⊥ radius. Middelpuntshoek met 'n omtrekshoek ⇒ middelpunt = 2 × omtrek. Selfde koord, selfde kant ⇒ selfde segment. Koordevierhoek: teenoorstaande hoeke ⇒ supplementêr, 'n sy verleng ⇒ buitehoek = teenoorstaande binnehoek. Twee raaklyne vanaf 'n punt ⇒ gelyk." },
   ],
@@ -46,7 +46,7 @@ export const round = {
       explainReason: "sameSeg" },
 
     { id: "r16q5", type: "reason", accent: AC,
-      prompt: { en: "O is the centre. Which theorem links the centre angle (2x) and the angle at P (x)?", af: "O is die middelpunt. Watter stelling verbind die middelpunthoek (2x) en die hoek by P (x)?" },
+      prompt: { en: "O is the centre. Which theorem links the centre angle (2x) and the angle at P (x)?", af: "O is die middelpunt. Watter stelling verbind die middelpuntshoek (2x) en die hoek by P (x)?" },
       diagram: { O: true, pts: { A: 150, B: 30, P: 270 }, chords: [["O", "A"], ["O", "B"], ["P", "A"], ["P", "B"]],
         angles: [ { at: "O", legs: ["A", "B"], t: "2x", o: { v: 120 } }, { at: "P", legs: ["A", "B"], t: "x", o: { v: 60 } } ] },
       options: [ { code: "centreDouble", correct: true }, { code: "sameSeg" }, { code: "isosBase" }, { code: "cyclicOpp" } ],
@@ -81,14 +81,14 @@ export const round = {
       explainReason: "centrePerpChord" },
 
     { id: "r16q10", type: "reason", accent: AC,
-      prompt: { en: "The two marked central angles are equal. Which theorem gives chord AB = chord CD?", af: "Die twee gemerkte middelpunthoeke is gelyk. Watter stelling gee koord AB = koord CD?" },
+      prompt: { en: "The two marked central angles are equal. Which theorem gives chord AB = chord CD?", af: "Die twee gemerkte middelpuntshoeke is gelyk. Watter stelling gee koord AB = koord CD?" },
       diagram: { O: true, pts: { A: 165, B: 105, C: 50, D: 350 }, chords: [["A", "B"], ["C", "D"], ["O", "A"], ["O", "B"], ["O", "C"], ["O", "D"]],
         angles: [ { at: "O", legs: ["A", "B"], t: "x", o: { v: 60 } }, { at: "O", legs: ["C", "D"], t: "x", o: { v: 60 } } ] },
       options: [ { code: "equalChords", correct: true }, { code: "centreDouble" }, { code: "isosBase" }, { code: "sameSeg" } ],
       explainReason: "equalChords" },
 
     { id: "r16q11", type: "reason", accent: AC,
-      prompt: { en: "OA and OB are radii, so the marked base angles are equal. Which theorem?", af: "OA en OB is radiusse, dus die gemerkte basishoeke is gelyk. Watter stelling?" },
+      prompt: { en: "OA and OB are radii, so the marked base angles are equal. Which theorem?", af: "OA en OB is radii, dus is die gemerkte basishoeke gelyk. Watter stelling?" },
       diagram: { O: true, pts: { A: 150, B: 30 }, chords: [["O", "A"], ["O", "B"], ["A", "B"]],
         angles: [ { at: "A", legs: ["O", "B"], t: "x", o: { v: 30, r: 40 } }, { at: "B", legs: ["O", "A"], t: "x", o: { v: 30, r: 40 } } ] },
       options: [ { code: "isosBase", correct: true }, { code: "equalChords" }, { code: "sameSeg" }, { code: "centreDouble" } ],

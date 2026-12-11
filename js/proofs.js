@@ -43,7 +43,7 @@ const UI = {
   mapEyebrow: { en: "Behind the theorems", af: "Agter die stellings" },
   mapTitle:   { en: "Proofs", af: "Bewyse" },
   mapBlurb:   { en: "Why proofs matter, then the construction behind each theorem — discovery, transfer, discovery, transfer, and a mixed finale.",
-                af: "Hoekom bewyse saak maak, en dan die konstruksie agter elke stelling — ontdekking, oordrag, ontdekking, oordrag, en 'n gemengde eindronde." },
+                af: "Hoekom bewyse saak maak, en dan die konstruksie agter elke stelling — ontdekking, oordrag, ontdekking, oordrag, en 'n gemengde eindrondte." },
   play:       { en: "Play", af: "Speel" },
   replay:     { en: "Replay", af: "Speel weer" },
   lockedPrev: { en: "Finish the round before this one first.",

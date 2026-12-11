@@ -92,7 +92,7 @@ export const round = {
       note: { en: "Again it's AB — the same chord can subtend an angle at many different points on the circle.", af: "Weer is dit AB — dieselfde koord kan 'n hoek by baie verskillende punte op die sirkel onderspan." } },
 
     { type: "explore",
-      prompt: { en: "Drag A, B, P and Q", af: "Sleep A, B, P en Q" },
+      prompt: { en: "Drag A, B, P and Q", af: "Drag A, B, P en Q" },
       instruction: { en: "Chord AB subtends ∠APB (green) at P and ∠AQB (purple) at Q — both on the same arc. Move every point around. Do the two angles ever differ?", af: "Koord AB onderspan ∠APB (groen) by P en ∠AQB (pers) by Q — albei op dieselfde boog. Skuif elke punt rond. Verskil die twee hoeke ooit?" },
       interactive: MODEL() },
 

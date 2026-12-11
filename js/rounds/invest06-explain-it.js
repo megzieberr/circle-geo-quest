@@ -117,7 +117,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Back in Station 1 you dragged A, B and P and compared the angle at the centre with the angle at the circumference. Four learners wrote that investigation up. Which one could a reader who has never seen the task actually follow?",
-        af: "Terug in Stasie 1 het jy A, B en P gesleep en die hoek by die middelpunt met die hoek by die omtrek vergelyk. Vier leerders het daardie ondersoek opgeskryf. Watter een kan 'n leser wat die taak nog nooit gesien het nie, werklik volg?",
+        af: "Terug in Stasie 1 het jy die hoek by die middelpunt met die hoek by die omtrek vergelyk terwyl jy A, B en P drag. Vier leerders het daardie ondersoek opgeskryf. Watter een kan 'n leser wat die taak nog nooit gesien het nie, werklik volg?",
       },
       diagram: FIG_CENTRE,
       /* THE DISTRACTORS WERE PADDED, NOT THE ANSWER SHORTENED (N18, 2026-07-30).
@@ -132,13 +132,13 @@ export const round = {
          it, and padding it would remove the fault. */
       options: [
         { text: { en: "\"Chord AB makes an angle at the centre O and an angle at a point P on the circle. Both stand on AB. Dragging A, B and P shows the angle at O is twice the angle at P every time, so ∠AOB = 2 × ∠APB for every position.\"",
-                  af: "\"Koord AB maak 'n hoek by die middelpunt O en 'n hoek by 'n punt P op die sirkel. Albei staan op AB. Deur A, B en P te sleep, wys dat die hoek by O elke keer twee keer die hoek by P is, dus ∠AOB = 2 × ∠APB vir elke posisie.\"" }, correct: true },
+                  af: "\"Koord AB maak 'n hoek by die middelpunt O en 'n hoek by 'n punt P op die sirkel. Albei staan op AB. Om A, B en P te drag, wys dat die hoek by O elke keer twee keer die hoek by P is, dus is ∠AOB = 2 × ∠APB vir elke posisie.\"" }, correct: true },
         { text: { en: "\"I set the whole thing up carefully and worked through it step by step, taking my time over every position. Chord AB makes two angles, and after checking it properly I can say that the one at the centre is double.\"",
                   af: "\"Ek het die hele ding versigtig opgestel en stap vir stap deurgewerk, en my tyd geneem met elke posisie. Koord AB maak twee hoeke, en nadat ek dit behoorlik nagegaan het, kan ek sê die een by die middelpunt is dubbel.\"" } },
         { text: { en: "\"∠AOB = 2 × ∠APB.\"",
                   af: "\"∠AOB = 2 × ∠APB.\"" } },
         { text: { en: "\"I dragged P to a lot of different places and watched the two numbers change together the whole way round the circle. The angle at the centre looked about twice as big as the one at P each time, so it probably is roughly double.\"",
-                  af: "\"Ek het P na baie verskillende plekke gesleep en die twee getalle die hele pad om die sirkel saam sien verander. Die hoek by die middelpunt het elke keer omtrent twee keer so groot gelyk as dié by P, so dit is seker min of meer dubbel.\"" } },
+                  af: "\"Terwyl ek P na baie verskillende plekke drag, het ek die twee getalle die hele pad om die sirkel saam sien verander. Die hoek by die middelpunt het elke keer omtrent twee keer so groot gelyk as dié by P, dus is dit seker min of meer dubbel.\"" } },
       ],
       hints: [
         { en: "Read each one as if you had walked in late and knew nothing. Which one tells you what the letters are, what was done, and what came out of it? Length is not the test — a long answer can still leave all three out.",
@@ -150,7 +150,7 @@ export const round = {
       // options are shuffled now. See js/options-order.js.
       note: {
         en: "The one that works does three separate jobs: it says what the letters mean, it says what was done, and it states the finding in a sentence that stands on its own. The \"carefully, step by step\" one never says which angle is being doubled — all that care is spent on nothing. \"∠AOB = 2 × ∠APB\" is an answer with nothing around it: fine in a rider, useless in a write-up. The \"looked about… probably\" one hedges, and hedging tells a marker you did not trust your own work. Notice that two of the failures are LONGER than they need to be — length is not the same as completeness, and a marker is reading for the three jobs, not for word count. Nothing in this panel is about mathematics. All four learners saw the same pattern.",
-        af: "Die een wat werk, doen drie afsonderlike take: dit sê wat die letters beteken, dit sê wat gedoen is, en dit stel die bevinding in 'n sin wat op sy eie staan. Die \"versigtig, stap vir stap\"-een sê nooit wátter hoek verdubbel word nie — al daardie sorg is aan niks bestee. \"∠AOB = 2 × ∠APB\" is 'n antwoord met niks daarom nie: goed in 'n vraagstuk, nutteloos in 'n verslag. Die \"omtrent… seker\"-een skram weg, en wegskram sê vir 'n nasiener jy het nie jou eie werk vertrou nie. Let op dat twee van die mislukkings LANGER is as wat hulle hoef te wees — lengte is nie dieselfde as volledigheid nie, en 'n nasiener lees vir die drie take, nie vir woordetal nie. Niks in hierdie paneel gaan oor wiskunde nie. Al vier leerders het dieselfde patroon gesien.",
+        af: "Die een wat werk, doen drie afsonderlike take: dit sê wat die letters beteken, dit sê wat gedoen is, en dit stel die bevinding in 'n sin wat op sy eie staan. Die \"versigtig, stap vir stap\"-een sê nooit wátter hoek verdubbel word nie — al daardie sorg is aan niks bestee. \"∠AOB = 2 × ∠APB\" is 'n antwoord met niks daarom nie: goed in 'n vraagstuk, nutteloos in 'n verslag. Die \"omtrent… seker\"-een skram weg, en wegskram sê vir 'n nasiener jy het nie jou eie werk vertrou nie. Let op dat twee van die mislukkings LANGER is as wat hulle hoef te wees — lengte is nie dieselfde as volledigheid nie, en 'n nasiener soek na die drie take, nie na woordetal nie. Niks in hierdie paneel gaan oor wiskunde nie. Al vier leerders het dieselfde patroon gesien.",
       },
     },
 
@@ -178,7 +178,7 @@ export const round = {
         { text: { en: "\"AB is a diameter, so ∠ACB must be 90° — therefore an angle standing on a diameter is always a right angle.\"",
                   af: "\"AB is 'n middellyn, dus moet ∠ACB 90° wees — daarom is 'n hoek wat op 'n middellyn staan altyd 'n regte hoek.\"" }, correct: true },
         { text: { en: "\"I lined my protractor up on the diagram and measured ∠ACB as carefully as I could, and it came out at 90°.\"",
-                  af: "\"Ek het my gradeboog op die diagram opgelyn en ∠ACB so versigtig as moontlik gemeet, en dit het op 90° uitgekom.\"" } },
+                  af: "\"Ek het my gradeboog op die diagram reggesit en ∠ACB so versigtig as moontlik gemeet, en dit het op 90° uitgekom.\"" } },
         { text: { en: "\"Looking at the diagram, ∠ACB looks like a right angle to me — it has that square-corner shape you can see straight away.\"",
                   af: "\"As ek na die diagram kyk, lyk ∠ACB vir my soos 'n regte hoek — dit het daardie reghoekige vorm wat jy dadelik kan sien.\"" } },
         { text: { en: "\"I moved C along the circle to several different places, and every time I checked, the angle at C stayed the same size.\"",
@@ -192,7 +192,7 @@ export const round = {
       ],
       note: {
         en: "An observation is evidence: it tells the reader what you saw. A conclusion is a claim: it says what must be true, gives the reason, and covers cases nobody measured. An investigation needs both, in that order, and they must not be dressed up as each other. Writing an observation where a conclusion belongs is the most common way a good investigation loses its last marks — and \"looks like\" is the giveaway a marker reads for.",
-        af: "'n Waarneming is bewys: dit sê vir die leser wat jy gesien het. 'n Gevolgtrekking is 'n bewering: dit sê wat waar moet wees, gee die rede, en dek gevalle wat niemand gemeet het nie. 'n Ondersoek het albei nodig, in daardie orde, en hulle mag nie as mekaar aangetrek word nie. Om 'n waarneming te skryf waar 'n gevolgtrekking hoort, is die algemeenste manier waarop 'n goeie ondersoek sy laaste punte verloor — en \"lyk soos\" is die verklikker waarna 'n nasiener lees.",
+        af: "'n Waarneming is evidence: dit sê vir die leser wat jy gesien het. 'n Gevolgtrekking is 'n bewering: dit sê wat waar moet wees, gee die rede, en dek gevalle wat niemand gemeet het nie. 'n Ondersoek het albei nodig, in daardie volgorde, en hulle mag nie as mekaar aangetrek word nie. Om 'n waarneming te skryf waar 'n gevolgtrekking hoort, is die algemeenste manier waarop 'n goeie ondersoek sy laaste punte verloor — en \"lyk soos\" is die verklikker waarna 'n nasiener soek.",
       },
     },
 
@@ -202,7 +202,7 @@ export const round = {
       panelId: "s6p3",
       prompt: {
         en: "Your friend missed the lesson. They can see that ∠ACB is 90° in the picture, but they want to know WHY it has to be. Explain it to them in two or three sentences — no theorem names needed, just the reasoning.",
-        af: "Jou maat was afwesig by die les en kan sien dat ∠ACB 90° is op die prent, maar wil weet HOEKOM dit so moet wees. Verduidelik dit in twee of drie sinne — geen stellingname nodig nie, net die redenasie.",
+        af: "Jou maat was afwesig by die les en kan sien dat ∠ACB op die prent 90° is, maar wil weet HOEKOM dit so moet wees. Verduidelik dit in twee of drie sinne — geen stellingname nodig nie, net die redenasie.",
       },
       diagram: FIG_SEMI,
       minChars: 40,
@@ -224,16 +224,16 @@ export const round = {
         { en: "Look at what A, O and B do. They lie in a straight line — so what size is the angle at the centre standing on AB?",
           af: "Kyk wat A, O en B doen. Hulle lê in 'n reguit lyn — watter grootte is die hoek by die middelpunt wat op AB staan dan?" },
         { en: "The angle at the centre is 180°, and you already know how an angle at the circumference compares with the angle at the centre on the same chord. Put those two facts next to each other.",
-          af: "Die hoek by die middelpunt is 180°, en jy weet al hoe 'n hoek by die omtrek vergelyk met die hoek by die middelpunt op dieselfde koord. Sit daardie twee feite langs mekaar." },
+          af: "Die hoek by die middelpunt is 180°, en jy weet al hoe 'n hoek by die omtrek met die hoek by die middelpunt op dieselfde koord vergelyk. Sit daardie twee feite langs mekaar." },
       ],
       memoDisplay: {
         en: "AB is a diameter, so A, O and B lie in a straight line and the angle at the centre standing on AB is 180°. The angle at the circumference on the same chord is half the angle at the centre, so ∠ACB = 180° ÷ 2 = 90°, wherever C sits on the circle.<br><br>A second route is just as correct: draw radius OC. Then OA = OC and OB = OC (radii), so both small triangles are isosceles. Call their base angles x and y. The angles of ΔABC are x, y and (x + y), and they add to 180°, so 2x + 2y = 180° and x + y = 90° — and x + y is ∠ACB.",
-        af: "AB is 'n middellyn, dus lê A, O en B in 'n reguit lyn en is die hoek by die middelpunt wat op AB staan 180°. Die hoek by die omtrek op dieselfde koord is die helfte van die hoek by die middelpunt, dus is ∠ACB = 180° ÷ 2 = 90°, waar C ook al op die sirkel sit.<br><br>'n Tweede roete is net so korrek: teken radius OC. Dan is OA = OC en OB = OC (radii), dus is albei klein driehoeke gelykbenig. Noem hulle basishoeke x en y. Die hoeke van ΔABC is x, y en (x + y), en hulle tel op tot 180°, dus 2x + 2y = 180° en x + y = 90° — en x + y is ∠ACB.",
+        af: "AB is 'n middellyn, dus lê A, O en B in 'n reguit lyn en is die hoek by die middelpunt wat op AB staan 180°. Die hoek by die omtrek op dieselfde koord is die helfte van die hoek by die middelpunt, dus is ∠ACB = 180° ÷ 2 = 90°, waar C ook al op die sirkel sit.<br><br>'n Tweede roete is net so korrek: teken radius OC. Dan is OA = OC en OB = OC (radii), dus is albei klein driehoeke gelykbenig. Noem hulle basishoeke x en y. Die hoeke van ΔABC is x, y en (x + y), en hulle tel op tot 180°, dus is 2x + 2y = 180° en x + y = 90° — en x + y is ∠ACB.",
       },
       reason: "semiCircle",
       note: {
         en: "Either route earns full marks, and there is no prize for the fancier one. What a friend needs — and what a marker needs — is the same thing: each sentence following from the one before it, with nothing left for the reader to guess.",
-        af: "Enige van die twee roetes verdien volpunte, en daar is geen prys vir die ingewikkelder een nie. Wat 'n vriend nodig het — en wat 'n nasiener nodig het — is dieselfde ding: elke sin wat volg uit die een voor dit, met niks wat vir die leser oorbly om te raai nie.",
+        af: "Enige van die twee roetes verdien volpunte, en daar is geen prys vir die ingewikkelder een nie. Wat 'n vriend nodig het — en wat 'n nasiener nodig het — is dieselfde ding: elke sin wat uit die een daarvoor volg, met niks wat vir die leser oorbly om te raai nie.",
       },
     },
 
@@ -243,7 +243,7 @@ export const round = {
       panelId: "s6p4",
       prompt: {
         en: "Nearly done. This is the figure from Station 2: you dragged P and Q around chord AB, and the two marked angles stayed equal in every position you tried.\n\nWrite the CONCLUSION paragraph for that investigation — the few sentences that go at the very end of the write-up.",
-        af: "Amper klaar. Dit is die figuur uit Stasie 2: jy het P en Q om koord AB gesleep, en die twee gemerkte hoeke het in elke posisie wat jy probeer het, gelyk gebly.\n\nSkryf die GEVOLGTREKKING-paragraaf vir daardie ondersoek — die paar sinne wat heel aan die einde van die verslag kom.",
+        af: "Amper klaar. Dit is die figuur uit Stasie 2: terwyl jy P en Q om koord AB drag, het die twee gemerkte hoeke in elke posisie wat jy probeer het, gelyk gebly.\n\nSkryf die GEVOLGTREKKING-paragraaf vir daardie ondersoek — die paar sinne wat heel aan die einde van die verslag kom.",
       },
       // both angles marked, NEITHER labelled — see the N20 note in the header
       diagram: FIG_BOWTIE,
@@ -254,7 +254,7 @@ export const round = {
       },
       needs: [
         { en: "state the conjecture",
-          af: "die vermoede stel" },
+          af: "stel die vermoede" },
         { en: "say how it was tested",
           af: "sê hoe dit getoets is" },
         { en: "say what is still needed",
@@ -269,11 +269,11 @@ export const round = {
         { en: "A closing paragraph does three jobs. What did you find? How did you test it? And what has still not been settled?",
           af: "'n Slotparagraaf doen drie take. Wat het jy gevind? Hoe het jy dit getoets? En wat is nog nie uitgemaak nie?" },
         { en: "The third job is the one that gets forgotten. Dragging the points supports the conjecture — it does not prove it. Say so, out loud, in the paragraph.",
-          af: "Die derde taak is die een wat vergeet word. Om die punte te sleep ondersteun die vermoede — dit bewys dit nie. Sê dit uitdruklik in die paragraaf." },
+          af: "Die derde taak is die een wat vergeet word. Om die punte te drag, ondersteun die vermoede — dit bewys dit nie. Sê dit uitdruklik in die paragraaf." },
       ],
       memoDisplay: {
         en: "A conclusion paragraph does three things, and a marker looks for all three:<br>1 · STATES the conjecture — angles subtended by the same chord, at the circumference and in the same segment, are equal.<br>2 · SAYS HOW IT WAS TESTED — the points were dragged to many different positions and the two angles stayed equal every time.<br>3 · SAYS WHAT IS STILL MISSING — the testing supports the conjecture but does not prove it, because examples can never cover every position; a general proof is still needed.<br><br>Three or four sentences is plenty. The third one is the one that separates a full-mark write-up from a good one.",
-        af: "'n Gevolgtrekking-paragraaf doen drie dinge, en 'n nasiener soek al drie:<br>1 · STEL die vermoede — hoeke onderspan deur dieselfde koord, by die omtrek en in dieselfde segment, is gelyk.<br>2 · SÊ HOE DIT GETOETS IS — die punte is na baie verskillende posisies gesleep en die twee hoeke het elke keer gelyk gebly.<br>3 · SÊ WAT NOG KORT — die toetsing ondersteun die vermoede maar bewys dit nie, want voorbeelde kan nooit elke posisie dek nie; 'n algemene bewys is steeds nodig.<br><br>Drie of vier sinne is genoeg. Die derde een is die een wat 'n volpunt-verslag van 'n goeie een skei.",
+        af: "'n Gevolgtrekking-paragraaf doen drie dinge, en 'n nasiener soek al drie:<br>1 · STEL die vermoede — hoeke onderspan deur dieselfde koord, by die omtrek en in dieselfde segment, is gelyk.<br>2 · SÊ HOE DIT GETOETS IS — jy drag die punte na baie verskillende posisies en die twee hoeke bly elke keer gelyk.<br>3 · SÊ WAT NOG KORT — die toetsing ondersteun die vermoede maar bewys dit nie, want voorbeelde kan nooit elke posisie dek nie; 'n algemene bewys is steeds nodig.<br><br>Drie of vier sinne is genoeg. Die derde een is die een wat 'n volpunt-verslag van 'n goeie een skei.",
       },
       reason: "sameSeg",
     },
@@ -335,7 +335,7 @@ export const round = {
       prompt: { en: "What the person marking it is actually looking for", af: "Waarna die persoon wat dit nasien werklik soek" },
       note: {
         en: "A marker reads an investigation with four questions in hand, and they are the four this station drilled:<br><br>• Can I follow it without having been there?<br>• Is the conjecture written as a full sentence about every case, not as an answer about one picture?<br>• Are the observations kept separate from the conclusions?<br>• Does the write-up say honestly what it has NOT proved?<br><br>Not one of those is about being clever, and not one of them is about getting a bigger number of examples. They are all about writing down what you did and what it does and does not settle — which is the whole difference between noticing something and reporting it.",
-        af: "'n Nasiener lees 'n ondersoek met vier vrae in die hand, en dit is die vier waarop hierdie stasie gedril het:<br><br>• Kan ek dit volg sonder dat ek daar was?<br>• Is die vermoede as 'n volledige sin oor elke geval geskryf, en nie as 'n antwoord oor een prent nie?<br>• Word die waarnemings apart van die gevolgtrekkings gehou?<br>• Sê die verslag eerlik wat dit NIE bewys het nie?<br><br>Nie een daarvan gaan oor slim wees nie, en nie een gaan oor 'n groter aantal voorbeelde nie. Hulle gaan alles oor die neerskryf van wat jy gedoen het en wat dit uitmaak en nie uitmaak nie — wat die hele verskil is tussen om iets op te merk en om dit te rapporteer.",
+        af: "'n Nasiener lees 'n ondersoek met vier vrae in die hand, en dit is die vier waarop hierdie stasie gedril het:<br><br>• Kan ek dit volg sonder dat ek daar was?<br>• Is die vermoede as 'n volledige sin oor elke geval geskryf, en nie as 'n antwoord oor een prent nie?<br>• Word die waarnemings apart van die gevolgtrekkings gehou?<br>• Sê die verslag eerlik wat dit NIE bewys het nie?<br><br>Nie een daarvan gaan oor slim wees nie, en nie een gaan oor 'n groter aantal voorbeelde nie. Hulle gaan almal oor die neerskryf van wat jy gedoen het en wat dit uitmaak en nie uitmaak nie — wat die hele verskil is tussen om iets op te merk en om dit te rapporteer.",
       },
     },
 

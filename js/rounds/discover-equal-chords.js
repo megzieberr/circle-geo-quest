@@ -89,12 +89,12 @@ export const round = {
   panels: [
     { type: "explore",
       prompt: { en: "Make chord CD equal to chord AB", af: "Maak koord CD gelyk aan koord AB" },
-      instruction: { en: "Chord AB (orange) is fixed. Drag C to grow or shrink chord CD (blue). Use the panel to make CD the same length as AB — then look at the two angles at the centre.", af: "Koord AB (oranje) is vas. Sleep C om koord CD (blou) te vergroot of verklein. Gebruik die paneel om CD dieselfde lengte as AB te maak — kyk dan na die twee hoeke by die middelpunt." },
+      instruction: { en: "Chord AB (orange) is fixed. Drag C to grow or shrink chord CD (blue). Use the panel to make CD the same length as AB — then look at the two angles at the centre.", af: "Koord AB (oranje) is vas. Drag C om koord CD (blou) te vergroot of verklein. Gebruik die paneel om CD dieselfde lengte as AB te maak — kyk dan na die twee hoeke by die middelpunt." },
       interactive: MODEL() },
 
     { type: "explore",
       prompt: { en: "Now look at the edge of the circle", af: "Kyk nou na die rand van die sirkel" },
-      instruction: { en: "Here AB and CD are two EQUAL chords. Point P is on the circle, joined to both chords. Drag P around — compare ∠APB and ∠CPD, the angles the equal chords make on the circumference.", af: "Hier is AB en CD twee GELYKE koorde. Punt P is op die sirkel, aan albei koorde verbind. Sleep P rond — vergelyk ∠APB en ∠CPD, die hoeke wat die gelyke koorde op die omtrek maak." },
+      instruction: { en: "Here AB and CD are two EQUAL chords. Point P is on the circle, joined to both chords. Drag P around — compare ∠APB and ∠CPD, the angles the equal chords make on the circumference.", af: "Hier is AB en CD twee GELYKE koorde. Punt P is op die sirkel, met albei koorde verbind. Drag P rond — vergelyk ∠APB en ∠CPD, die hoeke wat die gelyke koorde op die omtrek maak." },
       interactive: CIRC() },
 
     { type: "blank",

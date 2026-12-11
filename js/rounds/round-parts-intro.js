@@ -37,7 +37,7 @@ export const round = {
     { caption: { en: "Every circle begins with a single point — the <b>centre</b>. We call it <b>O</b>.", af: "Elke sirkel begin met een enkele punt — die <b>middelpunt</b>. Ons noem dit <b>O</b>." },
       anim: "pop", frag: dot([cx, cy], "O", 11, -9) },
 
-    { caption: { en: "Open a compass <b>one radius</b> from the centre. That fixed distance is the <b>radius</b>.", af: "Open 'n passer <b>een radius</b> vanaf die middelpunt. Daardie vaste afstand is die <b>radius</b>." },
+    { caption: { en: "Open a compass <b>one radius</b> from the centre. That fixed distance is the <b>radius</b>.", af: "Maak 'n passer <b>een radius</b> wyd oop vanaf die middelpunt. Daardie vaste afstand is die <b>radius</b>." },
       anim: "draw", persist: false,
       frag: ln([cx, cy], P(RA), "cs-part cs-draw") + dot(P(RA), "") + tag(P(RA, R * 0.52), "radius") },
 
@@ -56,7 +56,7 @@ export const round = {
       anim: "draw", persist: false,
       frag: `<path class="cs-hi cs-draw" pathLength="1" d="${arcPath(Sx, Sy)}"/>` + dot(P(Sx), "") + dot(P(Sy), "") },
 
-    { caption: { en: "Two radii and the arc between them bound a <b>sector</b> — a pizza slice.", af: "Twee radiusse en die boog tussen hulle begrens 'n <b>sektor</b> — 'n pizzasny." },
+    { caption: { en: "Two radii and the arc between them bound a <b>sector</b> — a pizza slice.", af: "Twee radii en die boog tussen hulle begrens 'n <b>sektor</b> — 'n pizzasny." },
       anim: "fade", persist: false,
       frag: `<path class="cs-fill" d="M ${cx} ${cy} L ${f(P(RA)[0])} ${f(P(RA)[1])} A ${R} ${R} 0 0 0 ${f(P(122)[0])} ${f(P(122)[1])} Z"/>` +
         ln([cx, cy], P(RA), "cs-part") + ln([cx, cy], P(122), "cs-part") + tag(P(90, 50), "sector") },

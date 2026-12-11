@@ -356,7 +356,7 @@ export const round = {
       ],
       memoDisplay: {
         en: "∠s in semi-circle. The accepted wordings also include “diameter subtends right angle” and “∠ in ½⊙”. In Afrikaans: “∠ in halwe sirkel” or “middellyn onderspan regte hoek”.",
-        af: "∠e in semi ⊙. Die aanvaarde bewoordings sluit ook in: “∠e in semi ⊙” en “middellyn onderspan regte hoek”. In Engels: “∠s in semi-circle” of “diameter subtends right angle”.",
+        af: "∠e in semi ⊙. Die aanvaarde bewoordings sluit ook in: “∠ in halwe sirkel” en “middellyn onderspan regte hoek”. In Engels: “∠s in semi-circle” of “diameter subtends right angle”.",
       },
       reason: "semiCircle",
       note: {

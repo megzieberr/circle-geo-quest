@@ -33,13 +33,13 @@ export const round = {
     { caption: { en: "Here is chord <b>AB</b>, with two points <b>C</b> and <b>D</b> on the arc below it.", af: "Hier is koord <b>AB</b>, met twee punte <b>C</b> en <b>D</b> op die boog daaronder." },
       anim: "draw", frag: ln(A, B, "cs-part cs-draw") + dot(A, "A", -14, 3) + dot(B, "B", 9, 3) + dot(C, "C", 10, 8) + dot(D, "D", -14, 8) },
 
-    { caption: { en: "Chord AB subtends an angle at <b>C</b> — join C to both ends, A and B.", af: "Koord AB onderspan 'n hoek by <b>C</b> — verbind C aan albei punte, A en B." },
+    { caption: { en: "Chord AB subtends an angle at <b>C</b> — join C to both ends, A and B.", af: "Koord AB onderspan 'n hoek by <b>C</b> — verbind CA en CB." },
       anim: "draw", frag: ln(C, A, "cs-arm cs-draw") + ln(C, B, "cs-arm cs-draw") + angArc(C, A, B, "cs-ang") },
 
     { caption: { en: "And it subtends an angle at <b>D</b> too. Now the arms CA and DB <b>cross</b> — there's your bowtie ⋈.", af: "En dit onderspan ook 'n hoek by <b>D</b>. Nou <b>kruis</b> die arms CA en DB — daar is jou strikdas ⋈." },
       anim: "draw", frag: ln(D, A, "cs-arm cs-draw") + ln(D, B, "cs-arm cs-draw") + angArc(D, A, B, "cs-ang") },
 
-    { caption: { en: "Both angles stand on the <b>same chord AB</b>, in the <b>same segment</b> — so the two ends of the bowtie are <b>EQUAL</b>: ∠C = ∠D.", af: "Albei hoeke staan op <b>dieselfde koord AB</b>, in <b>dieselfde segment</b> — so die twee punte van die strikdas is <b>GELYK</b>: ∠C = ∠D." },
+    { caption: { en: "Both angles stand on the <b>same chord AB</b>, in the <b>same segment</b> — so the two ends of the bowtie are <b>EQUAL</b>: ∠C = ∠D.", af: "Albei hoeke staan op <b>dieselfde koord AB</b>, in <b>dieselfde segment</b> — dus is die twee punte van die strikdas <b>GELYK</b>: ∠C = ∠D." },
       anim: "fade", persist: false,
       frag: ln(C, A, "cs-bow") + ln(D, B, "cs-bow") + ln(C, B, "cs-bow") + ln(D, A, "cs-bow") +
         angArc(C, A, B, "cs-eq", "55°") + angArc(D, A, B, "cs-eq", "55°") },

@@ -26,14 +26,14 @@ export const round = {
     { en: "Angles standing on the same chord AB, on the SAME side, are equal. Find the other angle on the same side as the marked one.",
       af: "Hoeke wat op dieselfde koord AB, aan DIESELFDE kant staan, is gelyk. Vind die ander hoek aan dieselfde kant as die gemerkte een." },
     { en: "So ∠APB = ∠AQB (same segment). An angle on the OTHER side of AB is the supplement — it adds to 180°, not equal.",
-      af: "Dus ∠APB = ∠AQB (dieselfde segment). 'n Hoek aan die ANDER kant van AB is die supplement — dit tel op tot 180°, nie gelyk nie." },
+      af: "Dus ∠APB = ∠AQB (∠e in dieselfde segment). 'n Hoek aan die ANDER kant van AB is die supplement — dit tel op tot 180°, nie gelyk nie." },
   ],
   questions: [
     { id: "r5q1", type: "tap", accent: AC,
       prompt: { en: "∠APB (marked x) and another angle stand on chord AB. Tap the angle EQUAL to x — same chord, same side.", af: "∠APB (gemerk x) en 'n ander hoek staan op koord AB. Klik op die hoek GELYK aan x — selfde koord, selfde kant." },
       diagram: bow(200, 340, 60, 120, 270, 70, 110, { p: "x" }),
       tap: { targets: [ { id: "q", kind: "angle", angleIndex: 1 }, { id: "r", kind: "angle", angleIndex: 2 } ], correctId: "q" },
-      answer: { en: "∠AQB = x (same segment). The angle at R is on the other side — it is the supplement.", af: "∠AQB = x (dieselfde segment). Die hoek by R is aan die ander kant — dit is die supplement." }, explainReason: "sameSeg" },
+      answer: { en: "∠AQB = x (same segment). The angle at R is on the other side — it is the supplement.", af: "∠AQB = x (∠e in dieselfde segment). Die hoek by R is aan die ander kant — dit is die supplement." }, explainReason: "sameSeg" },
 
     { id: "r5q2", type: "tap", accent: AC,
       prompt: { en: "Tap the angle equal to the marked angle x (subtended by AB on the same side).", af: "Klik op die hoek gelyk aan die gemerkte hoek x (deur AB op dieselfde kant onderspan)." },

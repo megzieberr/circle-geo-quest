@@ -78,7 +78,7 @@ export const round = {
   title: { en: "T1 discovery: line from the centre", af: "T1-ontdekking: lyn vanaf die middelpunt" },
   blurb: {
     en: "Prove a line from the centre bisects a chord — by building two congruent triangles.",
-    af: "Bewys 'n lyn vanaf die middelpunt halveer 'n koord — deur twee kongruente driehoeke te bou.",
+    af: "Bewys dat 'n lyn vanaf die middelpunt 'n koord halveer — deur twee kongruente driehoeke te bou.",
   },
   panels: [
 
@@ -104,11 +104,11 @@ export const round = {
       },
       reactWrong: {
         en: "Good guess — here's a hint: watch what happens the moment we join O to A and O to B.",
-        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons O aan A en O aan B verbind.",
+        af: "Goeie raaiskoot — hier's 'n wenk: kyk wat gebeur die oomblik wat ons OA en OB verbind.",
       },
       after: {
         en: "Two more lines are about to appear on this exact picture. Nothing else changes.",
-        af: "Twee meer lyne gaan nou-nou op hierdie presiese prentjie verskyn. Niks anders verander nie.",
+        af: "Nog twee lyne gaan nou-nou op presies hierdie prentjie verskyn. Niks anders verander nie.",
       },
     },
 
@@ -117,7 +117,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "The construction: two radii have appeared, OA and OB, tick-marked equal — every radius is the same length, no measuring needed. Look at the right angle already marked at M. Which test proves triangles OMA and OMB congruent?",
-        af: "Die konstruksie: twee radiusse het verskyn, OA en OB, gemerk as gelyk — elke radius is dieselfde lengte, geen meting nodig nie. Kyk na die regte hoek wat reeds by M gemerk is. Watter toets bewys driehoeke OMA en OMB kongruent?",
+        af: "Die konstruksie: twee radii het verskyn, OA en OB, gemerk as gelyk — elke radius is dieselfde lengte, geen meting nodig nie. Kyk na die regte hoek wat reeds by M gemerk is. Watter toets bewys dat driehoeke OMA en OMB kongruent is?",
       },
       diagram: FIG_CONSTRUCT,
       options: [
@@ -128,14 +128,14 @@ export const round = {
       ],
       hints: [
         { en: "Count what is actually marked on the diagram: one right angle in each triangle, and one pair of sides you know are equal because they're both radii.",
-          af: "Tel wat werklik op die diagram gemerk is: een regte hoek in elke driehoek, en een paar sye wat jy weet gelyk is omdat hulle albei radiusse is." },
+          af: "Tel wat werklik op die diagram gemerk is: een regte hoek in elke driehoek, en een paar sye wat jy weet gelyk is omdat hulle albei radii is." },
         { en: "OA and OB sit opposite the right angles — they are the hypotenuses, and they're marked equal. Right angle, Hypotenuse, Side: RHS.",
           af: "OA en OB sit teenoor die regte hoeke — hulle is die skuinssye, en hulle is gemerk as gelyk. Regte hoek, Skuinssy, Sy: RSS." },
       ],
       reason: "rhs",
       note: {
         en: "The right angle at M is marked in both triangles, and OA = OB because both are radii — that is the hypotenuse, matched. Two pieces of RHS down, with one more still to spot.",
-        af: "Die regte hoek by M is in albei driehoeke gemerk, en OA = OB omdat albei radiusse is — dit is die skuinssy, opgestel. Twee stukke van RSS klaar, met nog een om raak te sien.",
+        af: "Die regte hoek by M is in albei driehoeke gemerk, en OA = OB omdat albei radii is — dit is die skuinssy, gepaar. Twee stukke van RSS klaar, met nog een om raak te sien.",
       },
     },
 
@@ -155,14 +155,14 @@ export const round = {
       ],
       hints: [
         { en: "A shared side belongs to BOTH triangles at once. Trace triangle OMA with your finger, then trace OMB. Which segment did you draw twice?",
-          af: "'n Gedeelde sy behoort aan BEIDE driehoeke gelyktydig. Trek driehoek OMA met jou vinger, trek dan OMB. Watter segment het jy twee keer getrek?" },
+          af: "'n Gedeelde sy behoort aan BEIDE driehoeke gelyktydig. Trek driehoek OMA met jou vinger, trek dan OMB. Watter lynstuk het jy twee keer getrek?" },
         { en: "OM — the line from the centre itself. Triangle OMA uses it, and so does triangle OMB.",
           af: "OM — die lyn vanaf die middelpunt self. Driehoek OMA gebruik dit, en so ook driehoek OMB." },
       ],
       reason: "commonSide",
       note: {
         en: "OM belongs to both triangles — the same segment, walked twice, once from each side. Right angle, hypotenuse, and now a shared side: RHS is complete.",
-        af: "OM behoort aan albei driehoeke — dieselfde segment, twee keer geloop, een keer van elke kant af. Regte hoek, skuinssy, en nou 'n gedeelde sy: RSS is volledig.",
+        af: "OM behoort aan albei driehoeke — dieselfde lynstuk, twee keer geloop, een keer van elke kant af. Regte hoek, skuinssy, en nou 'n gedeelde sy: RSS is volledig.",
       },
     },
 
@@ -203,7 +203,7 @@ export const round = {
       diagram: FIG_CONSTRUCT,
       note: {
         en: "<b>Construct two radii, then prove the triangles congruent.</b><br><br>That one sentence is what you carry into the next picture — not the write-up, not the letters, just the move. Every time you see a line from a circle's centre meeting a chord, this is the first thing to reach for: join the centre to both ends of the chord, and let RHS do the rest.<br><br>Next: the exact same move, a rotated picture, and new letters — because the construction never cared what the points were called.",
-        af: "<b>Konstrueer twee radiusse, bewys dan die driehoeke kongruent.</b><br><br>Daardie een sin is wat jy na die volgende prentjie toe saamdra — nie die uitskryfwerk nie, nie die letters nie, net die stap. Elke keer wanneer jy 'n lyn van 'n sirkel se middelpunt sien wat 'n koord ontmoet, is dit die eerste ding om na te gryp: verbind die middelpunt aan albei ente van die koord, en laat RSS die res doen.<br><br>Volgende: presies dieselfde stap, 'n gedraaide prentjie, en nuwe letters — want die konstruksie het nooit omgegee wat die punte genoem word nie.",
+        af: "<b>Konstrueer twee radii, bewys dan die driehoeke kongruent.</b><br><br>Daardie een sin is wat jy na die volgende prentjie toe saamdra — nie die uitskryfwerk nie, nie die letters nie, net die stap. Elke keer wanneer jy 'n lyn van 'n sirkel se middelpunt sien wat 'n koord ontmoet, is dit die eerste ding om na te gryp: verbind die middelpunt met albei ente van die koord, en laat RSS die res doen.<br><br>Volgende: presies dieselfde stap, 'n gedraaide prentjie, en nuwe letters — want die konstruksie het nooit omgegee wat die punte genoem word nie.",
       },
     },
 

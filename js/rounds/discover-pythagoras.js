@@ -46,7 +46,7 @@ export const round = {
       prompt: { en: "The half-chord is only half the story", af: "Die halfkoord is net die helfte van die storie" },
       diagram: TRI,
       sentence: [
-        { en: "AM = 4, and the centre bisects the chord, so the WHOLE chord AB = 2 × 4 = ", af: "AM = 4, en die middelpunt halveer die koord, dus die HELE koord AB = 2 × 4 = " },
+        { en: "AM = 4, and the centre bisects the chord, so the WHOLE chord AB = 2 × 4 = ", af: "AM = 4, en die middelpunt halveer die koord, dus is die HELE koord AB = 2 × 4 = " },
         { kind: "num", answer: 8 },
         { en: ".", af: "." },
       ],

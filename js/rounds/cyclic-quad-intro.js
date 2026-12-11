@@ -12,7 +12,7 @@ export const round = {
   blurb: { en: "Meet the shape before you unlock its secrets.", af: "Leer die vorm ken voor jy sy geheime oopsluit." },
   panels: [
     { type: "note",
-      prompt: { en: "A special four-sided shape", af: "'n Spesiale vierkantige vorm" },
+      prompt: { en: "A special four-sided shape", af: "'n Spesiale viersydige vorm" },
       diagram: QUAD,
       note: { en: "A <b>cyclic quadrilateral</b> is a four-sided shape with <b>all four vertices (corners) on the circle</b> — like ABCD here. \"Cyclic\" comes from \"circle\": the corners lie on a circle.", af: "'n <b>Koordevierhoek</b> is 'n viersydige vorm met <b>al vier hoekpunte op die sirkel</b> — soos ABCD hier. Die hoekpunte lê op 'n sirkel." } },
 
@@ -25,7 +25,7 @@ export const round = {
         { text: { en: "A quadrilateral with four equal sides", af: "'n Vierhoek met vier gelyke sye" } },
       ],
       hints: [
-        { en: "The word 'cyclic' is the clue. Where must every corner lie?", af: "Die woord 'koorde/siklies' is die leidraad. Waar moet elke hoekpunt lê?" },
+        { en: "The word 'cyclic' is the clue. Where must every corner lie?", af: "Die woord 'koorde' in 'koordevierhoek' is die leidraad. Waar moet elke hoekpunt lê?" },
       ],
       note: { en: "Exactly — <b>all four</b> vertices must be on the circle. If even one corner is off the circle, it is not cyclic.", af: "Presies — <b>al vier</b> hoekpunte moet op die sirkel wees. As selfs een hoekpunt van die sirkel af is, is dit nie 'n koordevierhoek nie." } },
 

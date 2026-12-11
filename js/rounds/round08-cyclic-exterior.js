@@ -35,7 +35,7 @@ export const round = {
         chords: [["A", "B"], ["B", "C"], ["C", "D"], ["D", "A"], ["B", "E"]],
         angles: [ { at: "B", legs: ["E", "C"], t: "85°", o: { v: 80 } }, { at: "D", legs: ["A", "C"], t: "x", o: { v: 80 } } ] },
       options: [ { text: "85°", correct: true }, { text: "95°" }, { text: "170°" }, { text: "42,5°" } ],
-      answer: { en: "∠D = ∠EBC = 85° (exterior = interior opposite).", af: "∠D = ∠EBC = 85° (buitehoek = teenoorstaande binnehoek)." }, explainReason: "cyclicExt" },
+      answer: { en: "∠D = ∠EBC = 85° (exterior = interior opposite).", af: "∠D = ∠EBC = 85° (buite ∠ van kvh)." }, explainReason: "cyclicExt" },
 
     { id: "r8q3", type: "reason", accent: AC,
       prompt: { en: "Why does the exterior angle ∠EBC equal the interior angle ∠D?", af: "Hoekom is die buitehoek ∠EBC gelyk aan die binnehoek ∠D?" },
@@ -78,7 +78,7 @@ export const round = {
         chords: [["A", "B"], ["B", "C"], ["C", "D"], ["D", "A"], ["D", "F"]],
         angles: [ { at: "D", legs: ["F", "A"], t: "95°", o: { v: 95 } }, { at: "B", legs: ["A", "C"], t: "x", o: { v: 95 } } ] },
       options: [ { text: "95°", correct: true }, { text: "85°" }, { text: "105°" }, { text: "75°" } ],
-      answer: { en: "∠B = 95° (exterior = interior opposite).", af: "∠B = 95° (buitehoek = teenoorstaande binnehoek)." }, explainReason: "cyclicExt" },
+      answer: { en: "∠B = 95° (exterior = interior opposite).", af: "∠B = 95° (buite ∠ van kvh)." }, explainReason: "cyclicExt" },
 
     { id: "r8q8", type: "calc-mc", accent: AC,
       prompt: { en: "AB is extended to E. The exterior angle ∠EBC = 80°. Find the interior opposite angle ∠ADC.", af: "AB is verleng tot by E. Die buitehoek ∠EBC = 80°. Bereken die teenoorstaande binnehoek ∠ADC." },
@@ -86,7 +86,7 @@ export const round = {
         chords: [["A", "B"], ["B", "C"], ["C", "D"], ["D", "A"], ["B", "E"]],
         angles: [ { at: "B", legs: ["E", "C"], t: "80°", o: { v: 80 } }, { at: "D", legs: ["A", "C"], t: "x", o: { v: 80 } } ] },
       options: [ { text: "80°", correct: true }, { text: "100°" }, { text: "90°" }, { text: "160°" } ],
-      answer: { en: "∠ADC = ∠EBC = 80° (exterior = interior opposite).", af: "∠ADC = ∠EBC = 80° (buitehoek = teenoorstaande binnehoek)." }, explainReason: "cyclicExt" },
+      answer: { en: "∠ADC = ∠EBC = 80° (exterior = interior opposite).", af: "∠ADC = ∠EBC = 80° (buite ∠ van kvh)." }, explainReason: "cyclicExt" },
 
     { id: "r8q9", type: "yesno", accent: AC,
       prompt: { en: "CD is extended to F. Is the exterior angle ∠FDA equal to the interior opposite angle ∠B?", af: "CD is verleng tot by F. Is die buitehoek ∠FDA gelyk aan die teenoorstaande binnehoek ∠B?" },

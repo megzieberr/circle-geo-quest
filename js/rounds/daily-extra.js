@@ -21,32 +21,32 @@ export const round = {
   questions: [
     // 1 — isosceles radii: given the centre angle, find a base angle
     { id: "dx1", type: "calc-mc", accent: G1, reasonCode: "isosBase",
-      prompt: { en: "O is the centre, so OA = OB (radii). If ∠AOB = 80°, find x = ∠OBA.", af: "O is die middelpunt, dus OA = OB (radiusse). As ∠AOB = 80°, bereken x = ∠OBA." },
+      prompt: { en: "O is the centre, so OA = OB (radii). If ∠AOB = 80°, find x = ∠OBA.", af: "O is die middelpunt, dus OA = OB (radii). As ∠AOB = 80°, bereken x = ∠OBA." },
       diagram: { O: true, pts: { A: 150, B: 70 }, chords: [["O", "A"], ["O", "B"], ["A", "B"]],
         angles: [ { at: "O", legs: ["A", "B"], t: "80°", o: { v: 80 } }, { at: "B", legs: ["O", "A"], t: "x", o: { v: 50, r: 40 } } ] },
       options: [ { text: "50°", correct: true }, { text: "40°" }, { text: "80°" }, { text: "100°" } ],
-      answer: { en: "OA = OB (radii), so △OAB is isosceles: x = (180° − 80°) ÷ 2 = 50°.", af: "OA = OB (radiusse), dus △OAB is gelykbenig: x = (180° − 80°) ÷ 2 = 50°." },
+      answer: { en: "OA = OB (radii), so △OAB is isosceles: x = (180° − 80°) ÷ 2 = 50°.", af: "OA = OB (radii), dus is △OAB gelykbenig: x = (180° − 80°) ÷ 2 = 50°." },
       explainReason: "isosBase",
       hints: [
         { en: "OA and OB are both radii, so △OAB is isosceles — the two base angles (∠OAB and ∠OBA) are equal.",
-          af: "OA en OB is albei radiusse, dus △OAB is gelykbenig — die twee basishoeke (∠OAB en ∠OBA) is gelyk." },
+          af: "OA en OB is albei radii, dus is △OAB gelykbenig — die twee basishoeke (∠OAB en ∠OBA) is gelyk." },
         { en: "The three angles add to 180°. Take ∠AOB off 180° and halve what's left.",
           af: "Die drie hoeke is saam 180°. Trek ∠AOB van 180° af en halveer wat oorbly." },
       ] },
 
     // 2 — centre = 2 × circumference, THEN isosceles radii
     { id: "dx2", type: "calc-mc", accent: G1, reasonCode: "centreDouble",
-      prompt: { en: "O is the centre and ∠APB = 40° at the circumference. OA and OB are radii. Find x = ∠OAB.", af: "O is die middelpunt en ∠APB = 40° by die omtrek. OA en OB is radiusse. Bereken x = ∠OAB." },
+      prompt: { en: "O is the centre and ∠APB = 40° at the circumference. OA and OB are radii. Find x = ∠OAB.", af: "O is die middelpunt en ∠APB = 40° by die omtrek. OA en OB is radii. Bereken x = ∠OAB." },
       diagram: { O: true, pts: { A: 160, B: 80, P: 300 }, chords: [["O", "A"], ["O", "B"], ["P", "A"], ["P", "B"], ["A", "B"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "40°", o: { v: 40 } }, { at: "A", legs: ["O", "B"], t: "x", o: { v: 50, r: 40 } } ] },
       options: [ { text: "50°", correct: true }, { text: "40°" }, { text: "80°" }, { text: "100°" } ],
-      answer: { en: "∠AOB = 2 × 40° = 80° (centre = 2 × circumference); then OA = OB gives x = (180° − 80°) ÷ 2 = 50°.", af: "∠AOB = 2 × 40° = 80° (middelpunt = 2 × omtrek); dan gee OA = OB: x = (180° − 80°) ÷ 2 = 50°." },
+      answer: { en: "∠AOB = 2 × 40° = 80° (centre = 2 × circumference); then OA = OB gives x = (180° − 80°) ÷ 2 = 50°.", af: "∠AOB = 2 × 40° = 80° (Mdpt∠ = 2 × Omtreks∠); dan gee OA = OB: x = (180° − 80°) ÷ 2 = 50°." },
       explainReason: "centreDouble",
       hints: [
         { en: "First find the centre angle: ∠AOB = 2 × ∠APB (angle at centre = 2 × angle at circumference).",
-          af: "Vind eers die middelpuntshoek: ∠AOB = 2 × ∠APB (middelpuntshoek = 2 × omtrekshoek)." },
+          af: "Vind eers die middelpuntshoek: ∠AOB = 2 × ∠APB (Mdpt∠ = 2 × Omtreks∠)." },
         { en: "Now OA = OB (radii), so △OAB is isosceles: x = (180° − ∠AOB) ÷ 2.",
-          af: "Nou is OA = OB (radiusse), dus △OAB is gelykbenig: x = (180° − ∠AOB) ÷ 2." },
+          af: "Nou is OA = OB (radii), dus is △OAB gelykbenig: x = (180° − ∠AOB) ÷ 2." },
       ] },
 
     // 3 — angle in a semicircle (90°) THEN angle sum of triangle
@@ -55,11 +55,11 @@ export const round = {
       diagram: { O: true, pts: { A: 180, B: 0, P: 110 }, chords: [["A", "B"], ["A", "P"], ["B", "P"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "", o: { v: 90, mark: 1 } }, { at: "B", legs: ["A", "P"], t: "35°", o: { v: 35 } }, { at: "A", legs: ["B", "P"], t: "x", o: { v: 55 } } ] },
       options: [ { text: "55°", correct: true }, { text: "45°" }, { text: "35°" }, { text: "65°" } ],
-      answer: { en: "∠APB = 90° (angle in a semicircle), so x = 180° − 90° − 35° = 55°.", af: "∠APB = 90° (hoek in 'n halfsirkel), dus x = 180° − 90° − 35° = 55°." },
+      answer: { en: "∠APB = 90° (angle in a semicircle), so x = 180° − 90° − 35° = 55°.", af: "∠APB = 90° (∠e in semi ⊙), dus x = 180° − 90° − 35° = 55°." },
       explainReason: "semiCircle",
       hints: [
         { en: "AB is a diameter, so ∠APB = 90° (angle in a semicircle).",
-          af: "AB is 'n middellyn, dus ∠APB = 90° (hoek in 'n halfsirkel)." },
+          af: "AB is 'n middellyn, dus ∠APB = 90° (∠e in semi ⊙)." },
         { en: "The angles of △ABP add to 180°. Take away 90° and the 35° you're given.",
           af: "Die hoeke van △ABP is saam 180°. Trek 90° en die gegewe 35° af." },
       ] },
@@ -101,11 +101,11 @@ export const round = {
       diagram: { pts: { A: 206, B: 334, P: 60, Q: 120 }, chords: [["A", "B"], ["A", "P"], ["B", "P"], ["A", "Q"], ["B", "Q"]],
         angles: [ { at: "P", legs: ["A", "B"], t: "2x", o: { v: 64 } }, { at: "Q", legs: ["A", "B"], t: "64°", o: { v: 64 } } ] },
       options: [ { text: "32°", correct: true }, { text: "64°" }, { text: "128°" }, { text: "40°" } ],
-      answer: { en: "Same segment ⇒ ∠APB = ∠AQB, so 2x = 64°, giving x = 32°.", af: "Dieselfde segment ⇒ ∠APB = ∠AQB, dus 2x = 64°, wat x = 32° gee." },
+      answer: { en: "Same segment ⇒ ∠APB = ∠AQB, so 2x = 64°, giving x = 32°.", af: "∠e in dieselfde segment ⇒ ∠APB = ∠AQB, dus 2x = 64°, wat x = 32° gee." },
       explainReason: "sameSeg",
       hints: [
         { en: "P and Q stand on the same chord AB on the same side, so ∠APB = ∠AQB (same segment).",
-          af: "P en Q staan op dieselfde koord AB aan dieselfde kant, dus ∠APB = ∠AQB (dieselfde segment)." },
+          af: "P en Q staan op dieselfde koord AB aan dieselfde kant, dus ∠APB = ∠AQB (∠e in dieselfde segment)." },
         { en: "Set 2x = 64° and solve for x.",
           af: "Stel 2x = 64° en los vir x op." },
       ] },
@@ -146,11 +146,11 @@ export const round = {
       diagram: { h: 284, cx: 160, cy: 94, R: 58, pts: { T: 340, S: 216 }, ext: [{ name: "P", t: ["T", "S"] }], chords: [["T", "S"]],
         angles: [ { at: "P", legs: ["T", "S"], t: "56°", o: { v: 56 } }, { at: "T", legs: ["P", "S"], t: "x", o: { v: 62 } } ] },
       options: [ { text: "62°", correct: true }, { text: "56°" }, { text: "124°" }, { text: "68°" } ],
-      answer: { en: "PT = PS (tangents from one point), so △PTS is isosceles: x = (180° − 56°) ÷ 2 = 62°.", af: "PT = PS (raaklyne vanaf een punt), dus △PTS is gelykbenig: x = (180° − 56°) ÷ 2 = 62°." },
+      answer: { en: "PT = PS (tangents from one point), so △PTS is isosceles: x = (180° − 56°) ÷ 2 = 62°.", af: "PT = PS (raaklyne vanaf dieselfde punt), dus is △PTS gelykbenig: x = (180° − 56°) ÷ 2 = 62°." },
       explainReason: "isosBase",
       hints: [
         { en: "Two tangents from the same point are equal: PT = PS, so △PTS is isosceles.",
-          af: "Twee raaklyne vanaf dieselfde punt is gelyk: PT = PS, dus △PTS is gelykbenig." },
+          af: "Twee raaklyne vanaf dieselfde punt is gelyk: PT = PS, dus is △PTS gelykbenig." },
         { en: "The two base angles are equal and the three add to 180°: x = (180° − 56°) ÷ 2.",
           af: "Die twee basishoeke is gelyk en die drie tel op tot 180°: x = (180° − 56°) ÷ 2." },
       ] },
@@ -165,7 +165,7 @@ export const round = {
       explainReason: "isosBase",
       hints: [
         { en: "OA = OB (radii), so the two base angles are equal: ∠OBA = ∠OAB = 35°.",
-          af: "OA = OB (radiusse), dus die twee basishoeke is gelyk: ∠OBA = ∠OAB = 35°." },
+          af: "OA = OB (radii), dus is die twee basishoeke gelyk: ∠OBA = ∠OAB = 35°." },
         { en: "The three angles of △OAB add to 180°: x = 180° − 35° − 35°.",
           af: "Die drie hoeke van △OAB is saam 180°: x = 180° − 35° − 35°." },
       ] },
@@ -180,7 +180,7 @@ export const round = {
       explainReason: "isosBase",
       hints: [
         { en: "PT = PS (tangents from one point), so the base angles are equal: ∠PST = ∠PTS = 64°.",
-          af: "PT = PS (raaklyne vanaf een punt), dus die basishoeke is gelyk: ∠PST = ∠PTS = 64°." },
+          af: "PT = PS (raaklyne vanaf dieselfde punt), dus is die basishoeke gelyk: ∠PST = ∠PTS = 64°." },
         { en: "The three angles of △PTS add to 180°: x = 180° − 64° − 64°.",
           af: "Die drie hoeke van △PTS is saam 180°: x = 180° − 64° − 64°." },
       ] },
@@ -191,13 +191,13 @@ export const round = {
       diagram: { O: true, pts: { A: 150, B: 30, P: 250, Q: 290 }, chords: [["O", "A"], ["O", "B"], ["P", "A"], ["P", "B"], ["Q", "A"], ["Q", "B"]],
         angles: [ { at: "O", legs: ["A", "B"], t: "120°", o: { v: 120 } }, { at: "Q", legs: ["A", "B"], t: "x", o: { v: 60 } } ] },
       options: [ { text: "60°", correct: true }, { text: "120°" }, { text: "240°" }, { text: "30°" } ],
-      answer: { en: "∠APB = 120° ÷ 2 = 60° (centre = 2 × circumference); ∠AQB = ∠APB = 60° (same segment).", af: "∠APB = 120° ÷ 2 = 60° (middelpunt = 2 × omtrek); ∠AQB = ∠APB = 60° (dieselfde segment)." },
+      answer: { en: "∠APB = 120° ÷ 2 = 60° (centre = 2 × circumference); ∠AQB = ∠APB = 60° (same segment).", af: "∠APB = 120° ÷ 2 = 60° (Mdpt∠ = 2 × Omtreks∠); ∠AQB = ∠APB = 60° (∠e in dieselfde segment)." },
       explainReason: "centreDouble",
       hints: [
         { en: "The angle at the circumference is half the centre angle: ∠APB = 120° ÷ 2.",
           af: "Die omtrekshoek is die helfte van die middelpuntshoek: ∠APB = 120° ÷ 2." },
         { en: "Q is on the same arc as P, so ∠AQB = ∠APB (angles in the same segment).",
-          af: "Q is op dieselfde boog as P, dus ∠AQB = ∠APB (hoeke in dieselfde segment)." },
+          af: "Q is op dieselfde boog as P, dus ∠AQB = ∠APB (∠e in dieselfde segment)." },
       ] },
 
     // ===== BATCH 2 — tangent-heavy + reflex (filling the gaps) =====
@@ -238,7 +238,7 @@ export const round = {
       explainReason: "tanChord",
       hints: [
         { en: "The tangent-chord angle equals ∠TPA in the alternate segment: ∠TPA = 64°.", af: "Die raaklyn-koord-hoek is gelyk aan ∠TPA in die oorstaande segment: ∠TPA = 64°." },
-        { en: "Q is on the OTHER side of chord TA, so ∠TQA is the supplement: x = 180° − 64°.", af: "Q is aan die ANDER kant van koord TA, dus ∠TQA is die supplement: x = 180° − 64°." },
+        { en: "Q is on the OTHER side of chord TA, so ∠TQA is the supplement: x = 180° − 64°.", af: "Q is aan die ANDER kant van koord TA, dus is ∠TQA die supplement: x = 180° − 64°." },
       ] },
 
     // 16 — tangent ⊥ radius: split the right angle (given the radius part)
@@ -256,7 +256,7 @@ export const round = {
 
     // 17 — two tangents + two radii: the centre angle (∠O + ∠P = 180°)
     { id: "dx17", type: "calc-mc", accent: G3, reasonCode: "tanRadius",
-      prompt: { en: "PT and PS are tangents from P, and OT, OS are radii. If ∠TPS = 50°, find x = ∠TOS.", af: "PT en PS is raaklyne vanaf P, en OT, OS is radiusse. As ∠TPS = 50°, bereken x = ∠TOS." },
+      prompt: { en: "PT and PS are tangents from P, and OT, OS are radii. If ∠TPS = 50°, find x = ∠TOS.", af: "PT en PS is raaklyne vanaf P, en OT, OS is radii. As ∠TPS = 50°, bereken x = ∠TOS." },
       diagram: { O: true, h: 284, cx: 160, cy: 150, R: 70, pts: { T: 320, S: 190 }, ext: [{ name: "P", t: ["T", "S"] }], chords: [["O", "T"], ["O", "S"]],
         angles: [ { at: "P", legs: ["T", "S"], t: "50°", o: { v: 50 } }, { at: "O", legs: ["T", "S"], t: "x", o: { v: 130 } } ] },
       options: [ { text: "130°", correct: true }, { text: "50°" }, { text: "100°" }, { text: "65°" } ],
@@ -276,7 +276,7 @@ export const round = {
       answer: { en: "∠DTU = 90° (tan ⊥ diameter), so x = 90° − 65° = 25°.", af: "∠DTU = 90° (raaklyn ⊥ middellyn), dus x = 90° − 65° = 25°." },
       explainReason: "tanDiameter",
       hints: [
-        { en: "TD is a diameter (a radius), so the tangent meets it at 90°: ∠DTU = 90°.", af: "TD is 'n middellyn ('n radius), dus die raaklyn ontmoet dit teen 90°: ∠DTU = 90°." },
+        { en: "TD is a diameter (a radius), so the tangent meets it at 90°: ∠DTU = 90°.", af: "TD is 'n middellyn (dit gaan deur O, langs die radius OT), dus ontmoet die raaklyn dit teen 90°: ∠DTU = 90°." },
         { en: "∠DTC and ∠CTU split that 90°, so x = 90° − 65°.", af: "∠DTC en ∠CTU verdeel daardie 90°, dus x = 90° − 65°." },
       ] },
 
@@ -321,7 +321,7 @@ export const round = {
 
     // 22 — tan-chord, then triangle, for a base angle of the triangle
     { id: "dx22", type: "calc-mc", accent: G3, reasonCode: "tanChord",
-      prompt: { en: "STU is a tangent at T. The tangent-chord angle ∠UTA = 49° and the apex ∠ATB = 74°. Find x = ∠TAB.", af: "STU is 'n raaklyn by T. Die raaklyn-koord-hoek ∠UTA = 49° en die apeks ∠ATB = 74°. Bereken x = ∠TAB." },
+      prompt: { en: "STU is a tangent at T. The tangent-chord angle ∠UTA = 49° and the apex ∠ATB = 74°. Find x = ∠TAB.", af: "STU is 'n raaklyn by T. Die raaklyn-koord-hoek ∠UTA = 49° en die tophoek ∠ATB = 74°. Bereken x = ∠TAB." },
       diagram: { pts: { T: 270, A: 8, B: 156 }, tang: [{ at: "T", lab: ["S", "U"] }], chords: [["T", "A"], ["T", "B"], ["A", "B"]],
         angles: [ { at: "T", legs: ["tg+", "A"], t: "49°", o: { v: 49 } }, { at: "T", legs: ["A", "B"], t: "74°", o: { v: 74 } }, { at: "A", legs: ["T", "B"], t: "x", o: { v: 57 } } ] },
       options: [ { text: "57°", correct: true }, { text: "49°" }, { text: "74°" }, { text: "64°" } ],
@@ -338,10 +338,10 @@ export const round = {
       diagram: { O: true, pts: { A: 160, B: 60 }, chords: [["O", "A"], ["O", "B"], ["A", "B"]],
         angles: [ { at: "O", legs: ["A", "B"], t: "100°", o: { v: 100 } }, { at: "A", legs: ["O", "B"], t: "x", o: { v: 40, r: 40 } } ] },
       options: [ { text: "40°", correct: true }, { text: "50°" }, { text: "80°" }, { text: "100°" } ],
-      answer: { en: "OA = OB (radii), so x = (180° − 100°) ÷ 2 = 40°.", af: "OA = OB (radiusse), dus x = (180° − 100°) ÷ 2 = 40°." },
+      answer: { en: "OA = OB (radii), so x = (180° − 100°) ÷ 2 = 40°.", af: "OA = OB (radii), dus x = (180° − 100°) ÷ 2 = 40°." },
       explainReason: "isosBase",
       hints: [
-        { en: "OA = OB are radii, so △OAB is isosceles — the two base angles are equal.", af: "OA = OB is radiusse, dus △OAB is gelykbenig — die twee basishoeke is gelyk." },
+        { en: "OA = OB are radii, so △OAB is isosceles — the two base angles are equal.", af: "OA en OB is radii, dus is △OAB gelykbenig — die twee basishoeke is gelyk." },
         { en: "The three angles add to 180°: x = (180° − 100°) ÷ 2.", af: "Die drie hoeke is saam 180°: x = (180° − 100°) ÷ 2." },
       ] },
 
@@ -354,7 +354,7 @@ export const round = {
       answer: { en: "PT = PS, so ∠PST = ∠PTS = 70°; x = 180° − 70° − 70° = 40°.", af: "PT = PS, dus ∠PST = ∠PTS = 70°; x = 180° − 70° − 70° = 40°." },
       explainReason: "isosBase",
       hints: [
-        { en: "PT = PS (tangents from one point), so the base angles are equal: ∠PST = ∠PTS = 70°.", af: "PT = PS (raaklyne vanaf een punt), dus die basishoeke is gelyk: ∠PST = ∠PTS = 70°." },
+        { en: "PT = PS (tangents from one point), so the base angles are equal: ∠PST = ∠PTS = 70°.", af: "PT = PS (raaklyne vanaf dieselfde punt), dus is die basishoeke gelyk: ∠PST = ∠PTS = 70°." },
         { en: "The three angles of △PTS add to 180°: x = 180° − 70° − 70°.", af: "Die drie hoeke van △PTS is saam 180°: x = 180° − 70° − 70°." },
       ] },
   ],

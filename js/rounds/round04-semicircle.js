@@ -8,7 +8,7 @@ const AC = "#4263eb";
    angle sum of triangle APB. */
 const findThird = [
   { en: "AB is a diameter, so ∠APB = 90° (angle in a semicircle).",
-    af: "AB is 'n middellyn, dus ∠APB = 90° (hoek in 'n halfsirkel)." },
+    af: "AB is 'n middellyn, dus is ∠APB = 90° (∠e in semi ⊙)." },
   { en: "The three angles of triangle APB add up to 180°. Take away 90° and the angle you're given.",
     af: "Die drie hoeke van driehoek APB is saam 180°. Trek 90° en die gegewe hoek af." },
 ];
@@ -16,14 +16,14 @@ const findThird = [
 export const round = {
   id: "r4", n: 4, accent: AC,
   title: { en: "Angle in a semicircle", af: "Hoek in 'n halfsirkel" },
-  blurb: { en: "A diameter subtends 90° at the circumference.", af: "’n Middellyn onderspan 90° by die omtrek." },
+  blurb: { en: "A diameter subtends 90° at the circumference.", af: "'n Middellyn onderspan 90° by die omtrek." },
   reasonCode: "semiCircle",
   questionsPerPlay: 10,
   defaultHints: [
     { en: "Look at chord AB — does it pass through the centre O? Only a diameter gives a right angle at P.",
       af: "Kyk na koord AB — gaan dit deur die middelpunt O? Net 'n middellyn gee 'n regte hoek by P." },
     { en: "If AB is a diameter, then ∠APB = 90° (angle in a semicircle). If AB is just a chord, it is not 90°.",
-      af: "As AB 'n middellyn is, dan is ∠APB = 90° (hoek in 'n halfsirkel). As AB net 'n koord is, is dit nie 90° nie." },
+      af: "As AB 'n middellyn is, dan is ∠APB = 90° (∠e in semi ⊙). As AB net 'n koord is, is dit nie 90° nie." },
   ],
   questions: [
     { id: "r4q1", type: "yesno", accent: AC,

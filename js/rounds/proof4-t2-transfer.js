@@ -555,7 +555,7 @@ export const round = {
       diagram: FIG_REFLEX_CLAIM,
       options: [
         { text: { en: "Extend PO straight through O until it meets the circle again, at Q", af: "Verleng PO reguit deur O totdat dit weer die sirkel ontmoet, by Q" }, correct: true },
-        { text: { en: "Join A directly to B and work inside triangle APB instead", af: "Verbind A direk aan B en werk eerder binne driehoek APB" } },
+        { text: { en: "Join A directly to B and work inside triangle APB instead", af: "Verbind AB direk en werk eerder binne driehoek APB" } },
         { text: { en: "Measure ∠AOB directly with a protractor and compare it to ∠APB", af: "Meet ∠AOB direk met 'n gradeboog en vergelyk dit met ∠APB" } },
         { text: { en: "Construct a tangent to the circle at P and work from that instead", af: "Konstrueer 'n raaklyn aan die sirkel by P en werk daarvandaan verder" } },
       ],
@@ -622,7 +622,7 @@ export const round = {
       },
       diagram: FIG_BOWTIE_BARE,
       options: [
-        { text: { en: "OC, OA and OB are all radii of the same circle", af: "OC, OA en OB is almal radiusse van dieselfde sirkel" }, correct: true },
+        { text: { en: "OC, OA and OB are all radii of the same circle", af: "OC, OA en OB is almal radii van dieselfde sirkel" }, correct: true },
         { text: { en: "CA and CB happen to look about the same length in this picture", af: "CA en CB lyk toevallig omtrent dieselfde lengte in hierdie prentjie" } },
         { text: { en: "∠OCA and ∠OCB are vertically opposite, so their arms must match", af: "∠OCA en ∠OCB is regoorstaande hoeke, dus moet hulle arms ooreenstem" } },
         { text: { en: "OD is a diameter, so OC must equal half of OD", af: "OD is 'n middellyn, dus moet OC gelyk wees aan die helfte van OD" } },
@@ -631,12 +631,12 @@ export const round = {
         { en: "Ignore how anything LOOKS on screen — a proof needs a reason true everywhere. What do you know for certain about O (the centre) and C, A, B (all on the circle)?",
           af: "Ignoreer hoe enigiets op die skerm LYK — 'n bewys benodig 'n rede wat orals waar is. Wat weet jy vir seker van O (die middelpunt) en C, A, B (almal op die sirkel)?" },
         { en: "O is the centre and C, A, B are all on the circle, so OC, OA and OB are all radii — always equal, by definition, no matter where A and B sit relative to CD.",
-          af: "O is die middelpunt en C, A, B is almal op die sirkel, dus is OC, OA en OB almal radiusse — altyd gelyk, per definisie, ongeag waar A en B relatief tot CD sit." },
+          af: "O is die middelpunt en C, A, B is almal op die sirkel, dus is OC, OA en OB almal radii — altyd gelyk, per definisie, ongeag waar A en B relatief tot CD sit." },
       ],
       reason: "radii",
       note: {
         en: "OC, OA and OB are radii of the same circle — the identical fact that built every isosceles triangle in this theorem so far, unaffected by where A and B happen to sit. That's what makes triangle OCA isosceles (OC = OA) and triangle OCB isosceles (OC = OB).",
-        af: "OC, OA en OB is radiusse van dieselfde sirkel — dieselfde feit wat elke gelykbenige driehoek in hierdie stelling tot dusver gebou het, ongeag waar A en B toevallig sit. Dit is wat driehoek OCA gelykbenig maak (OC = OA) en driehoek OCB gelykbenig maak (OC = OB).",
+        af: "OC, OA en OB is radii van dieselfde sirkel — dieselfde feit wat elke gelykbenige driehoek in hierdie stelling tot dusver gebou het, ongeag waar A en B toevallig sit. Dit is wat driehoek OCA gelykbenig maak (OC = OA) en driehoek OCB gelykbenig maak (OC = OB).",
       },
     },
 
@@ -690,7 +690,7 @@ export const round = {
       reason: "triExt",
       note: {
         en: "The exterior angle of a triangle equals the sum of its two remote interior angles. For triangle OCA those are ∠OCA and ∠OAC — both x — so AÔD = x + x = 2x. The same reasoning is about to run again on the second triangle.",
-        af: "Die buitehoek van 'n driehoek is gelyk aan die som van sy twee ver binnehoeke. Vir driehoek OCA is dit ∠OCA en ∠OAC — albei x — dus AÔD = x + x = 2x. Dieselfde redenasie gaan nou-nou weer op die tweede driehoek loop.",
+        af: "Die buitehoek van 'n driehoek is gelyk aan die som van sy twee ver binnehoeke. Vir driehoek OCA is dit ∠OCA en ∠OAC — albei x — dus AÔD = x + x = 2x. Dieselfde redenasie gaan nou-nou weer op die tweede driehoek toegepas word.",
       },
     },
 
@@ -744,7 +744,7 @@ export const round = {
       reason: "triExt",
       note: {
         en: "BÔD = y + y = 2y, the same exterior angle theorem that gave AÔD = 2x on the other triangle. Both doubled wedges are now marked at O — and they overlap, because A and B sit on the same side of CD. Next: what to do with two overlapping wedges.",
-        af: "BÔD = y + y = 2y, dieselfde buitehoekstelling wat AÔD = 2x op die ander driehoek gegee het. Albei verdubbelde stukke is nou by O gemerk — en hulle oorvleuel, want A en B sit aan dieselfde kant van CD. Volgende: wat om met twee oorvleuelende stukke te doen.",
+        af: "BÔD = y + y = 2y, dieselfde buitehoekstelling wat AÔD = 2x op die ander driehoek gegee het. Albei verdubbelde stukke is nou by O gemerk — en hulle oorvleuel, want A en B sit aan dieselfde kant van CD. Volgende: wat doen jy met twee oorvleuelende stukke?",
       },
     },
 
@@ -760,11 +760,11 @@ export const round = {
         { text: { en: "Subtract: ∠AOB = BÔD − AÔD = 2y − 2x = 2(y − x)", af: "Trek af: ∠AOB = BÔD − AÔD = 2y − 2x = 2(y − x)" }, correct: true },
         { text: { en: "Add: ∠AOB = BÔD + AÔD = 2y + 2x = 2(y + x)", af: "Tel bymekaar: ∠AOB = BÔD + AÔD = 2y + 2x = 2(y + x)" } },
         { text: { en: "They must be equal, so ∠AOB = 2x − 2x = 0", af: "Hulle moet gelyk wees, dus ∠AOB = 2x − 2x = 0" } },
-        { text: { en: "Average them: ∠AOB = (2y + 2x) ÷ 2 = x + y", af: "Vind die gemiddeld: ∠AOB = (2y + 2x) ÷ 2 = x + y" } },
+        { text: { en: "Average them: ∠AOB = (2y + 2x) ÷ 2 = x + y", af: "Vind die gemiddelde: ∠AOB = (2y + 2x) ÷ 2 = x + y" } },
       ],
       hints: [
         { en: "Picture two wedges sharing the same starting edge (OD), one tucked entirely inside the other. What's left over once you take the small one away from the big one?",
-          af: "Verbeel jou twee stukke wat dieselfde beginrand (OD) deel, een heeltemal binne die ander. Wat bly oor sodra jy die klein een van die groot een af wegneem?" },
+          af: "Verbeel jou twee stukke wat dieselfde beginrand (OD) deel, een heeltemal binne die ander. Wat bly oor sodra jy die klein een van die groot een wegneem?" },
         { en: "∠AOB is exactly the LEFTOVER sliver between the two overlapping wedges — the big one (BÔD) minus the small one (AÔD) it contains: BÔD − AÔD = 2y − 2x.",
           af: "∠AOB is presies die OORBLYWENDE stukkie tussen die twee oorvleuelende stukke — die groot een (BÔD) minus die klein een (AÔD) wat dit bevat: BÔD − AÔD = 2y − 2x." },
       ],
@@ -791,7 +791,7 @@ export const round = {
       ],
       hints: [
         { en: "Both proofs end the same way: [angle at circumference] = half of [the same 108°]. If two things both equal half of the exact same number, how do they compare to each other?",
-          af: "Albei bewyse eindig dieselfde manier: [hoek by omtrek] = die helfte van [dieselfde 108°]. As twee dinge albei gelyk is aan die helfte van presies dieselfde getal, hoe vergelyk hulle met mekaar?" },
+          af: "Albei bewyse eindig op dieselfde manier: [hoek by omtrek] = die helfte van [dieselfde 108°]. As twee dinge albei gelyk is aan die helfte van presies dieselfde getal, hoe vergelyk hulle met mekaar?" },
         { en: "Half of 108° is 54°, twice over — once from E's proof, once from F's. ∠AEB = ∠AFB = 54°.",
           af: "Die helfte van 108° is 54°, twee keer — een keer uit E se bewys, een keer uit F s'n. ∠AEB = ∠AFB = 54°." },
       ],
@@ -807,7 +807,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "This learner's solution is checking the reflex picture. One line has the WRONG reason written next to it — the maths on that line is still correct, only the reason is mismatched. Which line?",
-        af: "Hierdie leerder se oplossing gaan oor die inspringende prentjie. Een reël het die VERKEERDE rede langsaan geskryf — die wiskunde op daardie reël is nog korrek, net die rede pas nie. Watter reël?",
+        af: "Hierdie leerder se oplossing gaan oor die inspringende prentjie. Langs een reël staan die VERKEERDE rede — die wiskunde op daardie reël is nog korrek, net die rede pas nie. Watter reël?",
       },
       diagram: FIG_REFLEX_CONSTRUCT,
       solution: {
@@ -830,12 +830,12 @@ export const round = {
         { en: "Check each reason against what it actually needs. \"∠s opp equal sides\" only ever hands you two EQUAL angles inside one triangle — never a doubled one.",
           af: "Toets elke rede teen wat dit werklik nodig het. \"∠e teenoor gelyke sye\" gee jou net twee GELYKE hoeke binne een driehoek — nooit 'n verdubbelde een nie." },
         { en: "∠AOQ = 2x is a DOUBLED angle, produced by the exterior angle theorem — the reason should be \"ext ∠ of Δ\", not \"∠s opp equal sides\". That reason belongs on the line above it, where ∠OPA = ∠OAP really are two equal base angles.",
-          af: "∠AOQ = 2x is 'n VERDUBBELDE hoek, deur die buitehoekstelling geproduseer — die rede moet \"buite ∠ van Δ\" wees, nie \"∠e teenoor gelyke sye\" nie. Daardie rede hoort op die reël bo dit, waar ∠OPA = ∠OAP werklik twee gelyke basishoeke is." },
+          af: "∠AOQ = 2x is 'n VERDUBBELDE hoek, deur die buitehoekstelling geproduseer — die rede moet \"buite ∠ van Δ\" wees, nie \"∠e teenoor gelyke sye\" nie. Daardie rede hoort op die reël daarbo, waar ∠OPA = ∠OAP werklik twee gelyke basishoeke is." },
       ],
       reason: "triExt",
       note: {
         en: "∠AOQ = 2x is correct maths, but \"∠s opp equal sides\" is the wrong reason for it — that reason only ever produces two EQUAL angles (like ∠OPA = ∠OAP on the line above), never a doubled one. A doubled angle at O, made from a straight line through P and O, is the exterior angle theorem: \"ext ∠ of Δ\".",
-        af: "∠AOQ = 2x is korrekte wiskunde, maar \"∠e teenoor gelyke sye\" is die verkeerde rede daarvoor — daardie rede lewer net ooit twee GELYKE hoeke (soos ∠OPA = ∠OAP op die reël daarbo), nooit 'n verdubbelde een nie. 'n Verdubbelde hoek by O, gemaak uit 'n reguit lyn deur P en O, is die buitehoekstelling: \"buite ∠ van Δ\".",
+        af: "∠AOQ = 2x is korrekte wiskunde, maar \"∠e teenoor gelyke sye\" is die verkeerde rede daarvoor — daardie rede lewer altyd net twee GELYKE hoeke (soos ∠OPA = ∠OAP op die reël daarbo), nooit 'n verdubbelde een nie. 'n Verdubbelde hoek by O, gemaak uit 'n reguit lyn deur P en O, is die buitehoekstelling: \"buite ∠ van Δ\".",
       },
     },
 
@@ -851,7 +851,7 @@ export const round = {
         { text: { en: "Extend PO through O to meet the circle again at Q", af: "Verleng PO deur O totdat dit weer die sirkel ontmoet by Q" }, correct: true },
         { text: { en: "Construct a tangent to the circle at Q", af: "Konstrueer 'n raaklyn aan die sirkel by Q" } },
         { text: { en: "Draw a line through O parallel to PA", af: "Teken 'n lyn deur O ewewydig aan PA" } },
-        { text: { en: "Assume ∠AOQ = 2 × ∠OPA first, then use that to finish the proof", af: "Neem eers aan ∠AOQ = 2 × ∠OPA, gebruik dit dan om die bewys klaar te maak" } },
+        { text: { en: "Assume ∠AOQ = 2 × ∠OPA first, then use that to finish the proof", af: "Neem eers aan dat ∠AOQ = 2 × ∠OPA, gebruik dit dan om die bewys klaar te maak" } },
       ],
       hints: [
         { en: "A legal move only ever uses points that ALREADY exist — join two of them, or extend a line through the centre to where it meets the circle again. Which one of these four does only that?",
@@ -869,7 +869,7 @@ export const round = {
     /* ---------- 13 · recap — three pictures, one set of five steps ---------- */
     {
       type: "note",
-      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra het" },
+      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra is" },
       diagrams: [
         { diagram: MINI_STANDARD, caption: { en: "Standard — add", af: "Standaard — tel bymekaar" } },
         { diagram: MINI_REFLEX, caption: { en: "Reflex — same sum, far angle", af: "Inspringend — dieselfde som, ver hoek" } },
@@ -877,7 +877,7 @@ export const round = {
       ],
       note: {
         en: "The picture changed three times — a clean split, a reflex angle, two overlapping wedges — and the five steps never blinked: draw the diameter through the circumference point, label the base angles, isosceles triangles from the radii, double each with the exterior angle theorem, then add OR subtract depending on which side of the diameter everything landed. That is the whole trick of a proof round: the tool travels. The picture never has to.",
-        af: "Die prentjie het drie keer verander — 'n netjiese verdeling, 'n inspringende hoek, twee oorvleuelende stukke — en die vyf stappe het nooit gehuiwer nie: trek die middellyn deur die omtrekpunt, merk die basishoeke, gelykbenige driehoeke uit die radiusse, verdubbel elkeen met die buitehoekstelling, tel dan BY of trek AF, afhangend van watter kant van die middellyn alles beland het. Dit is die hele kuns van 'n bewysrondte: die hulpmiddel reis. Die prentjie hoef nooit nie.",
+        af: "Die prentjie het drie keer verander — 'n netjiese verdeling, 'n inspringende hoek, twee oorvleuelende stukke — en die vyf stappe het nooit gehuiwer nie: trek die middellyn deur die omtrekpunt, merk die basishoeke, gelykbenige driehoeke uit die radii, verdubbel elkeen met die buitehoekstelling, tel dan BY of trek AF, afhangend van watter kant van die middellyn alles beland het. Dit is die hele kuns van 'n bewysrondte: die hulpmiddel reis. Die prentjie hoef nooit te reis nie.",
       },
     },
 

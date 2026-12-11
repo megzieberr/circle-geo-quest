@@ -88,7 +88,7 @@ export const round = {
          geometric one. `s5p4` calls back to it. */
       note: {
         en: "Every theorem has the shape <b>IF this, THEN that</b>.<br><br>\"<b>If</b> ABCD is a cyclic quadrilateral, <b>then</b> ∠A + ∠C = 180°.\" You start from cyclic and you end at 180°.<br><br>Its <b>converse</b> swaps the halves: \"<b>If</b> ∠A + ∠C = 180°, <b>then</b> ABCD is a cyclic quadrilateral.\" Now you start from 180° and you end at cyclic.<br><br>That is not the same sentence rearranged — it is a different claim, going the other way, and it needs its own proof. This one happens to be true, which is lucky, because it is how every \"prove that ABCD is cyclic\" question in the paper gets done.<br><br>It does not always work out that way. \"If it is raining, the ground is wet\" is true. Turn it around — \"if the ground is wet, it is raining\" — and it is false: someone's sprinkler was on. Same shape, opposite verdicts. That is why a converse has to earn its own proof.<br><br>The next two panels show what else can happen.",
-        af: "Elke stelling het die vorm <b>AS dit, DAN dat</b>.<br><br>\"<b>As</b> ABCD 'n koordevierhoek is, <b>dan</b> is ∠A + ∠C = 180°.\" Jy begin by koordies en eindig by 180°.<br><br>Sy <b>omgekeerde</b> ruil die helftes om: \"<b>As</b> ∠A + ∠C = 180°, <b>dan</b> is ABCD 'n koordevierhoek.\" Nou begin jy by 180° en eindig by koordies.<br><br>Dit is nie dieselfde sin herrangskik nie — dit is 'n ander bewering, in die ander rigting, en dit het sy eie bewys nodig. Hierdie een is gelukkig waar, want dit is hoe elke \"bewys dat ABCD koordies is\"-vraag in die vraestel gedoen word.<br><br>Dit werk nie altyd so uit nie. \"As dit reën, is die grond nat\" is waar. Draai dit om — \"as die grond nat is, reën dit\" — en dit is onwaar: iemand se sproeier was aan. Dieselfde vorm, teenoorgestelde uitkomste. Daarom moet 'n omgekeerde sy eie bewys verdien.<br><br>Die volgende twee panele wys wat nog kan gebeur.",
+        af: "Elke stelling het die vorm <b>AS dit, DAN dat</b>.<br><br>\"<b>As</b> ABCD 'n koordevierhoek is, <b>dan</b> is ∠A + ∠C = 180°.\" Jy begin by 'n koordevierhoek en eindig by 180°.<br><br>Sy <b>omgekeerde</b> ruil die helftes om: \"<b>As</b> ∠A + ∠C = 180°, <b>dan</b> is ABCD 'n koordevierhoek.\" Nou begin jy by 180° en eindig by 'n koordevierhoek.<br><br>Dit is nie dieselfde sin herrangskik nie — dit is 'n ander bewering, in die ander rigting, en dit het sy eie bewys nodig. Hierdie een is gelukkig waar, want dit is hoe elke \"bewys dat ABCD 'n koordevierhoek is\"-vraag in die vraestel gedoen word.<br><br>Dit werk nie altyd so uit nie. \"As dit reën, is die grond nat\" is waar. Draai dit om — \"as die grond nat is, reën dit\" — en dit is onwaar: iemand se sproeier was aan. Dieselfde vorm, teenoorgestelde uitkomste. Daarom moet 'n omgekeerde sy eie bewys verdien.<br><br>Die volgende twee panele wys wat nog kan gebeur.",
       },
     },
 
@@ -97,7 +97,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "The theorem: the exterior angle of a cyclic quadrilateral equals the interior OPPOSITE angle. A learner turns it around and writes: \"If an exterior angle of a quadrilateral equals an interior angle, the quadrilateral is cyclic.\" Is that converse true?",
-        af: "Die stelling: die buitehoek van 'n koordevierhoek is gelyk aan die teenoorstaande BINNEHOEK. 'n Leerder draai dit om en skryf: \"As 'n buitehoek van 'n vierhoek gelyk is aan 'n binnehoek, is die vierhoek koordies.\" Is daardie omgekeerde waar?",
+        af: "Die stelling: die buitehoek van 'n koordevierhoek is gelyk aan die teenoorstaande BINNEHOEK. 'n Leerder draai dit om en skryf: \"As 'n buitehoek van 'n vierhoek gelyk is aan 'n binnehoek, is die vierhoek 'n koordevierhoek.\" Is daardie omgekeerde waar?",
       },
       diagram: FIG_EXT,
       options: [
@@ -119,7 +119,7 @@ export const round = {
       reason: "cyclicExtConv",
       note: {
         en: "Here is the counterexample. Take a parallelogram that is not a rectangle. Its co-interior angles add to 180°, so the exterior angle at B equals the interior angle at A — an interior angle, sitting right next door instead of opposite. The shortened converse says that makes it cyclic. It does not: a slanted parallelogram has no circle through all four corners. The real converse, with \"opposite\" left in, is true and is on the reason list as <i>converse ext ∠ of cyclic quad</i>. One word was carrying the whole theorem.",
-        af: "Hier is die teenvoorbeeld. Neem 'n parallelogram wat nie 'n reghoek is nie. Sy ko-binnehoeke tel op tot 180°, dus is die buitehoek by B gelyk aan die binnehoek by A — 'n binnehoek, wat reg langsaan sit in plaas van teenoor. Die verkorte omgekeerde sê dit maak dit koordies. Dit doen nie: 'n skuins parallelogram het geen sirkel deur al vier hoekpunte nie. Die werklike omgekeerde, met \"teenoorstaande\" nog in, is waar en staan op die redelys as <i>omgek. buite ∠ van kvh</i>. Een woord het die hele stelling gedra.",
+        af: "Hier is die teenvoorbeeld. Neem 'n parallelogram wat nie 'n reghoek is nie. Sy ko-binnehoeke tel op tot 180°, dus is die buitehoek by B gelyk aan die binnehoek by A — 'n binnehoek, wat reg langsaan sit in plaas van teenoor. Die verkorte omgekeerde sê dit maak dit 'n koordevierhoek. Dit is nie so nie: 'n skuins parallelogram het geen sirkel deur al vier hoekpunte nie. Die werklike omgekeerde, met \"teenoorstaande\" nog in, is waar en staan op die redelys as <i>omgek. buite ∠ van kvh</i>. Een woord het die hele stelling gedra.",
       },
     },
 
@@ -128,16 +128,16 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Another one. The theorem: the four vertices of a cyclic quadrilateral all lie on one circle. Turned around: \"If the four vertices of a quadrilateral all lie on one circle, the quadrilateral is cyclic.\" What do you make of that converse?",
-        af: "Nog een. Die stelling: die vier hoekpunte van 'n koordevierhoek lê almal op een sirkel. Omgedraai: \"As die vier hoekpunte van 'n vierhoek almal op een sirkel lê, is die vierhoek koordies.\" Wat maak jy van daardie omgekeerde?",
+        af: "Nog een. Die stelling: die vier hoekpunte van 'n koordevierhoek lê almal op een sirkel. Omgedraai: \"As die vier hoekpunte van 'n vierhoek almal op een sirkel lê, is die vierhoek 'n koordevierhoek.\" Wat maak jy van daardie omgekeerde?",
       },
       diagram: FIG_OPP,
       options: [
         { text: { en: "True — but it is only the definition read backwards, so it is no use as a test.",
-                  af: "Waar — maar dit is net die definisie agteruit gelees, dus is dit geen nut as toets nie." }, correct: true },
+                  af: "Waar — maar dit is net die definisie agteruit gelees, dus is dit nutteloos as toets." }, correct: true },
         { text: { en: "False — lying on one circle is not enough to make it cyclic.",
-                  af: "Onwaar — om op een sirkel te lê is nie genoeg om dit koordies te maak nie." } },
+                  af: "Onwaar — om op een sirkel te lê is nie genoeg om dit 'n koordevierhoek te maak nie." } },
         { text: { en: "True, and it is the quickest way to prove a quadrilateral is cyclic.",
-                  af: "Waar, en dit is die vinnigste manier om te bewys 'n vierhoek is koordies." } },
+                  af: "Waar, en dit is die vinnigste manier om te bewys 'n vierhoek is 'n koordevierhoek." } },
         { text: { en: "It cannot be judged true or false without measuring a diagram.",
                   af: "Dit kan nie as waar of onwaar beoordeel word sonder om 'n diagram te meet nie." } },
       ],
@@ -145,7 +145,7 @@ export const round = {
         { en: "It is definitely true. The harder question is whether it could ever help you in a rider — so ask what a rider would have to GIVE you before you could use it.",
           af: "Dit is definitief waar. Die moeiliker vraag is of dit jou ooit in 'n vraagstuk kan help — vra dus wat 'n vraagstuk jou moes GEE voordat jy dit kon gebruik." },
         { en: "\"All four vertices lie on one circle\" is what the word cyclic MEANS. A rider never hands you that; if it did, there would be nothing left to prove.",
-          af: "\"Al vier hoekpunte lê op een sirkel\" is wat die woord koordies BETEKEN. 'n Vraagstuk gee jou dit nooit; as dit sou, was daar niks oor om te bewys nie." },
+          af: "\"Al vier hoekpunte lê op een sirkel\" is wat die woord koordevierhoek BETEKEN. 'n Vraagstuk gee jou dit nooit; as dit sou, was daar niks oor om te bewys nie." },
       ],
       note: {
         en: "True, and completely useless — which is a third possibility worth knowing about. A converse earns its place in your toolkit only when it starts from something a question can actually GIVE you (two angles adding to 180°, a 90°, two equal angles on a chord, a length) and ends somewhere you could not otherwise go. This one starts from the conclusion itself, so it moves you nowhere. Compare it with the converse in panel 1: that one starts at \"∠A + ∠C = 180°\", which is exactly the kind of thing you can work out from a diagram — and that is why it is the one you actually use.",
@@ -183,7 +183,7 @@ export const round = {
       reason: "tanRadiusConv",
       note: {
         en: "True and useful — that makes three kinds of converse now met: false (drop one word and the exterior-angle converse breaks), true but useless (the four-vertices one, which is just the definition), and now true and useful. tan ⊥ radius joins converse opp ∠s of cyclic quad as one of the small set of converses a rider actually uses — and it needs only ONE right angle at the point of contact to work, nothing else.",
-        af: "Waar en nuttig — dit maak nou drie soorte omgekeerdes wat jy teëgekom het: onwaar (laat een woord val en die buitehoek-omgekeerde breek), waar maar nutteloos (die vier-hoekpunte-een, wat net die definisie is), en nou waar en nuttig. raaklyn ⊥ radius sluit aan by omgek. teenoorst. ∠e van kvh as een van die klein groepie omgekeerdes wat 'n vraagstuk werklik gebruik — en dit het net EEN regte hoek by die raakpunt nodig om te werk, niks anders nie.",
+        af: "Waar en nuttig — dit maak nou drie soorte omgekeerdes wat jy teëgekom het: onwaar (laat een woord val en die buitehoek-omgekeerde breek), waar maar nutteloos (die vier-hoekpunte-een, wat net die definisie is), en nou waar en nuttig. Omgek. raaklyn ⊥ radius sluit aan by omgek. teenoorst. ∠e van kvh as een van die klein groepie omgekeerdes wat 'n vraagstuk werklik gebruik — en dit het net EEN regte hoek by die raakpunt nodig om te werk, niks anders nie.",
       },
     },
 
@@ -197,7 +197,7 @@ export const round = {
       diagram: TANRAD_FIG,
       options: [
         { text: { en: "SU is a tangent to the circle at T — that is exactly what the converse tan ⊥ radius proves.",
-                  af: "SU is 'n raaklyn aan die sirkel by T — dit is presies wat die omgekeerde raaklyn ⊥ radius bewys." }, correct: true },
+                  af: "SU is 'n raaklyn aan die sirkel by T — dit is presies wat omgek. raaklyn ⊥ radius bewys." }, correct: true },
         { text: { en: "OT bisects SU — that conclusion needs a line from the centre to a chord's midpoint, not this.",
                   af: "OT halveer SU — daardie gevolgtrekking het 'n lyn van die middelpunt na 'n koord se middelpunt nodig, nie hierdie een nie." } },
         { text: { en: "Only that T lies on the circle — a single right angle is not enough to say anything more than that.",
@@ -229,24 +229,24 @@ export const round = {
       type: "choice",
       prompt: {
         en: "One step before the hard question. Here is the theorem in the IF…THEN shape:\n\nIF the quadrilateral is cyclic, THEN its opposite ∠s add up to 180°.\n\nWhich of these is its CONVERSE?",
-        af: "Een stap voor die moeilike vraag. Hier is die stelling in die AS…DAN-vorm:\n\nAS die vierhoek koordies is, DAN tel sy teenoorstaande ∠e op tot 180°.\n\nWatter een hiervan is sy OMGEKEERDE?",
+        af: "Een stap voor die moeilike vraag. Hier is die stelling in die AS…DAN-vorm:\n\nAS die vierhoek 'n koordevierhoek is, DAN tel sy teenoorstaande ∠e op tot 180°.\n\nWatter een hiervan is sy OMGEKEERDE?",
       },
       diagram: FIG_OPP,
       options: [
         { text: { en: "IF its opposite ∠s add up to 180°, THEN the quadrilateral is cyclic.",
-                  af: "AS sy teenoorstaande ∠e tot 180° optel, DAN is die vierhoek koordies." }, correct: true },
+                  af: "AS sy teenoorstaande ∠e tot 180° optel, DAN is die vierhoek 'n koordevierhoek." }, correct: true },
         { text: { en: "IF the quadrilateral is not cyclic, THEN its opposite ∠s do not add up to 180°.",
-                  af: "AS die vierhoek nie koordies is nie, DAN tel sy teenoorstaande ∠e nie tot 180° op nie." } },
+                  af: "AS die vierhoek nie 'n koordevierhoek is nie, DAN tel sy teenoorstaande ∠e nie tot 180° op nie." } },
         { text: { en: "IF the quadrilateral is cyclic, THEN its opposite ∠s are equal to each other.",
-                  af: "AS die vierhoek koordies is, DAN is sy teenoorstaande ∠e gelyk aan mekaar." } },
+                  af: "AS die vierhoek 'n koordevierhoek is, DAN is sy teenoorstaande ∠e gelyk aan mekaar." } },
         { text: { en: "IF its opposite ∠s add up to 180°, THEN its other two ∠s do as well.",
-                  af: "AS sy teenoorstaande ∠e tot 180° optel, DAN doen sy ander twee ∠e dit ook." } },
+                  af: "AS sy teenoorstaande ∠e tot 180° optel, DAN tel sy ander twee ∠e ook tot 180° op." } },
       ],
       hints: [
         { en: "A converse swaps the two halves round and changes nothing else. Which sentence has the IF half and the THEN half in the other order, with the same words in them?",
           af: "'n Omgekeerde ruil die twee helftes om en verander niks anders nie. Watter sin het die AS-helfte en die DAN-helfte in die ander orde, met dieselfde woorde daarin?" },
         { en: "Take the words after IF and the words after THEN and trade their places — that is the converse. One option puts \"not\" into both halves instead, which is a different thing altogether; the other two quietly change what the THEN half says.",
-          af: "Vat die woorde ná AS en die woorde ná DAN en ruil hul plekke om — dit is die omgekeerde. Een opsie sit eerder \"nie\" in albei helftes, wat 'n heeltemal ander ding is; die ander twee verander stilweg wat die DAN-helfte sê." },
+          af: "Vat die woorde na AS en die woorde na DAN en ruil hul plekke om — dit is die omgekeerde. Een opsie sit eerder \"nie\" in albei helftes, wat 'n heeltemal ander ding is; die ander twee verander stilweg wat die DAN-helfte sê." },
       ],
       reason: "cyclicOppConv",
       note: {
@@ -267,7 +267,7 @@ export const round = {
       panelId: "s5p4",
       prompt: {
         en: "Here is the pair again, side by side:\n\nTheorem:   IF ABCD is cyclic, THEN ∠A + ∠C = 180°.\nConverse:  IF ∠A + ∠C = 180°, THEN ABCD is cyclic.\n\nAnd remember the sprinkler: the rain sentence was true and its turn-around was false, with no change to the shape at all.\n\nYou have now seen a converse that is true, one that is false, and one that is true but no use. So here is the underlying question: why does proving a theorem not prove its converse as well?",
-        af: "Hier is die paar weer, langs mekaar:\n\nStelling:    AS ABCD koordies is, DAN is ∠A + ∠C = 180°.\nOmgekeerde:  AS ∠A + ∠C = 180°, DAN is ABCD koordies.\n\nEn onthou die sproeier: die reënsin was waar en sy omdraai was onwaar, met glad geen verandering aan die vorm nie.\n\nJy het nou 'n omgekeerde gesien wat waar is, een wat onwaar is, en een wat waar maar nutteloos is. Hier is dus die onderliggende vraag: hoekom bewys die bewys van 'n stelling nie ook sy omgekeerde nie?",
+        af: "Hier is die paar weer, langs mekaar:\n\nStelling:    AS ABCD 'n koordevierhoek is, DAN is ∠A + ∠C = 180°.\nOmgekeerde:  AS ∠A + ∠C = 180°, DAN is ABCD 'n koordevierhoek.\n\nEn onthou die sproeier: die reënsin was waar en sy omdraai was onwaar, met glad geen verandering aan die vorm nie.\n\nJy het nou 'n omgekeerde gesien wat waar is, een wat onwaar is, en een wat waar maar nutteloos is. Hier is dus die onderliggende vraag: hoekom bewys die bewys van 'n stelling nie ook sy omgekeerde nie?",
       },
       diagram: FIG_OPP,
       minChars: 25,
@@ -291,11 +291,11 @@ export const round = {
         { en: "Look at the two sentences above and compare where each one STARTS and where each one FINISHES. What has moved?",
           af: "Kyk na die twee sinne hierbo en vergelyk waar elkeen BEGIN en waar elkeen EINDIG. Wat het geskuif?" },
         { en: "The given and the conclusion have changed places, so the second sentence is not the first one in different words — it is a new claim. A proof of the first one starts from \"cyclic\" and works towards 180°, so not one of its steps is available to somebody who has only been handed the 180°. And a new claim can turn out false, as the sprinkler and the parallelogram both showed.",
-          af: "Die gegewe en die gevolgtrekking het plekke geruil, dus is die tweede sin nie die eerste een in ander woorde nie — dit is 'n nuwe bewering. 'n Bewys van die eerste een begin by \"koordies\" en werk na 180° toe, dus is nie een van sy stappe beskikbaar vir iemand wat net die 180° gekry het nie. En 'n nuwe bewering kan onwaar blyk te wees, soos die sproeier en die parallelogram albei gewys het." },
+          af: "Die gegewe en die gevolgtrekking het plekke geruil, dus is die tweede sin nie die eerste een in ander woorde nie — dit is 'n nuwe bewering. 'n Bewys van die eerste een begin by \"koordevierhoek\" en werk na 180° toe, dus is nie een van sy stappe beskikbaar vir iemand wat net die 180° gekry het nie. En 'n nuwe bewering kan onwaar blyk te wees, soos die sproeier en die parallelogram albei gewys het." },
       ],
       memoDisplay: {
         en: "Because the converse swaps what is GIVEN with what is CONCLUDED, so it is a different claim and needs its own proof. \"If AB is a diameter, then ∠ACB = 90°\" starts at a diameter and ends at 90°; its converse starts at 90° and ends at a diameter.<br><br>And here is why you cannot just run the original proof backwards: that proof STARTS FROM the given and uses it at every step to reach the conclusion. The converse hands you the conclusion and asks for the given, so none of those steps is available to you — it is a different journey, not the same journey in reverse. Sometimes the other direction is simply false, as the sprinkler and the parallelogram both showed.",
-        af: "Omdat die omgekeerde die GEGEWE met die GEVOLGTREKKING omruil, dus is dit 'n ander bewering en het dit sy eie bewys nodig. \"As AB 'n middellyn is, dan is ∠ACB = 90°\" begin by 'n middellyn en eindig by 90°; sy omgekeerde begin by 90° en eindig by 'n middellyn.<br><br>En hier is hoekom jy nie die oorspronklike bewys net agteruit kan laat loop nie: daardie bewys BEGIN BY die gegewe en gebruik dit by elke stap om die gevolgtrekking te bereik. Die omgekeerde gee jou die gevolgtrekking en vra vir die gegewe, dus is nie een van daardie stappe vir jou beskikbaar nie — dit is 'n ander reis, nie dieselfde reis agteruit nie. Soms is die ander rigting eenvoudig onwaar, soos die sproeier en die parallelogram albei gewys het.",
+        af: "Omdat die omgekeerde die GEGEWE met die GEVOLGTREKKING omruil, is dit dus 'n ander bewering en het dit sy eie bewys nodig. \"As AB 'n middellyn is, dan is ∠ACB = 90°\" begin by 'n middellyn en eindig by 90°; sy omgekeerde begin by 90° en eindig by 'n middellyn.<br><br>En hier is hoekom jy nie die oorspronklike bewys net agteruit kan laat loop nie: daardie bewys BEGIN BY die gegewe en gebruik dit by elke stap om die gevolgtrekking te bereik. Die omgekeerde gee jou die gevolgtrekking en vra vir die gegewe, dus is nie een van daardie stappe vir jou beskikbaar nie — dit is 'n ander reis, nie dieselfde reis agteruit nie. Soms is die ander rigting eenvoudig onwaar, soos die sproeier en die parallelogram albei gewys het.",
       },
       note: {
         en: "This is why every converse on the reason list carries the word <i>converse</i> in front of it, and why writing the plain theorem's name where a converse is needed loses the mark: the marker cannot tell whether you knew which direction you were travelling.",
@@ -326,7 +326,7 @@ export const round = {
       reason: "cyclicOppConv",
       note: {
         en: "∠A + ∠C = 180° and they are opposite angles, so the converse of the opposite-angles theorem is the one that fits. The other three are all real converses that all conclude something useful — they just start somewhere you have not been given. The exterior-angle converse needs a side extended; the same-segment converse needs two equal angles on one chord; the semi-circle converse needs a 90°. Choosing a converse is not about which theorem you like: it is about matching the IF half to what the question actually handed you.",
-        af: "∠A + ∠C = 180° en hulle is teenoorstaande hoeke, dus is die omgekeerde van die teenoorstaande-hoeke-stelling die een wat pas. Die ander drie is almal werklike omgekeerdes wat almal iets nuttigs aflei — hulle begin net ergens waar jy nie gegee is nie. Die buitehoek-omgekeerde het 'n verlengde sy nodig; die selfde-segment-omgekeerde het twee gelyke hoeke op een koord nodig; die halfsirkel-omgekeerde het 'n 90° nodig. Om 'n omgekeerde te kies gaan nie oor watter stelling jy verkies nie: dit gaan oor die pas van die AS-helfte by wat die vraag jou werklik gegee het.",
+        af: "∠A + ∠C = 180° en hulle is teenoorstaande hoeke, dus is die omgekeerde van die teenoorstaande-hoeke-stelling die een wat pas. Die ander drie is almal werklike omgekeerdes wat almal iets nuttigs aflei — hulle begin net by iets wat jy nie gekry het nie. Die buitehoek-omgekeerde het 'n verlengde sy nodig; die selfde-segment-omgekeerde het twee gelyke hoeke op een koord nodig; die halfsirkel-omgekeerde het 'n 90° nodig. Om 'n omgekeerde te kies gaan nie oor watter stelling jy verkies nie: dit gaan oor die pas van die AS-helfte by wat die vraag jou werklik gegee het.",
       },
     },
 

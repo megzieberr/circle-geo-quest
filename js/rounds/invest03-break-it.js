@@ -197,7 +197,7 @@ export const round = {
       },
       after: {
         en: "One thing worth knowing before you look: short chords and long chords are no trouble at all, so that is not where to hunt. Every chord has a midpoint somewhere inside the circle — ask yourself whether a midpoint could ever land somewhere unusual.",
-        af: "Een ding is die moeite werd om te weet voordat jy kyk: kort koorde en lang koorde is geen moeilikheid nie, dus is dit nie waar om te soek nie. Elke koord het 'n middelpunt ergens binne die sirkel — vra jouself of 'n middelpunt ooit op 'n vreemde plek kan land.",
+        af: "Een ding is die moeite werd om te weet voordat jy kyk: kort koorde en lang koorde is geen moeilikheid nie, dus is dit nie daar waar jy moet soek nie. Elke koord het 'n middelpunt ergens binne die sirkel — vra jouself of 'n middelpunt ooit op 'n vreemde plek kan land.",
       },
     },
 
@@ -227,7 +227,7 @@ export const round = {
       reason: "centreMidChord",
       note: {
         en: "The midpoint of a diameter IS the centre. So EVERY line drawn from the centre passes through that midpoint and bisects the chord — and only one of them happens to be perpendicular. The theorem was never wrong; it was quietly assuming the chord's midpoint was somewhere other than the centre, and nobody wrote that down. That is what a boundary case does: it shows you a condition you did not know you were relying on.",
-        af: "Die middelpunt van 'n middellyn IS die middelpunt van die sirkel. Dus gaan ELKE lyn vanuit die middelpunt deur daardie middelpunt en halveer die koord — en net een van hulle is toevallig loodreg. Die stelling was nooit verkeerd nie; dit het stilweg aangeneem die koord se middelpunt lê ergens anders as die middelpunt van die sirkel, en niemand het dit neergeskryf nie. Dit is wat 'n grensgeval doen: dit wys jou 'n voorwaarde waarop jy geleun het sonder om te weet.",
+        af: "Die middelpunt van 'n middellyn IS die middelpunt van die sirkel. Dus gaan ELKE lyn vanuit die middelpunt deur daardie middelpunt en halveer die koord — en net een van hulle is toevallig loodreg. Die stelling was nooit verkeerd nie; dit het stilweg aangeneem dat die koord se middelpunt ergens anders as die middelpunt van die sirkel lê, en niemand het dit neergeskryf nie. Dit is wat 'n grensgeval doen: dit wys jou 'n voorwaarde waarop jy staatgemaak het sonder om dit te weet.",
       },
     },
 
@@ -253,7 +253,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "That diameter was a counterexample: one case, and the claim was finished. Here is a claim whose counterexamples are almost everywhere — and it is the whole reason cyclic quadrilaterals are worth a theorem.\n\nMark some dots on a page, no three of them in a straight line, and try to draw ONE circle that passes through all of them. Which can you ALWAYS do?",
-        af: "Daardie middellyn was 'n teenvoorbeeld: een geval, en die bewering was klaar. Hier is 'n bewering waarvan die teenvoorbeelde amper oral is — en dit is die hele rede waarom koordevierhoeke 'n stelling werd is.\n\nMerk 'n paar kolletjies op 'n bladsy, geen drie van hulle in 'n reguit lyn nie, en probeer EEN sirkel teken wat deur al van hulle gaan. Wat kan jy ALTYD doen?",
+        af: "Daardie middellyn was 'n teenvoorbeeld: een geval, en die bewering was klaar. Hier is 'n bewering waarvan die teenvoorbeelde amper oral is — en dit is die hele rede waarom koordevierhoeke 'n stelling werd is.\n\nMerk 'n paar kolletjies op 'n bladsy, geen drie van hulle in 'n reguit lyn nie, en probeer EEN sirkel teken wat deur hulle almal gaan. Wat kan jy ALTYD doen?",
       },
       diagrams: [
         { diagram: FIG_THREE, caption: { en: "Three dots, with a circle drawn through all three.", af: "Drie kolletjies, met 'n sirkel deur al drie geteken." } },
@@ -267,7 +267,7 @@ export const round = {
         { text: { en: "Always with three dots, and always with four as well.",
                   af: "Altyd met drie kolletjies, en altyd met vier ook." } },
         { text: { en: "Neither is guaranteed — it depends where the dots land.",
-                  af: "Nie een is gewaarborg nie — dit hang af waar die kolletjies val." } },
+                  af: "Nie een is gewaarborg nie — dit hang daarvan af waar die kolletjies val." } },
       ],
       hints: [
         { en: "Try it on paper. Mark three dots anywhere and draw a circle through all three. Now add a fourth dot wherever you like and try to draw one circle through all four.",
@@ -277,7 +277,7 @@ export const round = {
       ],
       note: {
         en: "Three dots that are not in a line always lie on exactly one circle, so \"these three points are concyclic\" is never worth saying — it is free. Four is a real condition, and that is exactly why cyclic quadrilaterals get a theorem of their own: a four-cornered figure whose corners all reach one circle is special. In the second picture above, D sits just inside the circle through A, B and C — close enough that no eye could call it, which is the point. The next slide draws that circle in, and shows you why three dots settle the matter on their own. <b>So you have to PROVE a quadrilateral is cyclic before you may use the cyclic-quad theorems on it.</b> Every four dots that miss are a quadrilateral you are not allowed to use them on.",
-        af: "Drie kolletjies wat nie in 'n lyn lê nie, lê altyd op presies een sirkel, dus is \"hierdie drie punte is konsiklies\" nooit die moeite werd om te sê nie — dit is verniet. Vier is 'n werklike voorwaarde, en dit is juis hoekom koordevierhoeke hul eie stelling kry: 'n vierhoekige figuur wie se hoekpunte almal een sirkel bereik, is besonders. In die tweede prent hierbo lê D net binne die sirkel deur A, B en C — naby genoeg dat geen oog dit kan uitmaak nie, en dit is die punt. Die volgende skyfie teken daardie sirkel in, en wys jou hoekom drie kolletjies die saak op hul eie afhandel. <b>Jy moet dus BEWYS 'n vierhoek is koordies voordat jy die koordevierhoek-stellings daarop mag gebruik.</b> Elke vier kolletjies wat mis, is 'n vierhoek waarop jy hulle nie mag gebruik nie.",
+        af: "Drie kolletjies wat nie in 'n lyn lê nie, lê altyd op presies een sirkel, dus is \"hierdie drie punte is konsiklies\" nooit die moeite werd om te sê nie — dit is verniet. Vier is 'n werklike voorwaarde, en dit is juis hoekom koordevierhoeke hul eie stelling kry: 'n vierhoekige figuur wie se hoekpunte almal een sirkel bereik, is besonders. In die tweede prent hierbo lê D net binne die sirkel deur A, B en C — naby genoeg dat geen oog dit kan uitmaak nie, en dit is die punt. Die volgende skyfie teken daardie sirkel in, en wys jou hoekom drie kolletjies die saak op hul eie afhandel. <b>Jy moet dus BEWYS dat 'n vierhoek 'n koordevierhoek is voordat jy die koordevierhoek-stellings daarop mag gebruik.</b> Elke vier kolletjies wat mis, is 'n vierhoek waarop jy hulle nie mag gebruik nie.",
       },
     },
 
@@ -308,7 +308,7 @@ export const round = {
       ],
       note: {
         en: "The centre of a circle through A and B must be the same distance from both — so it has to sit somewhere on the <b>perpendicular bisector of AB</b>. For the same reason it has to sit on the perpendicular bisector of BC. Those two lines are not parallel, because A, B and C are not in a straight line, so they meet at <b>exactly one point</b>. That meeting point is the centre, and its distance to A is the radius.<br><br>So the circle was decided the moment the third dot went down. Nobody chose it — the dots did.<br><br>You already know the first half of this from the other direction: <i>the line from the centre to the midpoint of a chord is perpendicular to the chord</i>. Read backwards, that says the centre lies on every chord's perpendicular bisector. Two chords are enough to pin it in place, and a third dot gives you a second chord — which is the whole trick.<br><br>And that is why the fourth dot gets no say. By the time D is placed, the circle already exists. D is either on it or it is not, and almost every position is not. The second picture puts the circle in, and there it is: D was sitting inside it all along. Not by much — but a miss is a miss, and no eye could have called it from the bare dots.",
-        af: "Die middelpunt van 'n sirkel deur A en B moet ewe ver van albei af wees — dit moet dus êrens op die <b>middelloodlyn van AB</b> lê. Om dieselfde rede moet dit op die middelloodlyn van BC lê. Daardie twee lyne is nie ewewydig nie, want A, B en C lê nie in 'n reguit lyn nie, en hulle ontmoet dus by <b>presies een punt</b>. Daardie ontmoetingspunt is die middelpunt, en sy afstand na A is die radius.<br><br>Die sirkel is dus beslis op die oomblik toe die derde kolletjie neergesit is. Niemand het dit gekies nie — die kolletjies het.<br><br>Jy ken die eerste helfte hiervan reeds uit die ander rigting: <i>die lyn vanuit die middelpunt na die middelpunt van 'n koord is loodreg op die koord</i>. Andersom gelees sê dit die middelpunt lê op elke koord se middelloodlyn. Twee koorde is genoeg om dit vas te pen, en 'n derde kolletjie gee jou 'n tweede koord — en dit is die hele kunsie.<br><br>En daarom het die vierde kolletjie geen sê nie. Teen die tyd dat D geplaas word, bestaan die sirkel reeds. D is óf daarop óf nie, en byna elke posisie is nie. Die tweede prent sit die sirkel in, en daar is dit: D was al die tyd binne-in. Nie met veel nie — maar 'n mis is 'n mis, en geen oog kon dit uit die kaal kolletjies uitgemaak het nie.",
+        af: "Die middelpunt van 'n sirkel deur A en B moet ewe ver van albei af wees — dit moet dus êrens op die <b>middelloodlyn van AB</b> lê. Om dieselfde rede moet dit op die middelloodlyn van BC lê. Daardie twee lyne is nie ewewydig nie, want A, B en C lê nie in 'n reguit lyn nie, en hulle ontmoet dus by <b>presies een punt</b>. Daardie ontmoetingspunt is die middelpunt, en sy afstand na A is die radius.<br><br>Die sirkel is dus beslis op die oomblik toe die derde kolletjie neergesit is. Niemand het dit gekies nie — die kolletjies het.<br><br>Jy ken die eerste helfte hiervan reeds uit die ander rigting: <i>die lyn vanuit die middelpunt na die middelpunt van 'n koord is loodreg op die koord</i>. Andersom gelees sê dit dat die middelpunt op elke koord se middelloodlyn lê. Twee koorde is genoeg om dit vas te pen, en 'n derde kolletjie gee jou 'n tweede koord — en dit is die hele kunsie.<br><br>En daarom het die vierde kolletjie geen seggenskap nie. Teen die tyd dat D geplaas word, bestaan die sirkel reeds. D is óf daarop óf nie, en byna elke posisie is nie. Die tweede prent sit die sirkel in, en daar is dit: D was al die tyd binne-in. Nie met veel nie — maar 'n mis is 'n mis, en geen oog kon dit uit die kaal kolletjies uitgemaak het nie.",
       },
     },
 
@@ -355,13 +355,13 @@ export const round = {
       ],
       hints: [
         { en: "Write out the conjecture with the word ALWAYS in it, and then ask what has to happen for that word to be a lie.",
-          af: "Skryf die vermoede uit met die woord ALTYD daarin, en vra dan wat moet gebeur vir daardie woord om 'n leuen te wees." },
+          af: "Skryf die vermoede uit met die woord ALTYD daarin, en vra dan wat moet gebeur sodat daardie woord 'n leuen is." },
         { en: "\"Always\" is a claim about every single case, including the ones nobody has looked at. One case that fails is enough to break it. A thousand cases that agree still leave the untested ones open.",
           af: "\"Altyd\" is 'n bewering oor elke enkele geval, ook dié waarna niemand gekyk het nie. Een geval wat misluk, is genoeg om dit te breek. Duisend gevalle wat saamstem, laat die ongetoetste gevalle steeds oop." },
       ],
       memoDisplay: {
         en: "A conjecture claims something about EVERY case. One case where it fails makes \"always\" false, and nothing can put it back — so a single counterexample settles the matter for good. A thousand agreeing cases only tell you about those thousand; the untested cases are still untested, and that is where the exception could be hiding. Disproving needs one example. Proving needs an argument that covers every case at once.",
-        af: "'n Vermoede beweer iets oor ELKE geval. Een geval waar dit misluk, maak \"altyd\" onwaar, en niks kan dit terugsit nie — dus maak 'n enkele teenvoorbeeld die saak vir goed af. Duisend gevalle wat saamstem, sê net vir jou van daardie duisend; die ongetoetste gevalle is steeds ongetoets, en daar kan die uitsondering wegkruip. Om te weerlê verg een voorbeeld. Om te bewys verg 'n argument wat elke geval in een slag dek.",
+        af: "'n Vermoede beweer iets oor ELKE geval. Een geval waar dit misluk, maak \"altyd\" onwaar, en niks kan dit terugsit nie — dus handel 'n enkele teenvoorbeeld die saak vir altyd af. Duisend gevalle wat saamstem, sê net vir jou van daardie duisend; die ongetoetste gevalle is steeds ongetoets, en daar kan die uitsondering wegkruip. Om te weerlê verg een voorbeeld. Om te bewys verg 'n argument wat elke geval in een slag dek.",
       },
     },
 
@@ -378,7 +378,7 @@ export const round = {
       ],
       prompt: {
         en: "Both chords below are the same length — 6 cm, marked with tick marks. \"Equal chords subtend equal angles at the centre\" is a rule you have used since the discovery round. Does it hold here too?",
-        af: "Albei koorde hieronder is dieselfde lengte — 6 cm, gemerk met kepies. \"Gelyke koorde onderspan gelyke hoeke by die middelpunt\" is 'n reël wat jy sedert die ontdekkingsronde gebruik. Geld dit ook hier?",
+        af: "Albei koorde hieronder is dieselfde lengte — 6 cm, gemerk met kepies. \"Gelyke koorde onderspan gelyke hoeke by die middelpunt\" is 'n reël wat jy sedert die ontdekkingsrondte gebruik. Geld dit ook hier?",
       },
       options: [
         { text: { en: "No — the rule only holds inside the SAME circle (or circles of equal radius).",
@@ -399,7 +399,7 @@ export const round = {
       reason: "equalChords",
       note: {
         en: "Equal chords subtend equal angles — but only inside the same circle, or circles of the same radius. Shrink the circle and the same 6 cm chord has to reach further round the edge, so it cuts off a bigger angle at the centre: 97° in the small circle, only 51° in the big one. \"Equal chords, equal angles\" was always quietly assuming ONE circle — exactly the kind of dropped condition a counterexample exists to expose.",
-        af: "Gelyke koorde onderspan gelyke hoeke — maar net binne dieselfde sirkel, of sirkels met dieselfde radius. Verklein die sirkel en dieselfde 6 cm-koord moet verder om die rand strek, dus sny dit 'n groter hoek by die middelpunt af: 97° in die klein sirkel, net 51° in die groot een. \"Gelyke koorde, gelyke hoeke\" het altyd stilweg EEN sirkel aangeneem — presies die soort voorwaarde wat 'n teenvoorbeeld bestaan om bloot te lê.",
+        af: "Gelyke koorde onderspan gelyke hoeke — maar net binne dieselfde sirkel, of sirkels met dieselfde radius. Verklein die sirkel en dieselfde 6 cm-koord moet verder om die rand strek, dus sny dit 'n groter hoek by die middelpunt af: 97° in die klein sirkel, net 51° in die groot een. \"Gelyke koorde, gelyke hoeke\" het altyd stilweg EEN sirkel aangeneem — presies die soort weggelate voorwaarde wat 'n teenvoorbeeld juis blootlê.",
       },
     },
 
@@ -409,7 +409,7 @@ export const round = {
       prompt: { en: "Two jobs, two completely different amounts of work", af: "Twee take, twee heeltemal verskillende hoeveelhede werk" },
       note: {
         en: "<b>To disprove:</b> find one case. Draw it, measure it, show it. You are done, and no amount of arguing can bring the claim back.<br><br><b>To prove:</b> build an argument that holds for every case at the same time — usually by naming what all the cases have in common instead of visiting them one by one.<br><br>In the exam this is worth knowing in both directions. \"Is this always true?\" is answered by hunting for one exception, and if you find it you write it down and you are finished. \"Prove that…\" cannot be answered that way at all, no matter how many examples you check.",
-        af: "<b>Om te weerlê:</b> vind een geval. Teken dit, meet dit, wys dit. Jy is klaar, en geen hoeveelheid argument kan die bewering terugbring nie.<br><br><b>Om te bewys:</b> bou 'n argument wat vir elke geval op dieselfde tyd geld — gewoonlik deur te benoem wat al die gevalle in gemeen het, in plaas van om hulle een vir een te besoek.<br><br>In die eksamen is dit die moeite werd om albei rigtings te ken. \"Is dit altyd waar?\" word geantwoord deur na een uitsondering te jag, en as jy dit vind, skryf jy dit neer en jy is klaar. \"Bewys dat…\" kan glad nie so geantwoord word nie, hoeveel voorbeelde jy ook al nagaan.",
+        af: "<b>Om te weerlê:</b> vind een geval. Teken dit, meet dit, wys dit. Jy is klaar, en geen hoeveelheid argumentering kan die bewering terugbring nie.<br><br><b>Om te bewys:</b> bou 'n argument wat vir elke geval terselfdertyd geld — gewoonlik deur te benoem wat al die gevalle gemeen het, in plaas van om hulle een vir een te besoek.<br><br>In die eksamen is dit die moeite werd om albei rigtings te ken. \"Is dit altyd waar?\" word geantwoord deur na een uitsondering te jag, en as jy dit vind, skryf jy dit neer en jy is klaar. \"Bewys dat…\" kan glad nie so geantwoord word nie, hoeveel voorbeelde jy ook al nagaan.",
       },
     },
 

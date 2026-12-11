@@ -49,11 +49,11 @@ const MODEL = () => ({
 export const round = {
   id: "dcycopp", n: 1, accent: AC, kind: "discover", group: "g2",
   title: { en: "Discover: opposite angles", af: "Ontdek: teenoorstaande hoeke" },
-  blurb: { en: "Drag the corners — find what ∠A and ∠C always do.", af: "Sleep die hoeke — vind wat ∠A en ∠C altyd doen." },
+  blurb: { en: "Drag the corners — find what ∠A and ∠C always do.", af: "Drag die hoekpunte — vind wat ∠A en ∠C altyd doen." },
   panels: [
     { type: "explore",
       prompt: { en: "ABCD is a cyclic quadrilateral", af: "ABCD is 'n koordevierhoek" },
-      instruction: { en: "∠A and ∠C are opposite corners. Drag any vertex and watch them. They are usually NOT equal — so what stays the same? (Try adding them.)", af: "∠A en ∠C is teenoorstaande hoeke. Sleep enige hoekpunt en kyk na hulle. Hulle is meestal NIE gelyk nie — so wat bly dieselfde? (Probeer hulle optel.)" },
+      instruction: { en: "∠A and ∠C are opposite corners. Drag any vertex and watch them. They are usually NOT equal — so what stays the same? (Try adding them.)", af: "∠A en ∠C is teenoorstaande hoeke. Drag enige hoekpunt en kyk na hulle. Hulle is meestal NIE gelyk nie — wat bly dan dieselfde? (Probeer hulle optel.)" },
       interactive: MODEL() },
 
     { type: "blank",

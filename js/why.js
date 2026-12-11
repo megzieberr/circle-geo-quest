@@ -19,7 +19,7 @@ const CARDS = [
     title: { en: "Why are we doing this?", af: "Hoekom doen ons dit?" },
     body: {
       en: "Great question — the best mathematicians never stop asking it. This game is teaching you a <b>new language</b>: the language of circles. It has its own words (chord, tangent, cyclic quad…) and its own grammar (the theorems). Every round you play builds that language into your eyes and your brain.",
-      af: "Goeie vraag — die beste wiskundiges hou nooit op om dit te vra nie. Hierdie speletjie leer jou 'n <b>nuwe taal</b>: die taal van sirkels. Dit het sy eie woorde (koord, raaklyn, koordevierhoek…) en sy eie grammatika (die stellings). Elke ronde wat jy speel, bou daardie taal in jou oë en jou brein in.",
+      af: "Goeie vraag — die beste wiskundiges hou nooit op om dit te vra nie. Hierdie speletjie leer jou 'n <b>nuwe taal</b>: die taal van sirkels. Dit het sy eie woorde (koord, raaklyn, koordevierhoek…) en sy eie grammatika (die stellings). Elke rondte wat jy speel, bou daardie taal in jou oë en jou brein in.",
     },
   },
   {
@@ -27,7 +27,7 @@ const CARDS = [
     title: { en: "Step 1 — SEE the pattern", af: "Stap 1 — SIEN die patroon" },
     body: {
       en: "When you spot a diameter and instantly think “90°!”, or see a cyclic quad and think “180°!” — that's not luck, and it's not cheating. That “my eyes just know” feeling is <b>exactly</b> how mathematicians read a diagram. The rounds train this on purpose, and if you have it already: it's working.",
-      af: "Wanneer jy 'n middellyn sien en dadelik “90°!” dink, of 'n koordevierhoek sien en “180°!” dink — dis nie geluk nie, en dis nie kul nie. Daardie “my oë weet sommer” gevoel is <b>presies</b> hoe wiskundiges 'n diagram lees. Die rondes oefen dit doelbewus, en as jy dit al het: dit werk.",
+      af: "Wanneer jy 'n middellyn sien en dadelik “90°!” dink, of 'n koordevierhoek sien en “180°!” dink — dis nie geluk nie, en dis nie kul nie. Daardie “my oë weet sommer” gevoel is <b>presies</b> hoe wiskundiges 'n diagram lees. Die rondtes oefen dit doelbewus, en as jy dit al het: dit werk.",
     },
   },
   {
@@ -43,7 +43,7 @@ const CARDS = [
     title: { en: "Step 3 — USE the pattern", af: "Stap 3 — GEBRUIK die patroon" },
     body: {
       en: "Spot it → name it → use it to hunt down unknown angles, step by step, like a detective. That chain is all of circle geometry — every exam rider is just the same three steps, repeated. The mixed rounds and Adventures make you run the whole chain.",
-      af: "Sien dit → benoem dit → gebruik dit om onbekende hoeke stap vir stap op te spoor, soos 'n speurder. Daardie ketting is die hele sirkelmeetkunde — elke eksamenvraag is net dieselfde drie stappe, herhaal. Die gemengde rondes en Avonture laat jou die hele ketting hardloop.",
+      af: "Sien dit → benoem dit → gebruik dit om onbekende hoeke stap vir stap op te spoor, soos 'n speurder. Daardie ketting is die hele sirkelmeetkunde — elke eksamenvraag is net dieselfde drie stappe, herhaal. Die gemengde rondtes en Avonture laat jou die hele ketting hardloop.",
     },
   },
   {

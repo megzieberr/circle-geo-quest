@@ -61,7 +61,7 @@ export const round = {
       prompt: { en: "Now use the previous theorem", af: "Gebruik nou die vorige stelling" },
       diagram: DIAM_P,
       sentence: [
-        { en: "Angle at the centre = 2 × angle at the circumference. So ∠APB = 180 ÷ 2 = ", af: "Hoek by die middelpunt = 2 × hoek by die omtrek. So ∠APB = 180 ÷ 2 = " },
+        { en: "Angle at the centre = 2 × angle at the circumference. So ∠APB = 180 ÷ 2 = ", af: "Hoek by die middelpunt = 2 × hoek by die omtrek. Dus is ∠APB = 180 ÷ 2 = " },
         { kind: "num", answer: 90, unit: "°" },
         { en: ".", af: "." },
       ],
@@ -72,8 +72,8 @@ export const round = {
       note: { en: "∠APB = 90°. The angle in a semicircle (subtended by a diameter) is a right angle. Reason: <i>∠s in semi-circle</i>.", af: "∠APB = 90°. Die hoek in 'n halfsirkel (onderspan deur 'n middellyn) is 'n regte hoek. Rede: <i>∠e in semi ⊙</i>." } },
 
     { type: "explore",
-      prompt: { en: "Confirm it by dragging", af: "Bevestig dit deur te sleep" },
-      instruction: { en: "Drag P all the way around the arc. ∠APB never leaves 90° — exactly what the theorem predicted.", af: "Sleep P heelpad om die boog. ∠APB verlaat nooit 90° nie — presies wat die stelling voorspel het." },
+      prompt: { en: "Confirm it by dragging", af: "Drag en bevestig dit" },
+      instruction: { en: "Drag P all the way around the arc. ∠APB never leaves 90° — exactly what the theorem predicted.", af: "Drag P heelpad om die boog. ∠APB verlaat nooit 90° nie — presies wat die stelling voorspel het." },
       interactive: MODEL() },
 
     { type: "choice",

@@ -57,11 +57,11 @@ export const MODEL = () => ({
 export const round = {
   id: "dcentre", n: 1, accent: AC, kind: "discover", group: "g1",
   title: { en: "Discover: angle at the centre", af: "Ontdek: hoek by die middelpunt" },
-  blurb: { en: "Drag A, B and P — find how the two angles on chord AB compare.", af: "Sleep A, B en P — vind hoe die twee hoeke op koord AB vergelyk." },
+  blurb: { en: "Drag A, B and P — find how the two angles on chord AB compare.", af: "Drag A, B en P — vind uit hoe die twee hoeke op koord AB met mekaar vergelyk." },
   panels: [
     { type: "explore",
       prompt: { en: "Chord AB makes two angles", af: "Koord AB maak twee hoeke" },
-      instruction: { en: "∠AOB (orange) is at the centre; ∠APB (blue) is on the circle. Drag A and B to change the chord, and drag P around the top. Watch the two angle numbers — can you spot how they always compare?", af: "∠AOB (oranje) is by die middelpunt; ∠APB (blou) is op die sirkel. Sleep A en B om die koord te verander, en sleep P om die bokant. Let op die twee hoekgetalle — kan jy sien hoe hulle altyd vergelyk?" },
+      instruction: { en: "∠AOB (orange) is at the centre; ∠APB (blue) is on the circle. Drag A and B to change the chord, and drag P around the top. Watch the two angle numbers — can you spot how they always compare?", af: "∠AOB (oranje) is by die middelpunt; ∠APB (blou) is op die sirkel. Drag A en B om die koord te verander, en drag P oor die boonste deel rond. Let op die twee hoekgetalle — kan jy sien hoe hulle altyd vergelyk?" },
       interactive: MODEL() },
 
     { type: "note",
@@ -77,8 +77,8 @@ export const round = {
         { en: " the angle at the circumference (on the same chord).", af: " die hoek by die omtrek (op dieselfde koord)." },
       ],
       hints: [
-        { en: "Pick a position and compare the two angles. Try dividing the centre angle by the circumference angle — what do you get? Drag and try a few.", af: "Kies 'n posisie en vergelyk die twee hoeke. Probeer die middelpuntshoek deur die omtrekshoek deel — wat kry jy? Sleep en probeer 'n paar." },
-        { en: "However you drag it, the centre angle is always 2 times the circumference angle — that is 'double'.", af: "Hoe jy dit ook al sleep, die middelpuntshoek is altyd 2 keer die omtrekshoek — dit is 'dubbel'." },
+        { en: "Pick a position and compare the two angles. Try dividing the centre angle by the circumference angle — what do you get? Drag and try a few.", af: "Kies 'n posisie en vergelyk die twee hoeke. Probeer om die middelpuntshoek deur die omtrekshoek te deel — wat kry jy? Drag en probeer 'n paar." },
+        { en: "However you drag it, the centre angle is always 2 times the circumference angle — that is 'double'.", af: "Hoe jy dit ook al drag, die middelpuntshoek is altyd 2 keer die omtrekshoek — dit is 'dubbel'." },
       ],
       reason: "centreDouble",
       note: { en: "∠ at centre = 2 × ∠ at circumference — true for every chord you tried. (And ∠APB stayed equal for any P on the same arc — same segment.)", af: "∠ by middelpunt = 2 × ∠ by omtrek — waar vir elke koord wat jy probeer het. (En ∠APB het gelyk gebly vir enige P op dieselfde boog — selfde segment.)" } },

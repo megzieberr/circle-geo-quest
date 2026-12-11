@@ -364,21 +364,21 @@ export const round = {
       },
       diagram: F1_Q1_ASK,
       options: [
-        { text: { en: "Join D to A", af: "Verbind D aan A" }, correct: true },
-        { text: { en: "Join D to B", af: "Verbind D aan B" } },
-        { text: { en: "Join O to A", af: "Verbind O aan A" } },
+        { text: { en: "Join D to A", af: "Verbind DA" }, correct: true },
+        { text: { en: "Join D to B", af: "Verbind DB" } },
+        { text: { en: "Join O to A", af: "Verbind OA" } },
         { text: { en: "Draw a tangent to the circle at A", af: "Trek 'n raaklyn aan die sirkel by A" } },
       ],
       hints: [
         { en: "Read the question again before you look at the picture. Which POINT is the angle you have to prove sitting at?",
           af: "Lees die vraag weer voordat jy na die prentjie kyk. By watter PUNT sit die hoek wat jy moet bewys?" },
         { en: "∠TAB sits at A — so A is the point that needs help. Joining D to A closes triangle TDA and, because TD is a diameter and A is on the circle, drops a free right angle exactly where you need it.",
-          af: "∠TAB sit by A — dus is A die punt wat hulp nodig het. Om D aan A te verbind sluit driehoek TDA en, omdat TD 'n middellyn is en A op die sirkel is, gee dit 'n verniet regte hoek presies waar jy dit nodig het." },
+          af: "∠TAB sit by A — dus is A die punt wat hulp nodig het. Om DA te verbind, sluit driehoek TDA en, omdat TD 'n middellyn is en A op die sirkel is, gee dit 'n verniet regte hoek presies waar jy dit nodig het." },
       ],
       reason: "construction",
       note: {
         en: "D joined to A. The angle you are proving, ∠TAB, lives at A — so A is the point that has to be connected to the construction. Join it to the far end of the diameter and the semicircle theorem hands you 90° at A for nothing.",
-        af: "D aan A verbind. Die hoek wat jy bewys, ∠TAB, sit by A — dus is A die punt wat aan die konstruksie gekoppel moet word. Verbind dit aan die verste punt van die middellyn en die halfsirkelstelling gee jou 90° by A verniet.",
+        af: "DA verbind. Die hoek wat jy bewys, ∠TAB, sit by A — dus is A die punt wat aan die konstruksie gekoppel moet word. Verbind dit met die verste punt van die middellyn en die halfsirkelstelling gee jou 90° by A verniet.",
       },
     },
 
@@ -387,12 +387,12 @@ export const round = {
       type: "choice",
       prompt: {
         en: "A classmate answered <b style=\"color:#9c36b5\">Question 1</b> like this: diameter TD, then D joined to <b>B</b>. Their construction is perfectly legal, and it really does produce a right angle — ∠TBD = 90°, marked, because TD is a diameter and B is on the circle. Is it the right construction for THIS question?",
-        af: "'n Klasmaat het <b style=\"color:#9c36b5\">Vraag 1</b> so beantwoord: middellyn TD, en dan D aan <b>B</b> verbind. Hulle konstruksie is heeltemal wettig, en dit lewer werklik 'n regte hoek — ∠TBD = 90°, gemerk, omdat TD 'n middellyn is en B op die sirkel is. Is dit die regte konstruksie vir HIERDIE vraag?",
+        af: "'n Klasmaat het <b style=\"color:#9c36b5\">Vraag 1</b> so beantwoord: middellyn TD, en dan <b>DB</b> verbind. Hulle konstruksie is heeltemal wettig, en dit lewer werklik 'n regte hoek — ∠TBD = 90°, gemerk, omdat TD 'n middellyn is en B op die sirkel is. Is dit die regte konstruksie vir HIERDIE vraag?",
       },
       diagram: F1_Q1_WRONG,
       options: [
         { text: { en: "No — the 90° lands at B, but Question 1's angle sits at A, and nothing joins B's right angle to A", af: "Nee — die 90° land by B, maar Vraag 1 se hoek sit by A, en niks koppel B se regte hoek aan A nie" }, correct: true },
-        { text: { en: "Yes — it's legal and it gives a genuine 90°, so it must move the proof forward", af: "Ja — dit is wettig en dit gee 'n eg 90°, dus moet dit die bewys vorentoe neem" } },
+        { text: { en: "Yes — it's legal and it gives a genuine 90°, so it must move the proof forward", af: "Ja — dit is wettig en dit gee 'n egte 90°, dus moet dit die bewys vorentoe neem" } },
         { text: { en: "No — ∠TBD isn't really 90° in this picture", af: "Nee — ∠TBD is nie werklik 90° in hierdie prentjie nie" } },
         { text: { en: "Yes — A and B are both on the circle, so a right angle at one counts at the other too", af: "Ja — A en B is albei op die sirkel, dus tel 'n regte hoek by een ook by die ander" } },
       ],
@@ -416,7 +416,7 @@ export const round = {
       diagram: F1_Q1_RIGHT,
       note: {
         en: "Every tan-chord proof joins the SAME two points, every single time:<br><br><b>1. The far end of the diameter</b> — the point directly opposite the point of tangency. Here that's D, opposite T.<br><b>2. The point that hosts the angle you are trying to prove</b> — not the nearest point, not the other end of the chord. Here Question 1 asks about ∠TAB, and that angle sits at A. So: <b>join D to A.</b><br><br>Why those two? Because TD is a diameter, joining it to any point on the circle gives a free 90° there (∠ in semi-circle) — and you want that free right angle at the point you're proving, not somewhere else on the picture.<br><br>The rule, in her words: <b>you must join the point that you are trying to prove!</b>",
-        af: "Elke raaklyn–koord-bewys verbind DIESELFDE twee punte, elke enkele keer:<br><br><b>1. Die verste punt van die middellyn</b> — die punt reg oorkant die raakpunt. Hier is dit D, oorkant T.<br><b>2. Die punt waar die hoek sit wat jy probeer bewys</b> — nie die naaste punt nie, nie die ander ent van die koord nie. Hier vra Vraag 1 oor ∠TAB, en daardie hoek sit by A. Dus: <b>verbind D aan A.</b><br><br>Hoekom daardie twee? Omdat TD 'n middellyn is, gee dit 'n verniet 90° by enige punt op die sirkel waaraan jy dit verbind (∠e in semi ⊙) — en jy wil daardie verniet regte hoek hê by die punt wat jy bewys, nie êrens anders op die prentjie nie.<br><br>Die reël, in haar woorde: <b>jy moet die punt verbind wat jy probeer bewys!</b>",
+        af: "Elke raaklyn–koord-bewys verbind DIESELFDE twee punte, elke enkele keer:<br><br><b>1. Die verste punt van die middellyn</b> — die punt reg oorkant die raakpunt. Hier is dit D, oorkant T.<br><b>2. Die punt waar die hoek sit wat jy probeer bewys</b> — nie die naaste punt nie, nie die ander ent van die koord nie. Hier vra Vraag 1 oor ∠TAB, en daardie hoek sit by A. Dus: <b>verbind DA.</b><br><br>Hoekom daardie twee? Omdat TD 'n middellyn is, gee dit 'n verniet 90° by enige punt op die sirkel waarmee jy dit verbind (∠e in semi ⊙) — en jy wil daardie verniet regte hoek hê by die punt wat jy bewys, nie êrens anders op die prentjie nie.<br><br>Die reël, in haar woorde: <b>jy moet die punt verbind wat jy probeer bewys!</b>",
       },
     },
 
@@ -425,25 +425,25 @@ export const round = {
       type: "choice",
       prompt: {
         en: "<b style=\"color:#f76707\">Question 2, on exactly the same picture: prove ∠TBA = y</b> — the other tangent-chord angle, measured on the S side of the tangent. The diameter TD is down again and tan ⊥ diameter gives the 90° at T again. Which ONE line do you join now?",
-        af: "<b style=\"color:#f76707\">Vraag 2, op presies dieselfde prentjie: bewys ∠TBA = y</b> — die ander raaklyn–koord-hoek, gemeet aan die S-kant van die raaklyn. Die middellyn TD is weer af en raaklyn ⊥ middellyn gee weer die 90° by T. Watter EEN lyn verbind jy nou?",
+        af: "<b style=\"color:#f76707\">Vraag 2, op presies dieselfde prentjie: bewys ∠TBA = y</b> — die ander raaklyn–koord-hoek, gemeet aan die S-kant van die raaklyn. Die middellyn TD is weer getrek en raaklyn ⊥ middellyn gee weer die 90° by T. Watter EEN lyn verbind jy nou?",
       },
       diagram: F1_Q2_ASK,
       options: [
-        { text: { en: "Join D to B", af: "Verbind D aan B" }, correct: true },
-        { text: { en: "Join D to A", af: "Verbind D aan A" } },
-        { text: { en: "Join A to B — it's the only chord not yet used in a proof", af: "Verbind A aan B — dit is die enigste koord wat nog nie in 'n bewys gebruik is nie" } },
-        { text: { en: "Join D to A again — the construction worked last time, so it works every time", af: "Verbind weer D aan A — die konstruksie het laas gewerk, dus werk dit elke keer" } },
+        { text: { en: "Join D to B", af: "Verbind DB" }, correct: true },
+        { text: { en: "Join D to A", af: "Verbind DA" } },
+        { text: { en: "Join A to B — it's the only chord not yet used in a proof", af: "Verbind AB — dit is die enigste koord wat nog nie in 'n bewys gebruik is nie" } },
+        { text: { en: "Join D to A again — the construction worked last time, so it works every time", af: "Verbind weer DA — die konstruksie het laas gewerk, dus werk dit elke keer" } },
       ],
       hints: [
         { en: "Don't reach for the line that worked a minute ago. Ask the same first question again: where does THIS question's angle sit?",
           af: "Moenie na die lyn gryp wat 'n minuut gelede gewerk het nie. Vra weer dieselfde eerste vraag: waar sit HIERDIE vraag se hoek?" },
         { en: "∠TBA sits at B this time. So B is the point that needs joining to D — the very line that was the mistake in Question 1.",
-          af: "∠TBA sit hierdie keer by B. Dus is B die punt wat aan D verbind moet word — presies die lyn wat in Vraag 1 die fout was." },
+          af: "∠TBA sit hierdie keer by B. Dus moet DB verbind word — presies die lyn wat in Vraag 1 die fout was." },
       ],
       reason: "construction",
       note: {
         en: "D joined to B — the exact line a classmate got marked wrong for two panels ago. Nothing about the picture changed. The question changed, and the question is what decides the join.",
-        af: "D aan B verbind — presies die lyn waarvoor 'n klasmaat twee panele gelede verkeerd gemerk is. Niks aan die prentjie het verander nie. Die vraag het verander, en die vraag is wat die verbinding bepaal.",
+        af: "DB verbind — presies die lyn waarvoor 'n klasmaat twee panele gelede verkeerd gemerk is. Niks aan die prentjie het verander nie. Die vraag het verander, en die vraag is wat die verbinding bepaal.",
       },
     },
 
@@ -454,7 +454,7 @@ export const round = {
       diagram: F1_Q2_RIGHT,
       note: {
         en: "Look at what just happened.<br><br>· In <b style=\"color:#9c36b5\">Question 1</b>, joining D to B was the <b>mistake</b> and D to A was <b>correct</b>.<br>· In <b style=\"color:#f76707\">Question 2</b>, joining D to B is <b>correct</b> and D to A is the useless one.<br><br>Same circle, same tangent, same chords, same diameter. The only thing that moved was which angle you were asked to prove — and that flipped the answer completely.<br><br>So the join is <b>not a move you memorise</b>. It is a decision you make fresh every time, and you can only make it after you have read the question and found the point the angle sits at.",
-        af: "Kyk wat het pas gebeur.<br><br>· In <b style=\"color:#9c36b5\">Vraag 1</b> was dit 'n <b>fout</b> om D aan B te verbind, en D aan A was <b>korrek</b>.<br>· In <b style=\"color:#f76707\">Vraag 2</b> is D aan B <b>korrek</b> en D aan A die nuttelose een.<br><br>Dieselfde sirkel, dieselfde raaklyn, dieselfde koorde, dieselfde middellyn. Al wat beweeg het, is watter hoek jy moes bewys — en dit het die antwoord heeltemal omgeswaai.<br><br>Die verbinding is dus <b>nie 'n skuif wat jy memoriseer nie</b>. Dit is 'n besluit wat jy elke keer opnuut neem, en jy kan dit eers neem nadat jy die vraag gelees en die punt gevind het waar die hoek sit.",
+        af: "Kyk wat pas gebeur het.<br><br>· In <b style=\"color:#9c36b5\">Vraag 1</b> was dit 'n <b>fout</b> om DB te verbind, en DA was <b>korrek</b>.<br>· In <b style=\"color:#f76707\">Vraag 2</b> is DB <b>korrek</b> en DA die nuttelose een.<br><br>Dieselfde sirkel, dieselfde raaklyn, dieselfde koorde, dieselfde middellyn. Al wat beweeg het, is watter hoek jy moes bewys — en dit het die antwoord heeltemal omgeswaai.<br><br>Die verbinding is dus <b>nie 'n skuif wat jy memoriseer nie</b>. Dit is 'n besluit wat jy elke keer opnuut neem, en jy kan dit eers neem nadat jy die vraag gelees en die punt gevind het waar die hoek sit.",
       },
     },
 
@@ -467,21 +467,21 @@ export const round = {
       },
       diagram: F2_Q3_ASK,
       options: [
-        { text: { en: "Join Q to V", af: "Verbind Q aan V" }, correct: true },
-        { text: { en: "Join Q to U", af: "Verbind Q aan U" } },
-        { text: { en: "Join O to U", af: "Verbind O aan U" } },
+        { text: { en: "Join Q to V", af: "Verbind QV" }, correct: true },
+        { text: { en: "Join Q to U", af: "Verbind QU" } },
+        { text: { en: "Join O to U", af: "Verbind OU" } },
         { text: { en: "Draw a second tangent to the circle at V", af: "Trek 'n tweede raaklyn aan die sirkel by V" } },
       ],
       hints: [
         { en: "The letters are all different, but the question you ask yourself is identical. Which point does ∠SVU sit at?",
           af: "Die letters is almal anders, maar die vraag wat jy jouself vra, is identies. By watter punt sit ∠SVU?" },
         { en: "The middle letter of ∠SVU is V, so the angle sits at V. Join the diameter's far end, Q, to V.",
-          af: "Die middelste letter van ∠SVU is V, dus sit die hoek by V. Verbind die middellyn se verste punt, Q, aan V." },
+          af: "Die middelste letter van ∠SVU is V, dus sit die hoek by V. Die middellyn se verste punt is Q, dus verbind QV." },
       ],
       reason: "construction",
       note: {
         en: "Q joined to V. The letters changed, the picture tilted, the two points ended up on the same side of the tangent instead of straddling it — and none of that mattered. ∠SVU sits at V, so V is the point that gets joined to the far end of the diameter.",
-        af: "Q aan V verbind. Die letters het verander, die prentjie is skuins, en die twee punte het aan dieselfde kant van die raaklyn beland in plaas van weerskante — en niks daarvan het saak gemaak nie. ∠SVU sit by V, dus is V die punt wat aan die verste punt van die middellyn verbind word.",
+        af: "QV verbind. Die letters het verander, die prentjie is skuins, en die twee punte het aan dieselfde kant van die raaklyn beland in plaas van weerskante — en niks daarvan het saak gemaak nie. ∠SVU sit by V, dus is V die punt wat met die verste punt van die middellyn verbind word.",
       },
     },
 
@@ -490,7 +490,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Another classmate's answer to <b style=\"color:#9c36b5\">Question 3</b>: diameter SQ, then Q joined to <b>U</b>. Again it's legal, and again it gives a real right angle — ∠SUQ = 90°, marked, angle in a semicircle. Is it the right construction for Question 3?",
-        af: "Nog 'n klasmaat se antwoord op <b style=\"color:#9c36b5\">Vraag 3</b>: middellyn SQ, en dan Q aan <b>U</b> verbind. Weer is dit wettig, en weer gee dit 'n egte regte hoek — ∠SUQ = 90°, gemerk, hoek in 'n halfsirkel. Is dit die regte konstruksie vir Vraag 3?",
+        af: "Nog 'n klasmaat se antwoord op <b style=\"color:#9c36b5\">Vraag 3</b>: middellyn SQ, en dan <b>QU</b> verbind. Weer is dit wettig, en weer gee dit 'n egte regte hoek — ∠SUQ = 90°, gemerk, ∠e in semi ⊙. Is dit die regte konstruksie vir Vraag 3?",
       },
       diagram: F2_Q3_WRONG,
       options: [
@@ -521,21 +521,21 @@ export const round = {
       },
       diagram: F2_Q4_ASK,
       options: [
-        { text: { en: "Join Q to U", af: "Verbind Q aan U" }, correct: true },
-        { text: { en: "Join Q to V", af: "Verbind Q aan V" } },
-        { text: { en: "Join U to V", af: "Verbind U aan V" } },
-        { text: { en: "Join Q to V again — that was the correct join on this picture", af: "Verbind weer Q aan V — dit was die regte verbinding op hierdie prentjie" } },
+        { text: { en: "Join Q to U", af: "Verbind QU" }, correct: true },
+        { text: { en: "Join Q to V", af: "Verbind QV" } },
+        { text: { en: "Join U to V", af: "Verbind UV" } },
+        { text: { en: "Join Q to V again — that was the correct join on this picture", af: "Verbind weer QV — dit was die regte verbinding op hierdie prentjie" } },
       ],
       hints: [
         { en: "Middle letter. ∠SUV — which point is it sitting at?",
           af: "Middelste letter. ∠SUV — by watter punt sit dit?" },
         { en: "U. So join Q to U — the join that was the classmate's mistake one panel ago, exactly the same swap that happened on the first picture.",
-          af: "U. Verbind dus Q aan U — die verbinding wat een paneel gelede die klasmaat se fout was, presies dieselfde omruil as op die eerste prentjie." },
+          af: "U. Verbind dus QU — die verbinding wat een paneel gelede die klasmaat se fout was, presies dieselfde omruil as op die eerste prentjie." },
       ],
       reason: "construction",
       note: {
         en: "Q to U. The swap happened again, on a picture that shares not one letter with the first — which is how you know it's the rule doing the work and not a memory of where the line went last time.",
-        af: "Q aan U. Die omruil het weer gebeur, op 'n prentjie wat nie een letter met die eerste deel nie — en dis hoe jy weet dis die reël wat die werk doen en nie 'n herinnering aan waar die lyn laas gegaan het nie.",
+        af: "Q met U. Die omruil het weer gebeur, op 'n prentjie wat nie een letter met die eerste deel nie — en dis hoe jy weet dis die reël wat die werk doen en nie 'n herinnering aan waar die lyn laas gegaan het nie.",
       },
     },
 
@@ -544,7 +544,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Last one, and it runs the other way round. Here is a finished construction on the same picture: diameter SQ, and Q joined to V, giving 90° at V. Nobody has told you which question it belongs to. Which one was it built to answer?",
-        af: "Laaste een, en dit werk andersom. Hier is 'n voltooide konstruksie op dieselfde prentjie: middellyn SQ, en Q aan V verbind, wat 90° by V gee. Niemand het jou gesê aan watter vraag dit behoort nie. Watter een is dit gebou om te beantwoord?",
+        af: "Laaste een, en dit werk andersom. Hier is 'n voltooide konstruksie op dieselfde prentjie: middellyn SQ, en QV verbind, wat 90° by V gee. Niemand het jou gesê aan watter vraag dit behoort nie. Watter een is dit gebou om te beantwoord?",
       },
       diagram: F2_REVERSE,
       options: [
@@ -573,7 +573,7 @@ export const round = {
       diagram: F1_Q1_RIGHT,
       note: {
         en: "Four questions, two pictures, and the construction was different every time even though two of them were on the identical figure. So there is nothing to memorise about where the line goes — there is only an order to work in:<br><br><b>1. Read the question and find the angle you must prove.</b><br><b>2. Find the POINT that angle sits at</b> — the middle letter of the three.<br><b>3. Draw the diameter from the point of tangency.</b><br><b>4. Join its far end to THAT point</b>, and the free 90° lands exactly where you need it.<br><br>A join to any other point on the circle is still legal, and still gives a genuine right angle. It just gives it somewhere you can't use — which is why this mistake survives all the way into the exam without ever feeling like a mistake.<br><br><b>You must join the point that you are trying to prove!</b>",
-        af: "Vier vrae, twee prentjies, en die konstruksie was elke keer anders — al was twee van hulle op presies dieselfde figuur. Daar is dus niks te memoriseer oor waar die lyn gaan nie — daar is net 'n volgorde om in te werk:<br><br><b>1. Lees die vraag en kry die hoek wat jy moet bewys.</b><br><b>2. Kry die PUNT waar daardie hoek sit</b> — die middelste letter van die drie.<br><b>3. Trek die middellyn vanaf die raakpunt.</b><br><b>4. Verbind die verste punt daarvan aan DAARDIE punt</b>, en die verniet 90° land presies waar jy dit nodig het.<br><br>'n Verbinding na enige ander punt op die sirkel is steeds wettig, en gee steeds 'n egte regte hoek. Dit gee dit net êrens waar jy dit nie kan gebruik nie — en dis hoekom hierdie fout heeltemal tot in die eksamen oorleef sonder om ooit soos 'n fout te voel.<br><br><b>Jy moet die punt verbind wat jy probeer bewys!</b>",
+        af: "Vier vrae, twee prentjies, en die konstruksie was elke keer anders — al was twee van hulle op presies dieselfde figuur. Daar is dus niks te memoriseer oor waar die lyn gaan nie — daar is net 'n volgorde om in te werk:<br><br><b>1. Lees die vraag en kry die hoek wat jy moet bewys.</b><br><b>2. Kry die PUNT waar daardie hoek sit</b> — die middelste letter van die drie.<br><b>3. Trek die middellyn vanaf die raakpunt.</b><br><b>4. Verbind die verste punt daarvan met DAARDIE punt</b>, en die verniet 90° land presies waar jy dit nodig het.<br><br>'n Verbinding na enige ander punt op die sirkel is steeds wettig, en gee steeds 'n egte regte hoek. Dit gee dit net êrens waar jy dit nie kan gebruik nie — en dis hoekom hierdie fout heeltemal tot in die eksamen oorleef sonder om ooit soos 'n fout te voel.<br><br><b>Jy moet die punt verbind wat jy probeer bewys!</b>",
       },
     },
 

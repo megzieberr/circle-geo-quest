@@ -48,12 +48,12 @@ export function renderChrome(app) {
   // sound mute toggle — per-device, persisted in sound.js (localStorage)
   const mute = el("button", "pill ghost mute", sfx.isMuted() ? "🔇" : "🔊");
   mute.title = tx({ en: sfx.isMuted() ? "Sound off — tap to turn on" : "Sound on — tap to mute",
-                     af: sfx.isMuted() ? "Klank af — tik om aan te skakel" : "Klank aan — tik om te demp" });
+                     af: sfx.isMuted() ? "Klank af — tap om aan te skakel" : "Klank aan — tap om te demp" });
   mute.addEventListener("click", () => {
     sfx.setMuted(!sfx.isMuted());
     mute.textContent = sfx.isMuted() ? "🔇" : "🔊";
     mute.title = tx({ en: sfx.isMuted() ? "Sound off — tap to turn on" : "Sound on — tap to mute",
-                       af: sfx.isMuted() ? "Klank af — tik om aan te skakel" : "Klank aan — tik om te demp" });
+                       af: sfx.isMuted() ? "Klank af — tap om aan te skakel" : "Klank aan — tap om te demp" });
   });
   right.appendChild(mute);
 

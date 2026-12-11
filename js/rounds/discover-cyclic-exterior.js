@@ -61,7 +61,7 @@ export const round = {
   panels: [
     { type: "explore",
       prompt: { en: "Side BC is extended to E", af: "Sy BC is verleng na E" },
-      instruction: { en: "This makes the EXTERIOR angle ∠DCE (purple). Drag the vertices. The exterior angle always equals ONE of the interior angles — which one? (Hint: look at the corner far away from C.)", af: "Dit maak die BUITEHOEK ∠DCE (pers). Sleep die hoekpunte. Die buitehoek is altyd gelyk aan EEN van die binnehoeke — watter een? (Wenk: kyk na die hoek ver van C af.)" },
+      instruction: { en: "This makes the EXTERIOR angle ∠DCE (purple). Drag the vertices. The exterior angle always equals ONE of the interior angles — which one? (Hint: look at the corner far away from C.)", af: "Dit maak die BUITEHOEK ∠DCE (pers). Drag die hoekpunte. Die buitehoek is altyd gelyk aan EEN van die binnehoeke — watter een? (Wenk: kyk na die hoek ver van C af.)" },
       interactive: MODEL() },
 
     { type: "blank",
@@ -77,6 +77,6 @@ export const round = {
         { en: "It equals the angle at the OPPOSITE vertex — ∠A, diagonally across from C.", af: "Dit is gelyk aan die hoek by die TEENOORSTAANDE hoekpunt — ∠A, dwarsoor van C." },
       ],
       reason: "cyclicExt",
-      note: { en: "The exterior angle of a cyclic quad = the interior opposite angle. Why? ext = 180 − ∠C, and ∠A = 180 − ∠C as well (opposite angles), so ext = ∠A. Reason: <i>ext ∠ of cyclic quad</i>.", af: "Die buitehoek van 'n koordevierhoek = die binne-teenoorstaande hoek. Hoekom? buite = 180 − ∠C, en ∠A = 180 − ∠C ook (teenoorstaande hoeke), so buite = ∠A. Rede: <i>buite ∠ van kvh</i>." } },
+      note: { en: "The exterior angle of a cyclic quad = the interior opposite angle. Why? ext = 180 − ∠C, and ∠A = 180 − ∠C as well (opposite angles), so ext = ∠A. Reason: <i>ext ∠ of cyclic quad</i>.", af: "Die buitehoek van 'n koordevierhoek = die binne-teenoorstaande hoek. Hoekom? buite = 180 − ∠C, en ∠A = 180 − ∠C ook (teenoorst. ∠e van kvh), dus buite = ∠A. Rede: <i>buite ∠ van kvh</i>." } },
   ],
 };

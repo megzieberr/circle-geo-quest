@@ -124,8 +124,8 @@ export const round = {
       },
       diagram: FIG_PQ_CLAIM,
       options: [
-        { text: { en: "Join the radii OP and OQ", af: "Verbind die radiusse OP en OQ" }, correct: true },
-        { text: { en: "Join P directly to Q", af: "Verbind P direk aan Q" } },
+        { text: { en: "Join the radii OP and OQ", af: "Verbind die radii OP en OQ" }, correct: true },
+        { text: { en: "Join P directly to Q", af: "Verbind PQ direk" } },
         { text: { en: "Construct a line through N perpendicular to OP", af: "Konstrueer 'n lyn deur N loodreg op OP" } },
         { text: { en: "Measure ON and PQ with a ruler and compare", af: "Meet ON en PQ met 'n liniaal en vergelyk" } },
       ],
@@ -137,7 +137,7 @@ export const round = {
       ],
       note: {
         en: "Same tool, new letters: join the two radii, and the two right triangles are back — OPN and OQN this time. The picture rotated; the proof did not notice.",
-        af: "Dieselfde hulpmiddel, nuwe letters: verbind die twee radiusse, en die twee reghoekige driehoeke is terug — OPN en OQN hierdie keer. Die prentjie het gedraai; die bewys het dit nie eers agtergekom nie.",
+        af: "Dieselfde hulpmiddel, nuwe letters: verbind die twee radii, en die twee reghoekige driehoeke is terug — OPN en OQN hierdie keer. Die prentjie het gedraai; die bewys het dit nie eers agtergekom nie.",
       },
     },
 
@@ -146,20 +146,20 @@ export const round = {
       type: "choice",
       prompt: {
         en: "Variant B: this time you are GIVEN PN = NQ (N is the midpoint of PQ, ticked equal), and you must prove ON ⊥ PQ. Which construction do you make?",
-        af: "Variant B: hierdie keer is PN = NQ GEGEE (N is die middelpunt van PQ, gemerk as gelyk), en jy moet bewys ON ⊥ PQ. Watter konstruksie maak jy?",
+        af: "Variant B: hierdie keer is PN = NQ GEGEE (N is die middelpunt van PQ, gemerk as gelyk), en jy moet bewys dat ON ⊥ PQ. Watter konstruksie maak jy?",
       },
       diagram: FIG_PQ_MID,
       options: [
-        { text: { en: "Join the radii OP and OQ", af: "Verbind die radiusse OP en OQ" }, correct: true },
+        { text: { en: "Join the radii OP and OQ", af: "Verbind die radii OP en OQ" }, correct: true },
         { text: { en: "Assume ON ⊥ PQ, then work backwards to check it", af: "Neem aan ON ⊥ PQ, en werk dan agteruit om dit te toets" } },
         { text: { en: "Construct the tangent to the circle at N", af: "Konstrueer die raaklyn aan die sirkel by N" } },
-        { text: { en: "Drop a perpendicular from O to PQ with a set square, and call it done", af: "Laat 'n loodlyn van O na PQ met 'n driehoeklat sak, en noem dit klaar" } },
+        { text: { en: "Drop a perpendicular from O to PQ with a set square, and call it done", af: "Laat 'n loodlyn van O na PQ met 'n driehoeklat sak, en beskou dit as klaar" } },
       ],
       hints: [
         { en: "What are you GIVEN this time — the midpoint, or the right angle? Whichever it is, the tool that builds the two triangles never changes.",
           af: "Wat is hierdie keer GEGEE — die middelpunt, of die regte hoek? Watter een dit ook al is, die hulpmiddel wat die twee driehoeke bou, verander nooit." },
         { en: "You are given PN = NQ, not the right angle. Same move as always: join OP and OQ, the two radii, and let the triangles do the arguing.",
-          af: "PN = NQ is gegee, nie die regte hoek nie. Dieselfde stap soos altyd: verbind OP en OQ, die twee radiusse, en laat die driehoeke die argument voer." },
+          af: "PN = NQ is gegee, nie die regte hoek nie. Dieselfde stap soos altyd: verbind OP en OQ, die twee radii, en laat die driehoeke die argument voer." },
       ],
       note: {
         en: "Given the midpoint this time, not the right angle — but the construction is unchanged: join OP and OQ. Last round the congruent triangles handed you the equal pieces; this time, with the pieces already equal, they hand you the right angle instead.",
@@ -178,7 +178,7 @@ export const round = {
       },
       diagram: FIG_PQ_MID,
       options: [
-        { text: { en: "Join the radii OP and OQ", af: "Verbind die radiusse OP en OQ" }, correct: true },
+        { text: { en: "Join the radii OP and OQ", af: "Verbind die radii OP en OQ" }, correct: true },
         { text: { en: "Draw the perpendicular bisector first, and see by eye whether it looks like it passes through O", af: "Teken eers die middelloodlyn, en kyk met die oog of dit lyk of dit deur O gaan" } },
         { text: { en: "Construct a new circle centred at N", af: "Konstrueer 'n nuwe sirkel met middelpunt by N" } },
         { text: { en: "Assume O lies on the perpendicular bisector, because it looks like it does", af: "Neem aan O lê op die middelloodlyn, omdat dit lyk of dit so is" } },
@@ -191,7 +191,7 @@ export const round = {
       ],
       note: {
         en: "Same construction again: join OP and OQ. Once that gives you ON ⊥ PQ at the midpoint N, ON already IS the perpendicular bisector of PQ — and it runs straight out of O, because that is where it started. Three different-sounding claims, A, B and C, and every one of them comes from the same two radii.",
-        af: "Weer dieselfde konstruksie: verbind OP en OQ. Sodra dit vir jou ON ⊥ PQ by die middelpunt N gee, IS ON reeds die middelloodlyn van PQ — en dit loop reguit uit O uit, want dit het daar begin. Drie bewerings wat anders klink, A, B en C, en elkeen kom van dieselfde twee radiusse af.",
+        af: "Weer dieselfde konstruksie: verbind OP en OQ. Sodra dit vir jou ON ⊥ PQ by die middelpunt N gee, IS ON reeds die middelloodlyn van PQ — en dit loop reguit uit O uit, want dit het daar begin. Drie bewerings wat anders klink, A, B en C, en elkeen kom van dieselfde twee radii af.",
       },
     },
 
@@ -200,7 +200,7 @@ export const round = {
       type: "choice",
       prompt: {
         en: "This solution reaches the right conclusion, PN = NQ — but one line has the WRONG reason written next to it. Which one?",
-        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, PN = NQ — maar een reël het die VERKEERDE rede langsaan geskryf. Watter een?",
+        af: "Hierdie oplossing kom by die regte gevolgtrekking uit, PN = NQ — maar langs een reël staan die VERKEERDE rede. Watter een?",
       },
       diagram: FIG_PQ_CONSTRUCT,
       solution: {
@@ -243,7 +243,7 @@ export const round = {
       },
       diagram: FIG_PQ_BARE,
       options: [
-        { text: { en: "Join O to P", af: "Verbind O aan P" }, correct: true },
+        { text: { en: "Join O to P", af: "Verbind OP" }, correct: true },
         { text: { en: "Construct the tangent to the circle at P", af: "Konstrueer die raaklyn aan die sirkel by P" } },
         { text: { en: "Construct a line through N parallel to OQ", af: "Konstrueer 'n lyn deur N ewewydig aan OQ" } },
         { text: { en: "Construct a new point R so that OR ⊥ PQ, without checking where R actually is", af: "Konstrueer 'n nuwe punt R sodat OR ⊥ PQ, sonder om te toets waar R werklik is" } },
@@ -252,12 +252,12 @@ export const round = {
         { en: "A legal move only ever uses points that ALREADY exist — join two of them, or draw a radius from O to a point on the circle. Which one of these four does only that?",
           af: "'n Wettige skuif gebruik net punte wat REEDS bestaan — verbind twee van hulle, of teken 'n radius van O na 'n punt op die sirkel. Watter een van hierdie vier doen net dit?" },
         { en: "Join O to P uses two points you already have — the centre and a point on the circle. That is always allowed; it is just a radius. The other three all hand you a property nobody has proven yet: touching the circle once, running parallel, landing exactly perpendicular.",
-          af: "Verbind O aan P gebruik twee punte wat jy reeds het — die middelpunt en 'n punt op die sirkel. Dit is altyd toegelaat; dis net 'n radius. Die ander drie gee jou almal 'n eienskap wat niemand nog bewys het nie: raak die sirkel net een keer, loop ewewydig, beland presies loodreg." },
+          af: "Om OP te verbind, gebruik jy twee punte wat jy reeds het — die middelpunt en 'n punt op die sirkel. Dit is altyd toegelaat; dis net 'n radius. Die ander drie gee jou almal 'n eienskap wat niemand nog bewys het nie: raak die sirkel net een keer, loop ewewydig, beland presies loodreg." },
       ],
       reason: "construction",
       note: {
         en: "Two points that already exist can always be joined — O and P give you nothing more exotic than an ordinary radius, a guaranteed true line. The other three all smuggle in something extra: that a line touches the circle only once (a tangent), that two lines never meet (parallel), that a perpendicular lands at some exact new point R — none of it proven. Lean a proof on one of those and the whole thing rests on a guess. The classroom rule says it best: \"When we assume, we make an ass out of u and me.\"",
-        af: "Twee punte wat reeds bestaan kan altyd verbind word — O en P gee jou niks anders as 'n gewone radius nie, 'n gewaarborgde ware lyn. Die ander drie smokkel almal iets ekstra in: dat 'n lyn die sirkel net een keer raak (raaklyn), dat twee lyne nooit ontmoet nie (parallel), dat 'n loodlyn presies by 'n nuwe punt R beland — niks daarvan bewys nie. Steun 'n bewys op een van daardie, en die hele ding rus op 'n raaiskoot. Die klaskamerreël sê dit die beste: \"When we assume, we make an ass out of u and me.\"",
+        af: "Twee punte wat reeds bestaan kan altyd verbind word — O en P gee jou niks anders as 'n gewone radius nie, 'n gewaarborgde ware lyn. Die ander drie smokkel almal iets ekstra in: dat 'n lyn die sirkel net een keer raak (raaklyn), dat twee lyne mekaar nooit ontmoet nie (parallel), dat 'n loodlyn presies by 'n nuwe punt R beland — niks daarvan bewys nie. Steun 'n bewys op een van daardie, en die hele ding rus op 'n raaiskoot. Die klaskamerreël sê dit die beste: \"When we assume, we make an ass out of u and me.\"",
       },
     },
 
@@ -265,11 +265,11 @@ export const round = {
        Last panel of the round. */
     {
       type: "note",
-      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra het" },
+      prompt: { en: "What actually transferred", af: "Wat werklik oorgedra is" },
       diagram: FIG_PQ_CONSTRUCT,
       note: {
         en: "The picture rotated. The letters changed from A, B, M to P, Q, N. The construction did not: join the two radii, then let RHS or SSS carry the rest — a right angle hands you equal pieces, equal pieces hand you a right angle, and either way the perpendicular bisector of the chord runs straight through the centre.<br><br>That is the whole trick of a proof round: the tool travels. The picture never has to.",
-        af: "Die prentjie het gedraai. Die letters het verander van A, B, M na P, Q, N. Die konstruksie het nie verander nie: verbind die twee radiusse, laat RSS of SSS dan die res doen — 'n regte hoek gee jou gelyke stukke, gelyke stukke gee jou 'n regte hoek, en in albei gevalle loop die middelloodlyn van die koord reguit deur die middelpunt.<br><br>Dit is die hele kuns van 'n bewysrondte: die stelling reis. Die prentjie hoef nooit nie.",
+        af: "Die prentjie het gedraai. Die letters het verander van A, B, M na P, Q, N. Die konstruksie het nie verander nie: verbind die twee radii, laat RSS of SSS dan die res doen — 'n regte hoek gee jou gelyke stukke, gelyke stukke gee jou 'n regte hoek, en in albei gevalle loop die middelloodlyn van die koord reguit deur die middelpunt.<br><br>Dit is die hele kuns van 'n bewysrondte: die hulpmiddel reis. Die prentjie hoef nooit te reis nie.",
       },
     },
 

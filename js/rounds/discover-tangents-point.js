@@ -61,7 +61,7 @@ export const MODEL = () => ({
 export const round = {
   id: "dtanpoint", n: 1, accent: AC, kind: "discover", group: "g3",
   title: { en: "Discover: tangents from a point", af: "Ontdek: raaklyne vanuit 'n punt" },
-  blurb: { en: "Two tangents from one point — drag and compare.", af: "Twee raaklyne vanuit een punt — sleep en vergelyk." },
+  blurb: { en: "Two tangents from one point — drag and compare.", af: "Twee raaklyne vanuit een punt — drag en vergelyk." },
   panels: [
     { type: "note",
       prompt: { en: "Two tangents from one point", af: "Twee raaklyne vanuit een punt" },
@@ -70,8 +70,8 @@ export const round = {
       note: { en: "From a point <b>A outside</b> the circle you can draw exactly <b>two</b> tangents, touching the circle at F and C. (Each radius, OF and OC, meets its tangent at 90° — tan ⊥ radius.)", af: "Vanuit 'n punt <b>A buite</b> die sirkel kan jy presies <b>twee</b> raaklyne trek, wat die sirkel by F en C raak. (Elke radius, OF en OC, ontmoet sy raaklyn teen 90° — raaklyn ⊥ radius.)" } },
 
     { type: "explore",
-      prompt: { en: "Drag A around — watch AF and AC", af: "Sleep A rond — let op AF en AC" },
-      instruction: { en: "AF (orange) and AC (blue) are the two tangent lengths from A. Drag A anywhere outside the circle — near, far, all around. What do the two lengths always do?", af: "AF (oranje) en AC (blou) is die twee raaklyn-lengtes vanaf A. Sleep A enige plek buite die sirkel — naby, ver, oral rond. Wat doen die twee lengtes altyd?" },
+      prompt: { en: "Drag A around — watch AF and AC", af: "Drag A rond — let op AF en AC" },
+      instruction: { en: "AF (orange) and AC (blue) are the two tangent lengths from A. Drag A anywhere outside the circle — near, far, all around. What do the two lengths always do?", af: "AF (oranje) en AC (blou) is die twee raaklyn-lengtes vanaf A. Drag A enige plek buite die sirkel — naby, ver, oral rond. Wat doen die twee lengtes altyd?" },
       interactive: MODEL() },
 
     { type: "blank",
