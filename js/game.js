@@ -21,16 +21,18 @@ import { feedbackCard, maybeShowSurveyPopup } from "./survey.js";
 import { submitRoundReliable } from "./sync.js";
 import { initPiMascot, piCameo } from "./pi.js";
 import { trainStrip } from "./stations.js";
-import { postStatus, postMoment, postOfRound, goalPostsFor } from "./goalposts.js";
+import { postStatus, postMoment, POSTS, nestedListOn, defaultOpenPost, goalPostsFor } from "./goalposts.js";
 
 /* ---------------- GOAL POSTS (Gr11, GOALPOSTS-PLAN.md) ----------------
    Shown to a learner whose own class is in GOAL_POSTS.cohorts (config.js).
    `?goalposts=1` shows them to anyone (teacher preview, a Gr12 login), for
    checking. `?gpdate=YYYY-MM-DD` pretends today is that date, and ONLY when
    the URL also carries `?local=1` (the offline demo backend), so it can never
-   act on a real learner's screen. Under her rules the card does not change
-   with the date (nothing locks, no late marks); the date only feeds the
-   helper for the later units, and sits on the card as data-today. */
+   act on a real learner's screen.
+   Her ruling 11 Dec 2026: up to and including GOAL_POSTS.nestedUntil the
+   main rounds sit NESTED under goal post 1 to 9 headings (fold sections);
+   after that date the plain round list comes back, as before goal posts.
+   Nothing locks because of a date, no countdown, no late marks. */
 function urlParam(name) {
   try { return new URLSearchParams(location.search).get(name); } catch { return null; }
 }
@@ -45,92 +47,68 @@ function goalPostsNow() {
   }
   return new Date();
 }
-
-/* The one "Goal posts" card on the home screen, folded (Megan's sketch,
-   11 Dec 2026): ONE bar that opens and shuts. Open, it lists every post on
-   one line (mark, "Goal post N", plain date); tapping a post shows its
-   rounds nested under it. The bar starts SHUT the first time and then
-   remembers how this learner left it (localStorage, per learner). Which
-   posts are open is never remembered. No countdown, no late marks. */
-const gpOpenKey = app => `cgg.goalposts.${(app && app.state && app.state.student && app.state.student.id) || "anon"}`;
-function gpBarOpen(app) { try { return localStorage.getItem(gpOpenKey(app)) === "open"; } catch { return false; } }
-function gpSetBarOpen(app, open) { try { localStorage.setItem(gpOpenKey(app), open ? "open" : "shut"); } catch { /* ignore */ } }
-
-function goalPostsCard(app, rows, now, progress) {
-  const card = el("div", "card gp-card");
-  card.dataset.today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
-  const bar = el("button", "gp-bar");
-  bar.type = "button";
-  bar.setAttribute("aria-controls", "gp-list");
-  bar.innerHTML = `<span class="gp-bar-title">🥅 ${t("goalPosts")}</span><span class="gp-chev" aria-hidden="true"></span>`;
-  const list = el("ol", "gp-list");
-  list.id = "gp-list";
-
-  rows.forEach(r => {
-    const li = el("li", "gp-row" + (r.reached ? " reached" : "") + (r.current ? " current" : ""));
-    const btn = el("button", "gp-post");
-    btn.type = "button";
-    btn.setAttribute("aria-expanded", "false");
-    btn.setAttribute("aria-controls", "gp-rounds-" + r.post.n);
-    btn.innerHTML = `
-      <span class="gp-mark" aria-hidden="true">${r.reached ? "✓" : (r.current ? "●" : "○")}</span>
-      <span class="gp-label">${t("goalPost")} ${r.post.n} · ${shortDate(postMoment(r.post))}</span>
-      <span class="gp-chev" aria-hidden="true"></span>`;
-    const inner = el("div", "gp-rounds");
-    inner.id = "gp-rounds-" + r.post.n;
-    inner.hidden = true;
-    if (r.post.kind === "main") {
-      const ul = el("ul", "gp-round-list");
-      r.post.ids.forEach(id => {
-        const round = ROUND_BY_ID[id];
-        const passed = !!(progress[id] && progress[id].passed);
-        const item = el("li", "gp-round" + (passed ? " passed" : ""));
-        item.innerHTML = `<span class="gp-round-mark" aria-hidden="true">${passed ? "✓" : "○"}</span><span class="gp-round-title">${round ? tx(round.title) : id}</span>`;
-        ul.appendChild(item);
-      });
-      inner.appendChild(ul);
-    } else {
-      inner.appendChild(el("div", "gp-round-name", t("gpName" + r.post.n)));
-    }
-    inner.appendChild(el("div", "gp-progress", `${r.done} ${t("of")} ${r.total} ${t("roundsDone")}`));
-    btn.addEventListener("click", () => {
-      const open = btn.getAttribute("aria-expanded") !== "true";
-      btn.setAttribute("aria-expanded", String(open));
-      inner.hidden = !open;
-    });
-    li.appendChild(btn);
-    li.appendChild(inner);
-    list.appendChild(li);
-  });
-
-  // Open or shut the bar. Opening always starts with every post shut.
-  const setBar = open => {
-    bar.setAttribute("aria-expanded", String(open));
-    list.hidden = !open;
-    card.classList.toggle("open", open);
-    if (open) {
-      list.querySelectorAll(".gp-post").forEach(b => b.setAttribute("aria-expanded", "false"));
-      list.querySelectorAll(".gp-rounds").forEach(d => { d.hidden = true; });
-    }
-  };
-  setBar(gpBarOpen(app));
-  bar.addEventListener("click", () => {
-    const open = bar.getAttribute("aria-expanded") !== "true";
-    setBar(open);
-    gpSetBarOpen(app, open);
-  });
-  card.appendChild(bar);
-  card.appendChild(list);
-  return card;
+function nestedHome(app, now) {
+  return nestedListOn(app && app.state ? app.state.cohort : null, urlParam("goalposts") === "1", now);
 }
 
-/* The line above each post's rounds on the main map. */
-function goalPostLine(r) {
-  const line = el("div", "gp-line" + (r.reached ? " reached" : "") + (r.current ? " current" : ""));
-  line.innerHTML = `
-    <span class="gp-line-tag">${r.reached ? "✓ " : ""}${t("goalPost")} ${r.post.n} · ${shortDate(postMoment(r.post))}</span>
-    <span class="gp-line-name">${t("gpName" + r.post.n)}</span>`;
-  return line;
+/* Which sections the learner opened or shut, per learner: a small JSON map
+   { "3": true, "5": false } that overrides the default (only the post with
+   the next round starts open). */
+const gpOpenKey = app => `cgg.gpopen.${(app && app.state && app.state.student && app.state.student.id) || "anon"}`;
+function gpOpenMap(app) {
+  try {
+    const m = JSON.parse(localStorage.getItem(gpOpenKey(app)) || "{}");
+    return m && typeof m === "object" ? m : {};
+  } catch { return {}; }
+}
+function gpSaveOpen(app, n, open) {
+  try {
+    const m = gpOpenMap(app);
+    m[n] = !!open;
+    localStorage.setItem(gpOpenKey(app), JSON.stringify(m));
+  } catch { /* ignore */ }
+}
+
+/* One goal post section on the home page: a heading button that folds open
+   a round-grid with that post's real round cards. */
+function goalPostSection(app, row, open, cards) {
+  const n = row.post.n;
+  const sec = el("section", "gp-sec" + (row.reached ? " reached" : "") + (open ? " open" : ""));
+  sec.dataset.post = String(n);
+  const head = el("button", "gp-sec-head");
+  head.type = "button";
+  head.setAttribute("aria-expanded", String(open));
+  head.setAttribute("aria-controls", "gp-sec-body-" + n);
+  head.innerHTML = `
+    <span class="gp-chev" aria-hidden="true"></span>
+    <span class="gp-sec-text">
+      <span class="gp-sec-tag">🥅 ${t("goalPost")} ${n} · ${shortDate(postMoment(row.post))}</span>
+      <span class="gp-sec-name">${t("gpName" + n)}</span>
+      <span class="gp-sec-count">${row.done} ${t("of")} ${row.total} ${t("roundsDone")}</span>
+    </span>
+    ${row.reached ? '<span class="gp-sec-tick" aria-hidden="true">✓</span>' : ""}`;
+  const body = el("div", "round-grid gp-sec-body");
+  body.id = "gp-sec-body-" + n;
+  body.hidden = !open;
+  cards.forEach(c => body.appendChild(c));
+  head.addEventListener("click", () => {
+    const isOpen = head.getAttribute("aria-expanded") !== "true";
+    head.setAttribute("aria-expanded", String(isOpen));
+    body.hidden = !isOpen;
+    sec.classList.toggle("open", isOpen);
+    gpSaveOpen(app, n, isOpen);
+  });
+  sec.appendChild(head);
+  sec.appendChild(body);
+  return sec;
+}
+
+/* The plain heading line above the adventures banner (post 10) and the
+   proofs card (post 11) during the nested period. Not a fold. */
+function goalPostHeadLine(kind) {
+  const post = POSTS.find(p => p.kind === kind);
+  if (!post) return null;
+  return el("div", "gp-head-line", `<span class="gp-sec-tag">🥅 ${t("goalPost")} ${post.n} · ${shortDate(postMoment(post))}</span>`);
 }
 
 /* which screen a round plays on */
@@ -176,6 +154,54 @@ function groupStatus(progress) {
     const total = rounds.length;
     return { ...group, passed, total, available: total > 0, earned: total > 0 && passed === total };
   });
+}
+
+/* One main-quest round card, the same on the plain list and inside a goal
+   post section: number, lock, tick, kind tag, title, blurb, best score,
+   Play/Replay/Explore/Watch button, "up next" tag. */
+function roundCard(app, r, progress, unlocked, nextR) {
+  const p = progress[r.id];
+  const isUnlocked = unlocked.has(r.id);
+  const passed = !!(p && p.passed);
+  const learn = isLearningRound(r);
+  const isCurrent = !!(nextR && r.id === nextR.id);
+  const card = el("article", "round-card" + (isUnlocked ? "" : " locked") + (passed ? " done" : "") + (learn ? " learn" : "") + (isCurrent ? " current" : ""));
+  card.style.setProperty("--accent", r.accent);
+  const best = p ? Math.round(p.best_score * 100) : 0;
+  const kindTag = r.kind === "cutscene" ? `<span class="rc-kind">▶ ${t("watch")}</span>`
+                : r.kind === "discover" ? `<span class="rc-kind">🔭 ${t("discover")}</span>`
+                : r.kind === "investigate" ? `<span class="rc-kind">🚂 ${tx({ en: "Investigate", af: "Ondersoek" })}</span>`
+                : r.kind === "proof" ? `<span class="rc-kind">🔗 ${tx({ en: "Proof", af: "Bewys" })}</span>` : "";
+  card.innerHTML = `
+    <div class="rc-top">
+      <span class="rc-num">${r.n}</span>
+      ${passed ? '<span class="rc-badge" title="Done">✓</span>' : (isUnlocked ? "" : '<span class="rc-lock">🔒</span>')}
+    </div>
+    ${kindTag}
+    <h3>${tx(r.title)}</h3>
+    <p>${tx(r.blurb)}</p>
+    <div class="rc-foot"></div>`;
+  if (isCurrent) card.querySelector(".rc-top").appendChild(el("span", "rc-next-tag", t("upNext")));
+  const foot = card.querySelector(".rc-foot");
+  if (isUnlocked) {
+    // A proof round always submits `score: 1` (finish() in js/investigate.js:
+    // "completing IS passing", same as the Investigation Station) — so its
+    // best_score is trivially 100% on every play, and a "Best score: 100%"
+    // badge would be true but meaningless. Suppressed the same way a
+    // learning round's badge is, without folding proof rounds into `learn`
+    // (they still say "Play"/"Replay", not "Explore"/"Watch").
+    const scoreIsMeaningful = !learn && r.kind !== "proof";
+    if (scoreIsMeaningful && p && p.attempts) foot.appendChild(el("span", "rc-best", `${t("bestScore")} ${best}%`));
+    const label = learn
+      ? (passed ? t("replay") : (r.kind === "cutscene" ? t("watch") : t("explore")))
+      : (p && p.attempts ? t("replay") : t("play"));
+    const play = el("button", "btn primary small", label);
+    play.addEventListener("click", () => app.go(screenFor(r), { roundId: r.id }));
+    foot.appendChild(play);
+  } else {
+    foot.appendChild(el("span", "muted small", t("passPrev")));
+  }
+  return card;
 }
 
 /* ---------------- HOME / PROGRESS MAP ---------------- */
@@ -226,11 +252,11 @@ export function renderHome(app, host) {
     host.appendChild(cont);
   }
 
-  // Goal posts 🥅 (Gr11 only, GOALPOSTS-PLAN.md): the one card listing every
-  // post, right under "Continue your quest". Null rows = feature not shown.
+  // Goal posts 🥅 (Gr11 only, GOALPOSTS-PLAN.md): up to GOAL_POSTS.nestedUntil
+  // the round list below is nested under goal post headings. `nested` false =
+  // the plain list, exactly as before goal posts.
   const gpNow = goalPostsNow();
-  const gpRows = goalPostsVisible(app) ? postStatus(progress, gpNow) : null;
-  if (gpRows) host.appendChild(goalPostsCard(app, gpRows, gpNow, progress));
+  const nested = nestedHome(app, gpNow);
 
   // The Investigation Station 🚂 — a full-width tappable strip, and the only
   // way in. It sits directly above the badge panel (Megan's ruling, 2026-07-30).
@@ -239,11 +265,15 @@ export function renderHome(app, host) {
   const strip = trainStrip(app);
   if (strip) host.appendChild(strip);
 
-  // Proofs 🔗 — a standing invitation, ALWAYS shown (FIX-ROUND-1.md item 1,
-  // her explicit ruling): every learner can open pr0 from day one, whatever
-  // their main-map progress. Unlike the Investigation Station strip above,
-  // there is no visibility flag to check here — there is nothing to hide.
-  host.appendChild(proofsCard(app));
+  // Proofs 🔗 — a standing invitation (FIX-ROUND-1.md item 1): every learner
+  // can open pr0 from day one, whatever their main-map progress. EXCEPT a
+  // class with goal posts before its proofs open (js/proofs.js proofsOpen):
+  // then proofsCard returns null and nothing is shown (her ruling 11 Dec 2026).
+  // During the nested period a goal post learner gets the goal post 11 line above
+  // it, and the card moves down to sit AFTER the adventures banner, so the page
+  // reads goal post 10 then 11 (foreman review, 11 Dec 2026). See below.
+  const pCard = proofsCard(app);
+  if (pCard && !nested) host.appendChild(pCard);
 
   // Dynamic Geometry 🧲 — the same standing-invitation pattern, one card
   // below Proofs (DYNAMIC-GEO-PLAN.md, build session 1) — but gated on
@@ -289,75 +319,52 @@ export function renderHome(app, host) {
     const go = el("button", "btn primary", "▶ " + t("play"));
     go.addEventListener("click", () => app.go("adventures"));
     advBanner.querySelector(".adv-bn-foot").appendChild(go);
+    // During the nested period a goal post learner gets the goal post 10 line above it.
+    if (nested) { const hl = goalPostHeadLine("adventures"); if (hl) host.appendChild(hl); }
     host.appendChild(advBanner);
   }
 
-  const grid = el("div", "round-grid");
+  // Nested period: the proofs card sits here, under the adventures, with its
+  // goal post 11 line (see the note where pCard is made).
+  if (pCard && nested) {
+    const hl = goalPostHeadLine("proofs");
+    if (hl) host.appendChild(hl);
+    host.appendChild(pCard);
+  }
+
   // The whole main line is shown — including locked rounds — so learners can see
   // how many rounds there are and plan their pace. The Continue card above still
   // jumps them straight to their current spot, so the longer list is no problem.
   // The six investigation stations are NOT here: they live behind the train
   // strip, so no round appears in two places.
-  // Goal posts: a full-width line above the FIRST round of each post, so a
-  // post's rounds sit together under its name and date. Display only: every
-  // round keeps its number, order and unlock chain.
-  const gpByN = gpRows ? Object.fromEntries(gpRows.map(row => [row.post.n, row])) : null;
-  MAIN_ROUNDS.forEach(r => {
-    if (gpByN) {
-      const post = postOfRound(r.id);
-      if (post && post.ids[0] === r.id && gpByN[post.n]) grid.appendChild(goalPostLine(gpByN[post.n]));
-    }
-    const p = progress[r.id];
-    const isUnlocked = unlocked.has(r.id);
-    const passed = !!(p && p.passed);
-    const learn = isLearningRound(r);
-    const isCurrent = !!(nextR && r.id === nextR.id);
-    const card = el("article", "round-card" + (isUnlocked ? "" : " locked") + (passed ? " done" : "") + (learn ? " learn" : "") + (isCurrent ? " current" : ""));
-    card.style.setProperty("--accent", r.accent);
-    const best = p ? Math.round(p.best_score * 100) : 0;
-    const kindTag = r.kind === "cutscene" ? `<span class="rc-kind">▶ ${t("watch")}</span>`
-                  : r.kind === "discover" ? `<span class="rc-kind">🔭 ${t("discover")}</span>`
-                  : r.kind === "investigate" ? `<span class="rc-kind">🚂 ${tx({ en: "Investigate", af: "Ondersoek" })}</span>`
-                  : r.kind === "proof" ? `<span class="rc-kind">🔗 ${tx({ en: "Proof", af: "Bewys" })}</span>` : "";
-    card.innerHTML = `
-      <div class="rc-top">
-        <span class="rc-num">${r.n}</span>
-        ${passed ? '<span class="rc-badge" title="Done">✓</span>' : (isUnlocked ? "" : '<span class="rc-lock">🔒</span>')}
-      </div>
-      ${kindTag}
-      <h3>${tx(r.title)}</h3>
-      <p>${tx(r.blurb)}</p>
-      <div class="rc-foot"></div>`;
-    if (isCurrent) card.querySelector(".rc-top").appendChild(el("span", "rc-next-tag", t("upNext")));
-    const foot = card.querySelector(".rc-foot");
-    if (isUnlocked) {
-      // A proof round always submits `score: 1` (finish() in js/investigate.js:
-      // "completing IS passing", same as the Investigation Station) — so its
-      // best_score is trivially 100% on every play, and a "Best score: 100%"
-      // badge would be true but meaningless. Suppressed the same way a
-      // learning round's badge is, without folding proof rounds into `learn`
-      // (they still say "Play"/"Replay", not "Explore"/"Watch").
-      const scoreIsMeaningful = !learn && r.kind !== "proof";
-      if (scoreIsMeaningful && p && p.attempts) foot.appendChild(el("span", "rc-best", `${t("bestScore")} ${best}%`));
-      const label = learn
-        ? (passed ? t("replay") : (r.kind === "cutscene" ? t("watch") : t("explore")))
-        : (p && p.attempts ? t("replay") : t("play"));
-      const play = el("button", "btn primary small", label);
-      play.addEventListener("click", () => app.go(screenFor(r), { roundId: r.id }));
-      foot.appendChild(play);
-    } else {
-      foot.appendChild(el("span", "muted small", t("passPrev")));
-    }
-    grid.appendChild(card);
-  });
-  host.appendChild(grid);
+  const card = r => roundCard(app, r, progress, unlocked, nextR);
+  if (nested) {
+    // Nested (her ruling 11 Dec 2026, until GOAL_POSTS.nestedUntil): goal posts
+    // 1 to 9 as fold sections, each holding its own real round cards. Only the
+    // post with the next round starts open, unless the learner chose otherwise.
+    // Display only: every round keeps its number, order and unlock chain.
+    const openN = defaultOpenPost(progress);
+    const chosen = gpOpenMap(app);
+    const secs = el("div", "gp-secs");
+    postStatus(progress, gpNow).filter(row => row.post.kind === "main").forEach(row => {
+      const key = String(row.post.n);
+      const open = typeof chosen[key] === "boolean" ? chosen[key] : row.post.n === openN;
+      const ids = new Set(row.post.ids);
+      secs.appendChild(goalPostSection(app, row, open, MAIN_ROUNDS.filter(r => ids.has(r.id)).map(card)));
+    });
+    host.appendChild(secs);
+  } else {
+    const grid = el("div", "round-grid");
+    MAIN_ROUNDS.forEach(r => grid.appendChild(card(r)));
+    host.appendChild(grid);
+  }
 
   // First-login nudge to install the app (one-time, hidden if already installed).
   try { maybeShowInstallPopup(app); } catch { /* non-critical */ }
 
   // Star-of-the-Week: Fri–Sun rally / Mon–Tue crown. No-ops off-day or if already seen.
   // Never let a popup glitch blank the home screen.
-  // The goal post line in it follows the home card's rule (Gr11, or ?goalposts=1).
+  // The goal post line in it follows the goal posts rule (Gr11, or ?goalposts=1).
   try { maybeShowWeekly(app, { show: goalPostsVisible(app), now: gpNow }); } catch { /* non-critical */ }
 
   /* One-time announcements. Each runs last so it politely waits for the next

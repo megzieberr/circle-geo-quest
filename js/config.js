@@ -164,7 +164,7 @@ export const CONFIG = {
 
 /* ============================================================
    GOAL POSTS (GOALPOSTS-PLAN.md). Gr11 only: the classes listed in
-   `cohorts` see the home card and the map grouping, nobody else.
+   `cohorts` see the goal post headings on the home page, nobody else.
    Read through js/goalposts.js, never directly by a screen.
 
    TO MOVE A DATE: change that post's `date` on its one line below.
@@ -189,6 +189,9 @@ export const CONFIG = {
 export const GOAL_POSTS = {
   cohorts: ["gr11"],
   skipSundayNote: ["2027-03-28"],   // Easter Sunday: no goal post note
+  // Home page: rounds nested under goal post headings up to and including
+  // this day (local time). From the next day: the plain round list again.
+  nestedUntil: "2027-03-19",
 
   posts: [
     { n: 1,  date: "2027-01-18", last: "r2" },

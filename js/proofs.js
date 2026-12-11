@@ -9,10 +9,12 @@
 
    TWO DIFFERENCES FROM THE STATION LINE (js/stations.js), both her
    explicit ruling for this round specifically:
-     · proofsCard(app) is ALWAYS shown, never gated behind a "live" flag
-       or a badge count — "the class starts proofs in class tomorrow,
-       independent of map progress." There is no `proofsLive` switch to
-       flip and no ?proofs=1 override, because there is nothing to hide.
+     · proofsCard(app) is never gated behind a "live" flag or a badge
+       count — "the class starts proofs in class tomorrow, independent of
+       map progress." There is no `proofsLive` switch and no ?proofs=1
+       override. The ONE exception is the goal posts gate below: for a
+       class with goal posts (Gr11) the card is not on the home page at
+       all until proofsOpen(app) is true (her ruling 11 Dec 2026).
      · pr0 is unlocked for EVERYONE from the start. Every other proof
        round unlocks once the one before it (in this group, not the main
        ORDER) is passed — a sequential chain scoped to PROOFS alone, not
@@ -26,19 +28,19 @@
    main quest map already ships (renderHome in js/game.js), rather than
    inventing new CSS this fix round has no way to browser-verify. */
 import { PROOFS } from "./rounds/index.js";
-import { t, tx, shortDate } from "./i18n.js";
+import { tx } from "./i18n.js";
 import { el, clear } from "./ui.js";
-import { proofsOpenFor, proofsOpenMoment, goalPostsFor } from "./goalposts.js";
+import { proofsOpenFor, goalPostsFor } from "./goalposts.js";
 
 /* ---------------- the Gr11 gate (GOALPOSTS-PLAN.md rule 5) ----------------
-   The "ALWAYS open" above still holds for everyone EXCEPT a class that sees
+   The "open from day one" above still holds for everyone EXCEPT a class that sees
    goal posts (GOAL_POSTS.cohorts, today gr11): for them the proofs stay
    closed until every adventure is passed or goal post 10's date comes,
    whichever is first, and stay open for anyone who has already passed a
    proof round. The rule itself is proofsOpenFor() in js/goalposts.js.
    Matrics, a login with no cohort and the teacher preview never change.
    `?gpdate=YYYY-MM-DD` moves "now" ONLY under `?local=1` (the offline demo
-   store), the same rule as the goal posts card in js/game.js. */
+   store), the same rule as the goal posts on the home page (js/game.js). */
 function gateNow() {
   try {
     const q = new URLSearchParams(location.search);
@@ -111,29 +113,14 @@ export function nextProofToPlay(progress) {
 }
 
 /* ---------------- the home-screen card ----------------
-   ALWAYS rendered — no gate, no flag, no ?preview check needed (Teacher
-   Preview already sees it like any learner). Styled after the Adventures
-   banner (js/game.js's advBanner), which is the closest existing pattern
-   to "a standing invitation into a grouped side-quest", except this one
-   is never conditional. (Since the goal posts, 2026-12-11: still always
-   rendered, but for a Gr11 learner before the adventures it renders LOCKED,
-   see proofsOpen above.) */
+   Styled after the Adventures banner (js/game.js's advBanner), the closest
+   existing pattern to "a standing invitation into a grouped side-quest".
+   Shown to everyone, Teacher Preview included, EXCEPT a class with goal
+   posts whose proofs are not open yet (proofsOpen above): then this returns
+   null and the home page shows nothing at all, no locked card (her ruling
+   11 Dec 2026: hidden like the adventures, open only AFTER them). */
 export function proofsCard(app) {
-  // Closed (Gr11 before the adventures): the card keeps its place, calm and
-  // locked, with no button, so it cannot be opened. No countdown, no red.
-  if (!proofsOpen(app)) {
-    const opens = proofsOpenMoment();
-    const card = el("div", "card adventure-banner proofs-banner locked");
-    card.setAttribute("aria-disabled", "true");
-    card.innerHTML = `
-      <div class="adv-bn-icon" aria-hidden="true">🔒</div>
-      <div class="adv-bn-text">
-        <span class="eyebrow">${tx(UI.mapEyebrow)}</span>
-        <h3>${tx(UI.cardTitle)}</h3>
-        <p class="muted small proofs-opens">${t("proofsOpensOn").replace("{date}", opens ? shortDate(opens) : "")}</p>
-      </div>`;
-    return card;
-  }
+  if (!proofsOpen(app)) return null;
   const rows = proofStatus(app);
   const done = rows.filter(r => r.passed).length;
   const card = el("div", "card adventure-banner proofs-banner");

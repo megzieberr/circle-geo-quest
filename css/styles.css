@@ -136,50 +136,37 @@ h1,h2,h3{font-family:"Bricolage Grotesque","Instrument Sans",sans-serif; line-he
 .continue-card .cont-progress{display:block; margin-top:3px; font-size:.78rem; font-weight:700; color:var(--ink-soft);}
 .continue-card .cont-foot{margin-left:auto; flex:none;}
 
-/* ---------- Goal posts (Gr11, GOALPOSTS-PLAN.md): home card + map lines ----------
-   Calm on purpose: no red, no countdown. Reached = green tick, current = blue glow. */
-/* Folded card (her sketch 11 Dec 2026): one bar that opens and shuts, posts on one
-   line each, a post's rounds nested under it. Bar and posts are real buttons, 44px+. */
-.gp-card{margin-bottom:18px; padding:4px 8px;}
-.gp-card.open{padding-bottom:10px;}
-.gp-bar,.gp-post{display:flex; align-items:center; gap:10px; width:100%; min-height:44px; padding:6px 8px;
-  background:none; border:0; border-radius:12px; font:inherit; color:inherit; text-align:left; cursor:pointer;}
-.gp-bar:focus-visible,.gp-post:focus-visible{outline:3px solid var(--s4); outline-offset:1px;}
-.gp-bar{min-height:48px;}
-.gp-bar-title{flex:1; min-width:0; font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:1rem; white-space:nowrap;}
-.gp-chev{flex:none; width:18px; text-align:center; font-weight:800; font-size:1.15rem; line-height:1; color:var(--ink-soft); transition:transform .15s;}
+/* ---------- Goal posts (Gr11, GOALPOSTS-PLAN.md): the nested home list ----------
+   Her ruling 11 Dec 2026, until GOAL_POSTS.nestedUntil: the main rounds sit under
+   goal post 1 to 9 fold headings. Calm on purpose: no red, no countdown.
+   Reached = green tick. Headings are real buttons, 44px+. */
+.gp-secs{display:flex; flex-direction:column; gap:10px;}
+.gp-sec{min-width:0;}
+.gp-sec-head{display:flex; align-items:center; gap:10px; width:100%; min-height:48px; padding:8px 12px;
+  background:var(--kaart); border:2px solid var(--ink-soft); border-radius:14px; font:inherit; color:inherit;
+  text-align:left; cursor:pointer; box-shadow:var(--shadow-sm);}
+.gp-sec-head:focus-visible{outline:3px solid var(--s4); outline-offset:2px;}
+.gp-sec.open .gp-sec-head{border-color:var(--s4); background:rgba(66,99,235,.07);}
+.gp-sec.reached .gp-sec-head{border-color:var(--s3);}
+.gp-chev{flex:none; width:18px; text-align:center; font-weight:800; font-size:1.2rem; line-height:1; color:var(--ink-soft); transition:transform .15s;}
 .gp-chev::before{content:"›"; display:inline-block;}
-.gp-bar .gp-chev{transform:rotate(90deg);}
-.gp-bar[aria-expanded="true"] .gp-chev{transform:rotate(-90deg);}
-.gp-post[aria-expanded="true"] .gp-chev{transform:rotate(90deg);}
-.gp-list{list-style:none; display:flex; flex-direction:column; gap:4px; margin:2px 0 0;}
-.gp-list[hidden],.gp-rounds[hidden]{display:none;}
-.gp-row{border-radius:12px; border:2px solid transparent;}
+.gp-sec-head[aria-expanded="true"] .gp-chev{transform:rotate(90deg);}
+.gp-sec-text{flex:1; min-width:0; display:flex; flex-direction:column; gap:1px;}
+.gp-sec-tag{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:.76rem; letter-spacing:.06em;
+  text-transform:uppercase; color:var(--s4); overflow-wrap:anywhere;}
+.gp-sec.reached .gp-sec-tag{color:var(--s3);}
+.gp-sec-name{font-size:.9rem; font-weight:700; min-width:0; overflow-wrap:anywhere;}
+.gp-sec-count{font-size:.76rem; font-weight:700; color:var(--ink-soft);}
+.gp-sec-tick{flex:none; width:28px; height:28px; border-radius:8px; display:grid; place-items:center;
+  font-weight:800; background:var(--s3); color:#fff;}
+.gp-sec-body{margin-top:10px;}
+.gp-sec-body[hidden]{display:none;}
+/* Kept for the admin page's goal post cell (js/admin.js, css/admin.css loads after this). */
 .gp-mark{flex:none; width:26px; height:26px; border-radius:8px; display:grid; place-items:center;
   font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:.85rem;
   border:2px solid var(--ink-soft); color:var(--ink-soft); background:#fff;}
-.gp-label{flex:1; min-width:0; font-size:.9rem; font-weight:700; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-.gp-row.reached .gp-mark{background:var(--s3); border-color:var(--s3); color:#fff;}
-.gp-row.reached .gp-label{color:var(--ink-soft);}
-.gp-row.current{border-color:var(--s4); background:rgba(66,99,235,.07); box-shadow:var(--shadow-sm);}
-.gp-row.current .gp-mark{background:var(--s4); border-color:var(--s4); color:#fff;}
-.gp-rounds{padding:0 10px 8px 46px;}
-.gp-round-list{list-style:none; display:flex; flex-direction:column; gap:3px; margin:0 0 4px;}
-.gp-round{display:flex; align-items:baseline; gap:8px; font-size:.84rem; font-weight:600;}
-.gp-round-mark{flex:none; width:14px; font-weight:800; color:var(--ink-soft);}
-.gp-round.passed .gp-round-mark{color:var(--s3);}
-.gp-round-title{min-width:0; overflow-wrap:anywhere;}
-.gp-round-name{font-size:.84rem; font-weight:700; margin-bottom:2px;}
-.gp-progress{font-size:.78rem; font-weight:700; color:var(--s4);}
-.gp-line{grid-column:1 / -1; display:flex; flex-wrap:wrap; align-items:baseline; column-gap:10px; row-gap:2px;
-  margin-top:10px; padding:6px 2px 4px; border-bottom:2px dashed var(--ink-soft);}
-.round-grid > .gp-line:first-child{margin-top:0;}
-.gp-line-tag{font-family:"Bricolage Grotesque",sans-serif; font-weight:800; font-size:.74rem; letter-spacing:.08em;
-  text-transform:uppercase; color:var(--ink-soft); white-space:nowrap;}
-.gp-line-name{font-size:.86rem; font-weight:700; min-width:0; overflow-wrap:anywhere;}
-.gp-line.reached .gp-line-tag{color:var(--s3);}
-.gp-line.current{border-bottom-color:var(--s4);}
-.gp-line.current .gp-line-tag{color:var(--s4);}
+/* the plain line above the adventures banner (post 10) and the proofs card (post 11) */
+.gp-head-line{padding:4px 12px 6px; margin:0 0 6px; border-bottom:2px solid var(--ink-soft);}
 
 /* ---------- rank ladder ---------- */
 .rank-card{margin-bottom:22px;}
@@ -653,8 +640,6 @@ svg.cs-svg{width:100%; max-width:380px; height:auto;}
 
 /* ---------- adventures (Grand Master bonus) ---------- */
 .adventure-banner{display:flex; align-items:center; gap:14px; margin-bottom:22px; border-left:7px solid var(--s5);}
-.adventure-banner.locked{opacity:.72; border-left-style:dashed;
-  background:repeating-linear-gradient(45deg,#fff,#fff 9px,#faf7ef 9px,#faf7ef 18px);}
 .adv-bn-icon{font-size:2.3rem; line-height:1;}
 .adv-bn-text{flex:1;}
 .adv-bn-text h3{font-size:1.25rem; margin:1px 0;}

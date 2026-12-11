@@ -378,10 +378,10 @@ const UI = {
 
   // goal posts (Gr11, GOALPOSTS-PLAN.md). Her ruling 11 Dec 2026: the
   // Afrikaans build keeps the English words "goal post" / "goal posts".
-  // ONE key each, so a later change is one line.
+  // ONE key, so a later change is one line.
   goalPost:       { en: "Goal post", af: "Goal post" },
-  goalPosts:      { en: "Goal posts", af: "Goal posts" },
-  // Post names: existing round/group titles, copied word for word.
+  // Post names (headings of goal posts 1 to 9 on the home page): existing
+  // round/group titles, copied word for word.
   gpName1:        { en: "Parts of a circle · Line from the centre to a chord", af: "Dele van 'n sirkel · Lyn van die middelpunt na 'n koord" },
   gpName2:        { en: "Angle at the centre · Angle in a semicircle", af: "Middelpuntshoek · Hoek in 'n halfsirkel" },
   gpName3:        { en: "Angles in the same segment · Equal chords, equal angles", af: "Hoeke in dieselfde segment · Gelyke koorde, gelyke hoeke" },
@@ -391,8 +391,6 @@ const UI = {
   gpName7:        { en: "Boss: name that theorem · Multi-step calculations · Converse theorems", af: "Baas: noem daardie stelling · Veelstap-berekeninge · Omgekeerde stellings" },
   gpName8:        { en: "Which theorem makes it true? · Two-chord riders · Diameters & isosceles", af: "Watter stelling maak dit waar? · Twee-koord vraagstukke · Middellyne & gelykbenig" },
   gpName9:        { en: "Mixed exam riders I & II", af: "Gemengde eksamen vraagstukke I & II" },
-  gpName10:       { en: "Adventures", af: "Avonture" },
-  gpName11:       { en: "Proofs", af: "Bewyse" },
   // goal post line in the weekly popups (rally Fri to Sun, crown Mon and Tue)
   gpRallyToGo:    { en: "{n} rounds to Monday's goal post", af: "Nog {n} rondtes tot Maandag se goal post" },
   gpRallyToGo1:   { en: "1 round to Monday's goal post", af: "Nog 1 rondte tot Maandag se goal post" },
@@ -406,8 +404,6 @@ const UI = {
   gpCrownReached: { en: "Goal post {k} reached ✓", af: "Goal post {k} bereik ✓" },
   gpCrownOpen:    { en: "Goal post {k} is still open: {n} rounds to go", af: "Goal post {k} is nog oop: nog {n} rondtes" },
   gpCrownOpen1:   { en: "Goal post {k} is still open: 1 round to go", af: "Goal post {k} is nog oop: nog 1 rondte" },
-  // the locked proofs card (Gr11 only, queue item 3). {date} = shortDate().
-  proofsOpensOn:  { en: "Opens when you finish the adventures, or on {date}", af: "Maak oop wanneer jy die avonture klaar het, of op {date}" },
   // misc
   language:      { en: "Afrikaans", af: "English" }, // label shows the OTHER language to switch to
   loading:        { en: "Loading…", af: "Laai…" },

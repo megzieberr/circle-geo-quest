@@ -17,7 +17,7 @@
    js/config.js GOAL_POSTS. The screens live in js/game.js.
    ============================================================ */
 import { GOAL_POSTS } from "./config.js";
-import { MAIN_ROUNDS, PROOFS } from "./rounds/index.js";
+import { MAIN_ROUNDS, PROOFS, unlockedIds } from "./rounds/index.js";
 import { ADVENTURES } from "./adventures/index.js";
 
 /* Each post with its round ids, built once from the data. Posts 1 to 9
@@ -101,7 +101,7 @@ export function reachedOnTime(post, progress) {
   return at < postMoment(post).getTime();
 }
 
-/* Everything the home card and the map need, in one pass. `now` only feeds
+/* Everything the home page's goal post headings need, in one pass. `now` only feeds
    `due`, which the learner screens do not show. */
 export function postStatus(progress, now) {
   const cur = currentPost(progress);
@@ -178,6 +178,42 @@ export function crownGoalLine(progress, now) {
    GOAL_POSTS.cohorts, or anyone when `preview` (the URL flag) is set. */
 export function goalPostsFor(cohort, preview) {
   return !!preview || GOAL_POSTS.cohorts.includes(cohort);
+}
+
+/* ---------- the nested home list (her ruling 11 Dec 2026) ----------
+   Up to and including GOAL_POSTS.nestedUntil (a date, the whole day in
+   local time) a learner who sees goal posts gets the main rounds nested
+   under goal post 1 to 9 headings on the home page. From 00:00 the day
+   after, and always for everyone else, the plain flat list as it was
+   before goal posts. No `nestedUntil` in the config = never nested. */
+export function nestedEndMoment() {
+  const until = GOAL_POSTS.nestedUntil;
+  if (!until || !/^\d{4}-\d{2}-\d{2}$/.test(until)) return null;
+  const [y, m, d] = until.split("-").map(Number);
+  return new Date(y, m - 1, d + 1, 0, 0, 0, 0);   // 00:00 the day after
+}
+
+export function nestedListOn(cohort, preview, now) {
+  if (!goalPostsFor(cohort, preview)) return false;
+  const end = nestedEndMoment();
+  return !!end && now.getTime() < end.getTime();
+}
+
+/* The next main-quest round to play: the first unlocked one not yet passed
+   (the round the home page's Continue card points at). Null when the main
+   quest is finished. */
+export function nextMainRound(progress) {
+  const p = progress || {};
+  const unlocked = unlockedIds(p);
+  return MAIN_ROUNDS.find(r => unlocked.has(r.id) && !isPassed(p, r.id)) || null;
+}
+
+/* Which goal post section starts OPEN on the nested home list: the one that
+   holds the next round. Null (all shut) when the main quest is finished. */
+export function defaultOpenPost(progress) {
+  const r = nextMainRound(progress);
+  const post = r ? postOfRound(r.id) : null;
+  return post ? post.n : null;
 }
 
 /* ---------- the proofs gate (queue item 3, plan rule 5) ----------

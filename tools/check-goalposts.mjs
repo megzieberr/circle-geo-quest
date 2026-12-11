@@ -7,7 +7,9 @@
      · every date is a real Monday;
      · the status helper: nothing played, post 1 on time, post 1 late,
        everything done;
-     · the proofs gate (Gr11 closed until all adventures or post 10's date).
+     · the proofs gate (Gr11 closed until all adventures or post 10's date);
+     · the nested home list (on for gr11 up to the end of GOAL_POSTS.nestedUntil)
+       and which goal post section starts open.
 
      · the Sunday note: every skipped Sunday is a Sunday before a post, and
        goalposts.json (the server's copy) is up to date.
@@ -22,6 +24,7 @@ import {
   reachedOnTime, isDue, postOfRound, goalPostsFor,
   mondayOfWeek, mondayAfter, postDatedOn, roundsToReach, rallyGoalLine, crownGoalLine,
   proofsOpenFor, proofsOpenMoment,
+  nestedEndMoment, nestedListOn, nextMainRound, defaultOpenPost,
 } from "../js/goalposts.js";
 import { duePost, goalPostCell, goalPostSummary } from "../js/goalposts-admin.js";
 
@@ -177,6 +180,42 @@ check(goalPostsFor("gr11", false) === true, "gr11 sees goal posts");
 check(goalPostsFor("gr12", false) === false, "gr12 does not");
 check(goalPostsFor(null, false) === false, "no cohort does not");
 check(goalPostsFor("gr12", true) === true, "the preview flag shows them to anyone");
+
+/* ---- the nested home list (her ruling 11 Dec 2026) ---- */
+{
+  check(GOAL_POSTS.nestedUntil === "2027-03-19", `nestedUntil is 2027-03-19 (got ${GOAL_POSTS.nestedUntil})`);
+  const end = nestedEndMoment();
+  check(end && end.getFullYear() === 2027 && end.getMonth() === 2 && end.getDate() === 20 && end.getHours() === 0,
+    "the nested list ends at Sat 20 Mar 2027 00:00 local");
+  check(nestedListOn("gr11", false, at("2027-01-13T10:00:00")) === true, "gr11, 13 Jan: nested");
+  check(nestedListOn("gr11", false, at("2026-12-11T10:00:00")) === true, "gr11, today (11 Dec 2026): nested");
+  ["00:00:00", "12:00:00", "23:59:59"].forEach(tm =>
+    check(nestedListOn("gr11", false, at(`2027-03-19T${tm}`)) === true, `gr11, Fri 19 Mar ${tm}: nested`));
+  check(nestedListOn("gr11", false, at("2027-03-20T00:00:00")) === false, "gr11, Sat 20 Mar 00:00: plain list");
+  check(nestedListOn("gr11", false, at("2027-03-20T12:00:00")) === false, "gr11, Sat 20 Mar: plain list");
+  check(nestedListOn("gr11", false, at("2027-05-01T12:00:00")) === false, "gr11, 1 May: plain list");
+  ["2027-01-13T10:00:00", "2027-03-19T12:00:00", "2027-03-20T12:00:00"].forEach(d => {
+    check(nestedListOn("gr12", false, at(d)) === false, `gr12 never nested (${d})`);
+    check(nestedListOn(null, false, at(d)) === false, `no cohort never nested (${d})`);
+  });
+  check(nestedListOn("gr12", true, at("2027-01-13T10:00:00")) === true, "the preview flag: nested for anyone");
+  check(nestedListOn(null, true, at("2027-03-19T23:00:00")) === true, "the preview flag, 19 Mar: nested");
+  check(nestedListOn("gr12", true, at("2027-03-20T00:00:00")) === false, "the preview flag, 20 Mar: plain list too");
+
+  // which section starts open: the post holding the next round
+  check(nextMainRound({}) && nextMainRound({}).id === MAIN_ROUNDS[0].id, "nothing played: next round is the first main round");
+  check(defaultOpenPost({}) === 1, "nothing played: goal post 1 starts open");
+  check(defaultOpenPost(undefined) === 1, "no progress object: goal post 1 starts open, no crash");
+  const p3 = POSTS[2];
+  const mid3 = passAll([...POSTS[0].ids, ...POSTS[1].ids, ...p3.ids.slice(0, 2)], 1);
+  check(nextMainRound(mid3) && nextMainRound(mid3).id === p3.ids[2], "mid post 3: next round is post 3's third round");
+  check(defaultOpenPost(mid3) === 3, "mid post 3: goal post 3 starts open");
+  const end2 = passAll([...POSTS[0].ids, ...POSTS[1].ids], 1);
+  check(defaultOpenPost(end2) === 3, "posts 1 and 2 done: goal post 3 starts open");
+  const allMainDone = passAll(POSTS.filter(p => p.kind === "main").flatMap(p => p.ids), 1);
+  check(nextMainRound(allMainDone) === null, "main quest finished: no next round");
+  check(defaultOpenPost(allMainDone) === null, "main quest finished: every section starts shut");
+}
 
 /* ---- the proofs gate (queue item 3, rule 5) ---- */
 {
