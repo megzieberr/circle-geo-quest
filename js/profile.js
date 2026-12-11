@@ -171,7 +171,8 @@ export function showProfileSetup(app, { skippable = true } = {}) {
   setTimeout(() => nick.focus(), 50);
 }
 
-/* Small "Customize" / "Pas aan" entry point so a learner can revisit their
+/* Small "Customize" entry point (the same word in Afrikaans, her wording
+   11 Dec 2026; it was "Pas aan") so a learner can revisit their
    profile any time after the first-login prompt. Appended AFTER whatever
    is already in `host` — this workstream's file list doesn't include
    game.js (which owns renderHome's internal markup), so rather than reach
@@ -182,7 +183,7 @@ export function renderCustomizeLink(app, host) {
   if (!app.state || !app.state.student) return;
   const wrap = el("div", "customize-row");
   const btn = el("button", "link-btn customize-link",
-    `${avatarEmoji(app.state.student.avatarId)} ${tx({ en: "Customize", af: "Pas aan" })}`);
+    `${avatarEmoji(app.state.student.avatarId)} ${tx({ en: "Customize", af: "Customize" })}`);
   btn.addEventListener("click", () => showProfileSetup(app, { skippable: true }));
   wrap.appendChild(btn);
   host.appendChild(wrap);
