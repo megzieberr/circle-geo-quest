@@ -19,7 +19,7 @@ const CARDS = [
     title: { en: "Why are we doing this?", af: "Hoekom doen ons dit?" },
     body: {
       en: "Great question — the best mathematicians never stop asking it. This game is teaching you a <b>new language</b>: the language of circles. It has its own words (chord, tangent, cyclic quad…) and its own grammar (the theorems). Every round you play builds that language into your eyes and your brain.",
-      af: "Goeie vraag — die beste wiskundiges hou nooit op om dit te vra nie. Hierdie speletjie leer jou 'n <b>nuwe taal</b>: die taal van sirkels. Dit het sy eie woorde (koord, raaklyn, koordevierhoek…) en sy eie grammatika (die stellings). Elke rondte wat jy speel, bou daardie taal in jou oë en jou brein in.",
+      af: "Goeie vraag — die beste wiskundiges hou nooit op om dit te vra nie. Hierdie game leer jou 'n <b>nuwe taal</b>: die taal van sirkels. Dit het sy eie woorde (koord, raaklyn, koordevierhoek…) en sy eie grammatika (die stellings). Elke rondte wat jy speel, bou daardie taal in jou oë en jou brein in.",
     },
   },
   {

@@ -3,7 +3,7 @@ import { ROUNDS, MAIN_ROUNDS, STATIONS, ROUND_BY_ID, unlockedIds, FINAL_QUEST_RO
 import { CONFIG, GROUPS, LADDER_GROUPS } from "./config.js";
 import { api } from "./api.js";
 import { getSession } from "./session.js";
-import { t, tx, reason } from "./i18n.js";
+import { t, tx, reason, shortDate } from "./i18n.js";
 import { el, clear, mount, progressBar, shuffled } from "./ui.js";
 import { showCelebration } from "./celebrate.js";
 import { mountQuestion } from "./questions.js";
@@ -21,6 +21,117 @@ import { feedbackCard, maybeShowSurveyPopup } from "./survey.js";
 import { submitRoundReliable } from "./sync.js";
 import { initPiMascot, piCameo } from "./pi.js";
 import { trainStrip } from "./stations.js";
+import { postStatus, postMoment, postOfRound, goalPostsFor } from "./goalposts.js";
+
+/* ---------------- GOAL POSTS (Gr11, GOALPOSTS-PLAN.md) ----------------
+   Shown to a learner whose own class is in GOAL_POSTS.cohorts (config.js).
+   `?goalposts=1` shows them to anyone (teacher preview, a Gr12 login), for
+   checking. `?gpdate=YYYY-MM-DD` pretends today is that date, and ONLY when
+   the URL also carries `?local=1` (the offline demo backend), so it can never
+   act on a real learner's screen. Under her rules the card does not change
+   with the date (nothing locks, no late marks); the date only feeds the
+   helper for the later units, and sits on the card as data-today. */
+function urlParam(name) {
+  try { return new URLSearchParams(location.search).get(name); } catch { return null; }
+}
+function goalPostsVisible(app) {
+  return goalPostsFor(app && app.state ? app.state.cohort : null, urlParam("goalposts") === "1");
+}
+function goalPostsNow() {
+  const want = urlParam("gpdate");
+  if (want && urlParam("local") === "1" && /^\d{4}-\d{2}-\d{2}$/.test(want)) {
+    const [y, m, d] = want.split("-").map(Number);
+    return new Date(y, m - 1, d, 12, 0, 0, 0);
+  }
+  return new Date();
+}
+
+/* The one "Goal posts" card on the home screen, folded (Megan's sketch,
+   11 Dec 2026): ONE bar that opens and shuts. Open, it lists every post on
+   one line (mark, "Goal post N", plain date); tapping a post shows its
+   rounds nested under it. The bar starts SHUT the first time and then
+   remembers how this learner left it (localStorage, per learner). Which
+   posts are open is never remembered. No countdown, no late marks. */
+const gpOpenKey = app => `cgg.goalposts.${(app && app.state && app.state.student && app.state.student.id) || "anon"}`;
+function gpBarOpen(app) { try { return localStorage.getItem(gpOpenKey(app)) === "open"; } catch { return false; } }
+function gpSetBarOpen(app, open) { try { localStorage.setItem(gpOpenKey(app), open ? "open" : "shut"); } catch { /* ignore */ } }
+
+function goalPostsCard(app, rows, now, progress) {
+  const card = el("div", "card gp-card");
+  card.dataset.today = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, "0")}-${String(now.getDate()).padStart(2, "0")}`;
+  const bar = el("button", "gp-bar");
+  bar.type = "button";
+  bar.setAttribute("aria-controls", "gp-list");
+  bar.innerHTML = `<span class="gp-bar-title">🥅 ${t("goalPosts")}</span><span class="gp-chev" aria-hidden="true"></span>`;
+  const list = el("ol", "gp-list");
+  list.id = "gp-list";
+
+  rows.forEach(r => {
+    const li = el("li", "gp-row" + (r.reached ? " reached" : "") + (r.current ? " current" : ""));
+    const btn = el("button", "gp-post");
+    btn.type = "button";
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-controls", "gp-rounds-" + r.post.n);
+    btn.innerHTML = `
+      <span class="gp-mark" aria-hidden="true">${r.reached ? "✓" : (r.current ? "●" : "○")}</span>
+      <span class="gp-label">${t("goalPost")} ${r.post.n} · ${shortDate(postMoment(r.post))}</span>
+      <span class="gp-chev" aria-hidden="true"></span>`;
+    const inner = el("div", "gp-rounds");
+    inner.id = "gp-rounds-" + r.post.n;
+    inner.hidden = true;
+    if (r.post.kind === "main") {
+      const ul = el("ul", "gp-round-list");
+      r.post.ids.forEach(id => {
+        const round = ROUND_BY_ID[id];
+        const passed = !!(progress[id] && progress[id].passed);
+        const item = el("li", "gp-round" + (passed ? " passed" : ""));
+        item.innerHTML = `<span class="gp-round-mark" aria-hidden="true">${passed ? "✓" : "○"}</span><span class="gp-round-title">${round ? tx(round.title) : id}</span>`;
+        ul.appendChild(item);
+      });
+      inner.appendChild(ul);
+    } else {
+      inner.appendChild(el("div", "gp-round-name", t("gpName" + r.post.n)));
+    }
+    inner.appendChild(el("div", "gp-progress", `${r.done} ${t("of")} ${r.total} ${t("roundsDone")}`));
+    btn.addEventListener("click", () => {
+      const open = btn.getAttribute("aria-expanded") !== "true";
+      btn.setAttribute("aria-expanded", String(open));
+      inner.hidden = !open;
+    });
+    li.appendChild(btn);
+    li.appendChild(inner);
+    list.appendChild(li);
+  });
+
+  // Open or shut the bar. Opening always starts with every post shut.
+  const setBar = open => {
+    bar.setAttribute("aria-expanded", String(open));
+    list.hidden = !open;
+    card.classList.toggle("open", open);
+    if (open) {
+      list.querySelectorAll(".gp-post").forEach(b => b.setAttribute("aria-expanded", "false"));
+      list.querySelectorAll(".gp-rounds").forEach(d => { d.hidden = true; });
+    }
+  };
+  setBar(gpBarOpen(app));
+  bar.addEventListener("click", () => {
+    const open = bar.getAttribute("aria-expanded") !== "true";
+    setBar(open);
+    gpSetBarOpen(app, open);
+  });
+  card.appendChild(bar);
+  card.appendChild(list);
+  return card;
+}
+
+/* The line above each post's rounds on the main map. */
+function goalPostLine(r) {
+  const line = el("div", "gp-line" + (r.reached ? " reached" : "") + (r.current ? " current" : ""));
+  line.innerHTML = `
+    <span class="gp-line-tag">${r.reached ? "✓ " : ""}${t("goalPost")} ${r.post.n} · ${shortDate(postMoment(r.post))}</span>
+    <span class="gp-line-name">${t("gpName" + r.post.n)}</span>`;
+  return line;
+}
 
 /* which screen a round plays on */
 function screenFor(round) {
@@ -115,6 +226,12 @@ export function renderHome(app, host) {
     host.appendChild(cont);
   }
 
+  // Goal posts 🥅 (Gr11 only, GOALPOSTS-PLAN.md): the one card listing every
+  // post, right under "Continue your quest". Null rows = feature not shown.
+  const gpNow = goalPostsNow();
+  const gpRows = goalPostsVisible(app) ? postStatus(progress, gpNow) : null;
+  if (gpRows) host.appendChild(goalPostsCard(app, gpRows, gpNow, progress));
+
   // The Investigation Station 🚂 — a full-width tappable strip, and the only
   // way in. It sits directly above the badge panel (Megan's ruling, 2026-07-30).
   // Null while the line is hidden from learners (CONFIG.stationsLive), and
@@ -181,7 +298,15 @@ export function renderHome(app, host) {
   // jumps them straight to their current spot, so the longer list is no problem.
   // The six investigation stations are NOT here: they live behind the train
   // strip, so no round appears in two places.
+  // Goal posts: a full-width line above the FIRST round of each post, so a
+  // post's rounds sit together under its name and date. Display only: every
+  // round keeps its number, order and unlock chain.
+  const gpByN = gpRows ? Object.fromEntries(gpRows.map(row => [row.post.n, row])) : null;
   MAIN_ROUNDS.forEach(r => {
+    if (gpByN) {
+      const post = postOfRound(r.id);
+      if (post && post.ids[0] === r.id && gpByN[post.n]) grid.appendChild(goalPostLine(gpByN[post.n]));
+    }
     const p = progress[r.id];
     const isUnlocked = unlocked.has(r.id);
     const passed = !!(p && p.passed);
@@ -232,7 +357,8 @@ export function renderHome(app, host) {
 
   // Star-of-the-Week: Fri–Sun rally / Mon–Tue crown. No-ops off-day or if already seen.
   // Never let a popup glitch blank the home screen.
-  try { maybeShowWeekly(app); } catch { /* non-critical */ }
+  // The goal post line in it follows the home card's rule (Gr11, or ?goalposts=1).
+  try { maybeShowWeekly(app, { show: goalPostsVisible(app), now: gpNow }); } catch { /* non-critical */ }
 
   /* One-time announcements. Each runs last so it politely waits for the next
      login whenever the install or weekly popup got there first, and each bails

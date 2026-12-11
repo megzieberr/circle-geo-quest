@@ -26,8 +26,38 @@
    main quest map already ships (renderHome in js/game.js), rather than
    inventing new CSS this fix round has no way to browser-verify. */
 import { PROOFS } from "./rounds/index.js";
-import { tx } from "./i18n.js";
+import { t, tx, shortDate } from "./i18n.js";
 import { el, clear } from "./ui.js";
+import { proofsOpenFor, proofsOpenMoment, goalPostsFor } from "./goalposts.js";
+
+/* ---------------- the Gr11 gate (GOALPOSTS-PLAN.md rule 5) ----------------
+   The "ALWAYS open" above still holds for everyone EXCEPT a class that sees
+   goal posts (GOAL_POSTS.cohorts, today gr11): for them the proofs stay
+   closed until every adventure is passed or goal post 10's date comes,
+   whichever is first, and stay open for anyone who has already passed a
+   proof round. The rule itself is proofsOpenFor() in js/goalposts.js.
+   Matrics, a login with no cohort and the teacher preview never change.
+   `?gpdate=YYYY-MM-DD` moves "now" ONLY under `?local=1` (the offline demo
+   store), the same rule as the goal posts card in js/game.js. */
+function gateNow() {
+  try {
+    const q = new URLSearchParams(location.search);
+    const want = q.get("gpdate");
+    if (want && q.get("local") === "1" && /^\d{4}-\d{2}-\d{2}$/.test(want)) {
+      const [y, m, d] = want.split("-").map(Number);
+      return new Date(y, m - 1, d, 12, 0, 0, 0);
+    }
+  } catch { /* fall through to today */ }
+  return new Date();
+}
+
+/* true = the proofs map and every proof round may open for this learner. */
+export function proofsOpen(app) {
+  const st = app && app.state;
+  if (!st) return true;
+  if (st.student && st.student.id === "preview") return true;   // teacher preview
+  return proofsOpenFor(st.cohort || null, st.progress || {}, gateNow());
+}
 
 /* Local copy: nothing outside this file looks these up (same convention
    as stations.js's own UI object). Naming flagged for Megan in the
@@ -40,6 +70,9 @@ const UI = {
      number was duplicated as well as fragile. */
   cardBlurb: { en: "Learn the constructions behind the theorems — open from day one.",
                af: "Leer die konstruksies agter die stellings — oop vanaf dag een." },
+  // For a class whose proofs were gated (goal posts): "open from day one" is not true for them.
+  cardBlurbGated: { en: "Learn the constructions behind the theorems.",
+                    af: "Leer die konstruksies agter die stellings." },
   mapEyebrow: { en: "Behind the theorems", af: "Agter die stellings" },
   mapTitle:   { en: "Proofs", af: "Bewyse" },
   mapBlurb:   { en: "Why proofs matter, then the construction behind each theorem — discovery, transfer, discovery, transfer, and a mixed finale.",
@@ -82,8 +115,25 @@ export function nextProofToPlay(progress) {
    Preview already sees it like any learner). Styled after the Adventures
    banner (js/game.js's advBanner), which is the closest existing pattern
    to "a standing invitation into a grouped side-quest", except this one
-   is never conditional. */
+   is never conditional. (Since the goal posts, 2026-12-11: still always
+   rendered, but for a Gr11 learner before the adventures it renders LOCKED,
+   see proofsOpen above.) */
 export function proofsCard(app) {
+  // Closed (Gr11 before the adventures): the card keeps its place, calm and
+  // locked, with no button, so it cannot be opened. No countdown, no red.
+  if (!proofsOpen(app)) {
+    const opens = proofsOpenMoment();
+    const card = el("div", "card adventure-banner proofs-banner locked");
+    card.setAttribute("aria-disabled", "true");
+    card.innerHTML = `
+      <div class="adv-bn-icon" aria-hidden="true">🔒</div>
+      <div class="adv-bn-text">
+        <span class="eyebrow">${tx(UI.mapEyebrow)}</span>
+        <h3>${tx(UI.cardTitle)}</h3>
+        <p class="muted small proofs-opens">${t("proofsOpensOn").replace("{date}", opens ? shortDate(opens) : "")}</p>
+      </div>`;
+    return card;
+  }
   const rows = proofStatus(app);
   const done = rows.filter(r => r.passed).length;
   const card = el("div", "card adventure-banner proofs-banner");
@@ -92,7 +142,7 @@ export function proofsCard(app) {
     <div class="adv-bn-text">
       <span class="eyebrow">${tx(UI.mapEyebrow)}</span>
       <h3>${tx(UI.cardTitle)}</h3>
-      <p class="muted small">${tx(UI.cardBlurb)}</p>
+      <p class="muted small">${tx(goalPostsFor(app && app.state && app.state.cohort, false) ? UI.cardBlurbGated : UI.cardBlurb)}</p>
       <p class="muted small">${tx(UI.done).replace("{n}", done).replace("{total}", rows.length)}</p>
     </div>
     <div class="adv-bn-foot"></div>`;

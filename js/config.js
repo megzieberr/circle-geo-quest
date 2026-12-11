@@ -162,6 +162,39 @@ export const CONFIG = {
   // weekly leaderboard resets every Monday 00:00 (handled server-side)
 };
 
+/* ============================================================
+   GOAL POSTS (GOALPOSTS-PLAN.md). Gr11 only: the classes listed in
+   `cohorts` see the home card and the map grouping, nobody else.
+   Read through js/goalposts.js, never directly by a screen.
+
+   TO MOVE A DATE: change that post's `date` on its one line below.
+   Write it as "YYYY-MM-DD" and keep it a MONDAY (the day the weekly
+   board locks). `node tools/check-goalposts.mjs` fails if it is not.
+   A post counts at 00:00 local time on its date. Nothing ever locks
+   when a date passes, and a late post still gets its tick.
+
+   Posts 1 to 9 are slices of the main quest (MAIN_ROUNDS), in play
+   order: each one runs from the round after the previous post's
+   `last` up to and including its own `last`. Post 10 is every
+   adventure, post 11 every proof round.
+   ============================================================ */
+export const GOAL_POSTS = {
+  cohorts: ["gr11"],
+  posts: [
+    { n: 1,  date: "2027-01-18", last: "r2" },
+    { n: 2,  date: "2027-01-25", last: "r4" },
+    { n: 3,  date: "2027-02-01", last: "r6" },
+    { n: 4,  date: "2027-02-08", last: "eprovecyc" },
+    { n: 5,  date: "2027-02-15", last: "r10" },
+    { n: 6,  date: "2027-02-22", last: "eprovetan" },
+    { n: 7,  date: "2027-03-01", last: "r15" },
+    { n: 8,  date: "2027-03-08", last: "r19" },
+    { n: 9,  date: "2027-03-15", last: "r21" },
+    { n: 10, date: "2027-03-29", all: "adventures" },
+    { n: 11, date: "2027-04-05", all: "proofs" },
+  ],
+};
+
 // The five brand accents from the tan-chord page, reused across rounds.
 export const ACCENTS = ["#e64980", "#f76707", "#0ea271", "#4263eb", "#9c36b5"];
 export const INK = "#252a4a";
@@ -252,7 +285,7 @@ export const AVATAR_CATS = [
   { id: "creatures", label: { en: "Creatures & robots", af: "Wesens & robotte" } },
   { id: "space",     label: { en: "Space",             af: "Ruimte" } },
   { id: "nature",    label: { en: "Nature",            af: "Natuur" } },
-  { id: "sport",     label: { en: "Sport & games",     af: "Sport & speletjies" } },
+  { id: "sport",     label: { en: "Sport & games",     af: "Sport & games" } },
   { id: "fun",       label: { en: "Music & food",      af: "Musiek & kos" } },
 ];
 export const AVATARS = [
@@ -302,7 +335,7 @@ export const AVATARS = [
   { id: "medal",       emoji: "🏅", cat: "sport", label: { en: "Medal",      af: "Medalje" } },
   { id: "target",      emoji: "🎯", cat: "sport", label: { en: "Target",     af: "Teiken" } },
   { id: "dice",        emoji: "🎲", cat: "sport", label: { en: "Dice",       af: "Dobbelsteen" } },
-  { id: "gamepad",     emoji: "🎮", cat: "sport", label: { en: "Gamepad",    af: "Speletjie" } },
+  { id: "gamepad",     emoji: "🎮", cat: "sport", label: { en: "Gamepad",    af: "Game" } },
   { id: "skateboard",  emoji: "🛹", cat: "sport", label: { en: "Skateboard", af: "Skaatsplank" } },
   { id: "guitar",      emoji: "🎸", cat: "fun", label: { en: "Guitar",     af: "Kitaar" } },
   { id: "drum",        emoji: "🥁", cat: "fun", label: { en: "Drum",       af: "Trom" } },

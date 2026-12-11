@@ -23,7 +23,8 @@
    the weekend of 27–28 Jun, and the first rally is held to Fri 3 Jul so
    it lands on a full week of play, not an empty board.
    ============================================================ */
-import { t, getLang } from "./i18n.js";
+import { t, getLang, shortDate } from "./i18n.js";
+import { rallyGoalLine, crownGoalLine, postMoment } from "./goalposts.js";
 import { el } from "./ui.js";
 import { api } from "./api.js";
 import { getSession } from "./session.js";
@@ -72,7 +73,10 @@ let crownBusy = false;   // guards the async crown fetch against re-render doubl
    ORCHESTRATOR — called at the end of renderHome. No-ops unless
    it's live, the right day, and this week's popup is unseen.
    ============================================================ */
-export function maybeShowWeekly(app) {
+/* `gp` (from game.js renderHome): { show, now }. show = this learner sees goal
+   posts (same rule as the home card, ?goalposts=1 included); now = the day the
+   goal post line reads (?gpdate= under ?local=1, else today). Absent = no line. */
+export function maybeShowWeekly(app, gp) {
   const st = read(app);
   const now = new Date();
   const force = (() => { try { return new URLSearchParams(location.search).get("wk"); } catch { return null; } })();
@@ -86,8 +90,8 @@ export function maybeShowWeekly(app) {
 
   // preview/teacher override (?wk=rally|crown): force exactly one popup, bypassing
   // the day, seen, and go-live gates so it can be checked any day.
-  if (force === "crown") { fetchAndShowCrown(app, lastWeekId, true); return; }
-  if (force === "rally") { showWeeklyModal(app, buildRally(board || [], me)); return; }
+  if (force === "crown") { fetchAndShowCrown(app, lastWeekId, true, gp); return; }
+  if (force === "rally") { showWeeklyModal(app, withGoalLine(buildRally(board || [], me), app, gp)); return; }
 
   // genuine path
   if (now < WEEKLY_START) return;                       // not live yet (first rally held to WEEKLY_START)
@@ -96,17 +100,17 @@ export function maybeShowWeekly(app) {
   // CROWN (Mon/Tue) — authoritative server results. Rally days (Fri–Sun) are
   // disjoint, so the two never compete on a real calendar.
   if (CROWN_DAYS.has(day) && st.crownAnchor !== lastWeekId) {
-    fetchAndShowCrown(app, lastWeekId, false);
+    fetchAndShowCrown(app, lastWeekId, false, gp);
     return;
   }
   // RALLY (Fri–Sun) — live standings + weekend push.
   if (RALLY_DAYS.has(day) && Array.isArray(board) && st.rallyAnchor !== nowAnchor) {
-    showWeeklyModal(app, buildRally(board || [], me));
+    showWeeklyModal(app, withGoalLine(buildRally(board || [], me), app, gp));
     st.rallyAnchor = nowAnchor; write(app, st);
   }
 }
 
-async function fetchAndShowCrown(app, lastWeekId, force) {
+async function fetchAndShowCrown(app, lastWeekId, force, gp) {
   if (crownBusy) return;
   crownBusy = true;
   try {
@@ -118,9 +122,35 @@ async function fetchAndShowCrown(app, lastWeekId, force) {
     // ONE-TIME reveal: on the genuine learner path, only the final week's crown
     // carries the Circle Champion. Forced teacher previews keep it (see gate note).
     if (!force && startOfWeekTs() !== startOfWeekTs(CHAMPION_REVEAL)) res.champion = null;
-    showWeeklyModal(app, buildCrown(res, app));
+    showWeeklyModal(app, withGoalLine(buildCrown(res, app), app, gp));
   } catch { /* offline — the crown just won't show */ }
   finally { crownBusy = false; }
+}
+
+/* ---------------- goal post line (Gr11, GOALPOSTS-PLAN.md) ----------------
+   One calm row per popup. The date logic is in js/goalposts.js (pure, takes
+   `now`); this only puts it into words. No countdown, no days left: a round
+   count and, at most, a plain date. */
+function goalLineText(kind, progress, now) {
+  if (kind === "rally") {
+    const g = rallyGoalLine(progress, now);
+    if (!g) return null;
+    if (g.kind === "already") return t("gpRallyAlready");
+    if (g.kind === "next") return t("gpRallyNext").replace("{k}", g.post.n).replace("{date}", shortDate(postMoment(g.post)));
+    return g.n === 1 ? t("gpRallyToGo1") : t("gpRallyToGo").replace("{n}", g.n);
+  }
+  if (kind === "crown") {
+    const g = crownGoalLine(progress, now);
+    if (!g) return null;
+    if (g.kind === "reached") return t("gpCrownReached").replace("{k}", g.post.n);
+    return (g.n === 1 ? t("gpCrownOpen1") : t("gpCrownOpen").replace("{n}", g.n)).replace("{k}", g.post.n);
+  }
+  return null;
+}
+function withGoalLine(cfg, app, gp) {
+  if (!gp || !gp.show || !app || !app.state) return cfg;
+  try { cfg.goalHTML = goalLineText(cfg.kind, app.state.progress || {}, gp.now || new Date()); } catch { /* no line */ }
+  return cfg;
 }
 
 /* ---------------- rally ---------------- */
@@ -265,6 +295,7 @@ function showWeeklyModal(app, cfg) {
   }
   if (cfg.personalHTML) m.appendChild(el("div", "wk-personal", cfg.personalHTML));
   if (cfg.subHTML) m.appendChild(el("div", "wk-sub muted small", cfg.subHTML));
+  if (cfg.goalHTML) m.appendChild(el("div", "wk-goal", `🥅 ${cfg.goalHTML}`));
 
   const actions = el("div", "wk-actions");
   const close = () => { ov.classList.remove("show"); document.body.style.overflow = ""; document.removeEventListener("keydown", onKey); setTimeout(() => ov.remove(), 200); };

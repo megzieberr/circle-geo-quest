@@ -33,6 +33,11 @@
 .admin-table td.name{font-weight:700; white-space:nowrap;}
 .admin-table td.pw .pw-set{color:#0a8a5f; font-weight:700;}
 .admin-table td.flag{color:#c25a00; font-weight:700; white-space:nowrap;}
+/* goal posts (Gr11): calm green when there, calm grey when not yet. Never red. */
+.gp-summary{margin:0 0 10px; font-size:.92rem; color:var(--ink);}
+.admin-table td.gp{font-size:.8rem; line-height:1.25; padding-left:6px; padding-right:6px; min-width:64px; max-width:96px;}
+.gp-mark.there{color:#0a8a5f; font-weight:700;}
+.gp-mark.notyet{color:var(--ink-soft);}
 .dot{display:inline-block; width:8px; height:8px; border-radius:50%; background:#f76707; margin-left:4px; vertical-align:middle;}
 
 /* round chips wrap into a compact grid (not one long row) so the name + actions

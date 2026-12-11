@@ -8,7 +8,7 @@ import { renderHome, renderPlay, renderResults } from "./game.js";
 import { renderDiscover } from "./discover.js";
 import { renderInvestigate } from "./investigate.js";
 import { renderStations, stationsVisible } from "./stations.js";
-import { renderProofs } from "./proofs.js";
+import { renderProofs, proofsOpen } from "./proofs.js";
 import { renderDynamic, dynamicVisible } from "./dynamic.js";
 import { renderEweMap, renderEweRound, eweVisible } from "./ewe.js";
 import { renderCutscene } from "./cutscene.js";
@@ -140,8 +140,16 @@ const app = {
       // ALWAYS-visible home-screen card (js/proofs.js's proofsCard) — never
       // gated like "investigate" below, because there is nothing to hide: every
       // learner can open pr0 from day one, independent of main-map progress.
-      case "proofs": renderProofs(this, view); break;
-      case "proof": renderInvestigate(this, view, this.params); break;
+      // EXCEPT for a Gr11 learner before the adventures (GOALPOSTS-PLAN.md
+      // rule 5, js/proofs.js proofsOpen): both routes then land on home, so a
+      // results "Next proof", the round's own back button or any other call
+      // into these screens can never reach a closed proof.
+      case "proofs":
+        if (!proofsOpen(this)) { this.screen = "home"; this.params = {}; renderHome(this, view); renderCustomizeLink(this, view); break; }
+        renderProofs(this, view); break;
+      case "proof":
+        if (!proofsOpen(this)) { this.screen = "home"; this.params = {}; renderHome(this, view); renderCustomizeLink(this, view); break; }
+        renderInvestigate(this, view, this.params); break;
       // Dynamic Geometry (kind "dynamic", g8) — its own grouped entry off the
       // main map (DYNAMIC-GEO-PLAN.md), but bounced home like the station
       // routes below while CONFIG.dynamicLive is false (shipped dark,

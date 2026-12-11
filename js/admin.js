@@ -9,6 +9,10 @@ import { ROUNDS, ROUND_BY_ID, STATIONS, PROOFS } from "./rounds/index.js";
 import { ADVENTURES, ADVENTURE_BY_ID } from "./adventures/index.js";
 import { showCrownPreview, showRallyPreview } from "./weekly.js";
 import { avatarEmoji } from "./profile.js";
+import { GOAL_POSTS } from "./config.js";
+import { postMoment } from "./goalposts.js";
+import { goalPostCell, goalPostSummary } from "./goalposts-admin.js";
+import { shortDate } from "./i18n.js";
 
 const root = document.getElementById("admin");
 const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
@@ -125,6 +129,29 @@ const daysSince = ts => ts ? Math.floor((Date.now() - new Date(ts).getTime()) / 
 // Whether a learner has set a password — WITHOUT ever revealing it. Works with
 // the new backend (hasPassword) and, as a fallback, the old one (password).
 const hasPw = r => (r.hasPassword !== undefined ? !!r.hasPassword : r.password != null);
+
+/* ---------- goal posts (GOALPOSTS-PLAN.md queue item 4) ----------
+   One "Goal post" column in the main table and one line above it, for a
+   class in GOAL_POSTS.cohorts only (today gr11). The rules live in
+   js/goalposts.js and js/goalposts-admin.js; this file only paints them.
+   Reached or not yet, as of today: the game keeps no "first passed" time,
+   so there is no on time versus late here.
+   `?gpdate=YYYY-MM-DD` pretends today is that date, ONLY on the offline
+   demo backend (`?local=1`), the same rule as the learner side. */
+function goalPostsNow() {
+  try {
+    const q = new URLSearchParams(location.search);
+    const want = q.get("gpdate");
+    if (want && BACKEND === "local" && q.get("local") === "1" && /^\d{4}-\d{2}-\d{2}$/.test(want)) {
+      const [y, m, d] = want.split("-").map(Number);
+      return new Date(y, m - 1, d, 12, 0, 0, 0);
+    }
+  } catch { /* fall through to today */ }
+  return new Date();
+}
+const gpCellHtml = c => (c
+  ? `<span class="gp-mark ${c.state === "there" ? "there" : "notyet"}">${c.text}</span>`
+  : "");
 
 /* ---------- login ---------- */
 function renderLogin(msg) {
@@ -294,12 +321,24 @@ function renderDashboard() {
     renderStuckReport();
   }
 
+  // goal posts: only for a class that sees them (gr11). Gr12 gets no line
+  // and no column, the same way the toggle keeps the classes apart.
+  const showGp = GOAL_POSTS.cohorts.includes(cohort);
+  const gpNow = showGp ? goalPostsNow() : null;
+  if (showGp) {
+    const s = goalPostSummary(rows.map(r => ({ cohort: asCohort(r.cohort), rounds: r.rounds })), gpNow);
+    if (s.post) {
+      root.appendChild(el("p", "gp-summary",
+        `<b>Goal post ${s.post.n} · ${shortDate(postMoment(s.post))}:</b> ${s.x} of ${s.y} learner${s.y === 1 ? "" : "s"} there`));
+    }
+  }
+
   // table
   const wrap = el("div", "table-wrap");
   const table = el("table", "admin-table");
   table.innerHTML = `<thead><tr>
       <th>#</th><th>Name</th><th>Password</th><th>Weekly</th><th>All-time</th>
-      <th>Last active</th><th>Rounds (best %)</th><th></th>
+      <th>Last active</th>${showGp ? "<th>Goal post</th>" : ""}<th>Rounds (best %)</th><th></th>
     </tr></thead>`;
   // NB: the Password column shows only whether one is SET — never the value.
   const tbody = el("tbody");
@@ -325,6 +364,7 @@ function renderDashboard() {
       <td class="num">${r.weeklyXp}</td>
       <td class="num">${r.allTimeXp}</td>
       <td class="${stale ? "flag" : ""}">${fmtDate(r.lastActive)}${stale && r.lastActive ? ' <span class="dot"></span>' : (r.lastActive ? "" : ' <span class="dot"></span>')}</td>
+      ${showGp ? `<td class="gp">${gpCellHtml(goalPostCell(asCohort(r.cohort), r.rounds, gpNow))}</td>` : ""}
       <td class="chips"><div class="rgrid">${chips}</div></td>
       <td class="rowacts"></td>`;
     tr.querySelector(".name .linkish").addEventListener("click", () => openTimeline(r));

@@ -80,6 +80,7 @@ import { orderedOptions } from "./options-order.js";
 import { mountInteractive } from "./interactive.js";
 import { renderDiagram } from "./engine.js";
 import { checkAnswer, reportStuck } from "./checker.js";
+import { proofsOpen } from "./proofs.js";
 
 const HINT_AFTER = 3;
 const REVEAL_AFTER = 5;
@@ -111,6 +112,9 @@ const UI = {
 export function renderInvestigate(app, host, params) {
   const round = ROUND_BY_ID[params.roundId];
   if (!round) return app.go("home");
+  // A closed proof (Gr11 before the adventures, js/proofs.js proofsOpen) never
+  // plays, whichever screen asked for it (proof, investigate or dynamic).
+  if (round.kind === "proof" && !proofsOpen(app)) return app.go("home");
   const panels = round.panels || [];
 
   const prev = app.state?.progress?.[round.id];

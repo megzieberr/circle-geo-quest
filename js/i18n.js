@@ -186,25 +186,25 @@ const UI = {
   hintNoMore:     { en: "That's every hint — give it your best shot!", af: "Dis al die wenke — gee dit jou beste poging!" },
 
   // Boost mode (struggling-learner support) + comeback
-  boostTitle:     { en: "Boost mode is ON", af: "Hupstoot-modus is AAN" },
+  boostTitle:     { en: "Boost mode is ON", af: "Boost mode is AAN" },
   boostBlurb:     { en: "Hints open by themselves and every question gives you a second chance. You've got this!", af: "Wenke maak vanself oop en elke vraag gee jou 'n tweede kans. Jy het dit!" },
   secondChance:   { en: "Not that one — take another look. One more try!", af: "Nie daardie een nie — kyk weer mooi. Nog een probeerslag!" },
   gotItSecond:    { en: "Got it on the second try (½ XP)", af: "Reg met die tweede probeerslag (½ XP)" },
   seeAgain:       { en: "See the lesson again", af: "Kyk weer na die les" },
   failEncourage:  { en: "Tough round — but every try makes you stronger. You're closer than you think.", af: "Moeilike rondte — maar elke probeerslag maak jou sterker. Jy is nader as wat jy dink." },
   bestYet:        { en: "That's your BEST score on this round yet!", af: "Dis jou BESTE telling nog op hierdie rondte!" },
-  boostReady:     { en: "Boost mode will be on when you try again: hints open by themselves and every question gives a second chance.", af: "Hupstoot-modus sal aan wees as jy weer probeer: wenke maak vanself oop en elke vraag gee 'n tweede kans." },
-  tryAgainBoost:  { en: "Try again with Boost", af: "Probeer weer met Hupstoot" },
+  boostReady:     { en: "Boost mode will be on when you try again: hints open by themselves and every question gives a second chance.", af: "Boost mode sal aan wees as jy weer probeer: wenke maak vanself oop en elke vraag gee 'n tweede kans." },
+  tryAgainBoost:  { en: "Try again with Boost", af: "Probeer weer met Boost" },
   comebackTitle:  { en: "You never gave up!", af: "Jy het nooit opgegee nie!" },
   comebackBlurb:  { en: "Passed after {n} tries — that's real Grand Master grit.", af: "Geslaag ná {n} probeerslae — dis ware Grootmeester-deursettingsvermoë." },
   comebackBonus:  { en: "comeback bonus", af: "terugkeer-bonus" },
 
   // one-time "the game now has your back" announcement (Boost mode launch)
   newsEyebrow:    { en: "New in Circle Quest", af: "Nuut in Circle Quest" },
-  newsTitle:      { en: "The game now has your back!", af: "Die speletjie staan nou agter jou!" },
+  newsTitle:      { en: "The game now has your back!", af: "Die game ondersteun jou nou!" },
   newsIntro:      { en: "Stuck on a round? From now on the quest helps you through it:", af: "Vasgeval op 'n rondte? Van nou af help die avontuur jou daardeur:" },
-  news1:          { en: "Try a round twice and <b>Boost mode</b> switches on — hints open all by themselves.", af: "Probeer 'n rondte twee keer en <b>Hupstoot-modus</b> skakel aan — wenke maak vanself oop." },
-  news2:          { en: "In Boost mode a wrong answer isn't the end: you get a <b>second chance</b> for half marks.", af: "In Hupstoot-modus is 'n verkeerde antwoord nie die einde nie: jy kry 'n <b>tweede kans</b> vir halfpunte." },
+  news1:          { en: "Try a round twice and <b>Boost mode</b> switches on — hints open all by themselves.", af: "Probeer 'n rondte twee keer en <b>Boost mode</b> skakel aan — wenke maak vanself oop." },
+  news2:          { en: "In Boost mode a wrong answer isn't the end: you get a <b>second chance</b> for half marks.", af: "In Boost mode is 'n verkeerde antwoord nie die einde nie: jy kry 'n <b>tweede kans</b> vir halfpunte." },
   news3:          { en: "The tricky “which reason?” rounds now have a built-in <b>guide</b> you can open any time.", af: "Die lastige “watter rede?”-rondtes het nou 'n ingeboude <b>gids</b> wat jy enige tyd kan oopmaak." },
   news4:          { en: "Pass a round after a few tries and you earn a <b>+40 comeback bonus</b>.", af: "Slaag 'n rondte ná 'n paar probeerslae en jy verdien 'n <b>+40 terugkeer-bonus</b>." },
   newsOutro:      { en: "Every try makes you stronger — you've got this! 💛", af: "Elke probeerslag maak jou sterker — jy het dit! 💛" },
@@ -335,7 +335,7 @@ const UI = {
   surveyAnon:       { en: "100% anonymous — your teacher can't see who said what, so be totally honest.", af: "100% anoniem — jou onderwyser kan nie sien wie wat gesê het nie, wees dus heeltemal eerlik." },
   surveyPickFace:   { en: "Tap the face that fits best", af: "Tap die gesig wat die beste pas" },
   surveyWriteLabel: { en: "Want to tell us more? (optional)", af: "Wil jy ons meer vertel? (opsioneel)" },
-  surveyPlaceholder:{ en: "Was it fun or boring? Too easy or too hard? Did you get stuck or confused? Should we keep playing games like this for the rest of the term?", af: "Was dit lekker of vervelig? Te maklik of te moeilik? Het jy vasgehaak of deurmekaar geraak? Moet ons aanhou om sulke speletjies vir die res van die kwartaal te speel?" },
+  surveyPlaceholder:{ en: "Was it fun or boring? Too easy or too hard? Did you get stuck or confused? Should we keep playing games like this for the rest of the term?", af: "Was dit lekker of vervelig? Te maklik of te moeilik? Het jy vasgehaak of deurmekaar geraak? Moet ons aanhou om sulke games vir die res van die kwartaal te speel?" },
   surveySubmit:     { en: "Send to teacher", af: "Stuur aan onderwyser" },
   surveySending:    { en: "Sending…", af: "Stuur…" },
   surveyPickFirst:  { en: "Tap a face first 🙂", af: "Tap eers 'n gesig 🙂" },
@@ -352,8 +352,35 @@ const UI = {
   face4:            { en: "Liked it", af: "Daarvan gehou" },
   face5:            { en: "Loved it!", af: "Mal daaroor!" },
 
+  // goal posts (Gr11, GOALPOSTS-PLAN.md). Her ruling 11 Dec 2026: the
+  // Afrikaans build keeps the English words "goal post" / "goal posts".
+  // ONE key each, so a later change is one line.
+  goalPost:       { en: "Goal post", af: "Goal post" },
+  goalPosts:      { en: "Goal posts", af: "Goal posts" },
+  // Post names: existing round/group titles, copied word for word.
+  gpName1:        { en: "Parts of a circle · Line from the centre to a chord", af: "Dele van 'n sirkel · Lyn van die middelpunt na 'n koord" },
+  gpName2:        { en: "Angle at the centre · Angle in a semicircle", af: "Middelpuntshoek · Hoek in 'n halfsirkel" },
+  gpName3:        { en: "Angles in the same segment · Equal chords, equal angles", af: "Hoeke in dieselfde segment · Gelyke koorde, gelyke hoeke" },
+  gpName4:        { en: "Cyclic quads", af: "Koordevierhoeke" },
+  gpName5:        { en: "Tan-chord theorem", af: "Raaklyn-koord-stelling" },
+  gpName6:        { en: "Tangent ⊥ radius · Tangents from one point", af: "Raaklyn ⊥ radius · Raaklyne vanaf een punt" },
+  gpName7:        { en: "Boss: name that theorem · Multi-step calculations · Converse theorems", af: "Baas: noem daardie stelling · Veelstap-berekeninge · Omgekeerde stellings" },
+  gpName8:        { en: "Which theorem makes it true? · Two-chord riders · Diameters & isosceles", af: "Watter stelling maak dit waar? · Twee-koord vraagstukke · Middellyne & gelykbenig" },
+  gpName9:        { en: "Mixed exam riders I & II", af: "Gemengde eksamen vraagstukke I & II" },
+  gpName10:       { en: "Adventures", af: "Avonture" },
+  gpName11:       { en: "Proofs", af: "Bewyse" },
+  // goal post line in the weekly popups (rally Fri to Sun, crown Mon and Tue)
+  gpRallyToGo:    { en: "{n} rounds to Monday's goal post", af: "Nog {n} rondtes tot Maandag se goal post" },
+  gpRallyToGo1:   { en: "1 round to Monday's goal post", af: "Nog 1 rondte tot Maandag se goal post" },
+  gpRallyAlready: { en: "You are already at Monday's goal post ✓", af: "Jy is klaar by Maandag se goal post ✓" },
+  gpRallyNext:    { en: "Next goal post: Goal post {k} · {date}", af: "Volgende goal post: Goal post {k} · {date}" },
+  gpCrownReached: { en: "Goal post {k} reached ✓", af: "Goal post {k} bereik ✓" },
+  gpCrownOpen:    { en: "Goal post {k} is still open: {n} rounds to go", af: "Goal post {k} is nog oop: nog {n} rondtes" },
+  gpCrownOpen1:   { en: "Goal post {k} is still open: 1 round to go", af: "Goal post {k} is nog oop: nog 1 rondte" },
+  // the locked proofs card (Gr11 only, queue item 3). {date} = shortDate().
+  proofsOpensOn:  { en: "Opens when you finish the adventures, or on {date}", af: "Maak oop wanneer jy die avonture klaar het, of op {date}" },
   // misc
-  language:       { en: "Afrikaans", af: "English" }, // label shows the OTHER language to switch to
+  language:      { en: "Afrikaans", af: "English" }, // label shows the OTHER language to switch to
   loading:        { en: "Loading…", af: "Laai…" },
   comingSoon:     { en: "Coming soon", af: "Binnekort beskikbaar" },
 };
@@ -362,6 +389,21 @@ export function t(key) {
   const o = UI[key];
   if (!o) return key;
   return o[lang] ?? o.en;
+}
+
+/* A plain short date, "Mon 18 Jan" / "Ma 18 Jan" (goal posts). No year, no
+   "days left": a date is shown as a date and nothing else. */
+const DAY_SHORT = {
+  en: ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"],
+  af: ["So", "Ma", "Di", "Wo", "Do", "Vr", "Sa"],
+};
+const MONTH_SHORT = {
+  en: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+  af: ["Jan", "Feb", "Mrt", "Apr", "Mei", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Des"],
+};
+export function shortDate(d) {
+  const L = lang === "af" ? "af" : "en";
+  return `${DAY_SHORT[L][d.getDay()]} ${d.getDate()} ${MONTH_SHORT[L][d.getMonth()]}`;
 }
 
 /* ---------- Parts of a circle (Round 1 vocabulary) ---------- */
