@@ -232,7 +232,7 @@ const UI = {
   news3:          { en: "The tricky “which reason?” rounds now have a built-in <b>guide</b> you can open any time.", af: "Die lastige “watter rede?”-rondtes het nou 'n ingeboude <b>gids</b> wat jy enige tyd kan oopmaak." },
   news4:          { en: "Pass a round after a few tries and you earn a <b>+40 comeback bonus</b>.", af: "Slaag 'n rondte ná 'n paar probeerslae en jy verdien 'n <b>+40 terugkeer-bonus</b>." },
   newsOutro:      { en: "Every try makes you stronger — you've got this! 💛", af: "Elke probeerslag maak jou sterker — jy het dit! 💛" },
-  newsGo:         { en: "Let's go!", af: "Kom ons gaan!" },
+  newsGo:         { en: "Let's go!", af: "Let's go!" },
   /* Replays pay again (2026-07-30). Deliberately does NOT say "half of 25 XP" or
      any specific number — a round's XP depends on streaks and how you play it,
      and the server is the one that decides. Promise the rule, show the number
@@ -323,7 +323,7 @@ const UI = {
   wkFirstWeek:    { en: "your first full week — welcome aboard!", af: "jou eerste volle week — welkom aan boord!" },
   wkSatOut:       { en: "You sat last week out — this week's a clean slate. Jump in!", af: "Jy het verlede week oorgeslaan — hierdie week is 'n skoon lei. Spring in!" },
   // -- shared buttons --
-  wkLetsGo:       { en: "Let's go →", af: "Kom ons gaan →" },
+  wkLetsGo:       { en: "Let's go →", af: "Let's go →" },
   wkNice:         { en: "Nice! 🎉", af: "Lekker! 🎉" },
   wkSeeBoard:     { en: "See full board →", af: "Sien volle telbord →" },
 
